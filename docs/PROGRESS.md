@@ -21,3 +21,5 @@
 - OpenSTA 3.1.0 at /home/rahul/OpenSTA/build/sta
 - Nangate45 lib: /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 - Project dir: ~/fyp
+
+Pushed to github.
