@@ -1,0 +1,19 @@
+read_verilog -I. -Iinclude dct.v
+read_verilog -I. -Iinclude dct_mac.v
+read_verilog -I. -Iinclude dctu.v
+read_verilog -I. -Iinclude dctub.v
+read_verilog -I. -Iinclude div_su.v
+read_verilog -I. -Iinclude div_uu.v
+read_verilog -I. -Iinclude fdct.v
+read_verilog -I. -Iinclude jpeg_encoder.v
+read_verilog -I. -Iinclude jpeg_qnr.v
+read_verilog -I. -Iinclude jpeg_rle.v
+read_verilog -I. -Iinclude jpeg_rle1.v
+read_verilog -I. -Iinclude jpeg_rzs.v
+read_verilog -I. -Iinclude timescale.v
+read_verilog -I. -Iinclude zigzag.v
+synth -top jpeg_encoder
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+write_verilog -noattr netlist.v
+stat

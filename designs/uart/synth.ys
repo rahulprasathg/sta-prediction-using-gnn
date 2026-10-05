@@ -1,0 +1,8 @@
+read_verilog -I. -Iinclude uart.v
+read_verilog -I. -Iinclude uart_rx.v
+read_verilog -I. -Iinclude uart_tx.v
+synth -top uart
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+write_verilog -noattr netlist.v
+stat
