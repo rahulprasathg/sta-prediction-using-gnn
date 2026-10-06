@@ -23,7 +23,7 @@ echo "=== $TOP_MODULE in $DESIGN_DIR — clock period ${CLK_PERIOD}ns ==="
 VERILOG_FILES=$(ls *.v | grep -v netlist.v)
 {
   for f in $VERILOG_FILES; do echo "read_verilog -I. -Iinclude $f"; done
-  echo "synth -top $TOP_MODULE"
+  echo "synth -flatten -top $TOP_MODULE"
   echo "dfflibmap -liberty $LIB"
   echo "abc -liberty $LIB"
   echo "write_verilog -noattr netlist.v"
