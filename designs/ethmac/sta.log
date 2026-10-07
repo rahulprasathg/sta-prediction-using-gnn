@@ -1,0 +1,76 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: wb_rst_i (input port clocked by wb_clk_i)
+Endpoint: _108712_ (recovery check against rising-edge clock wb_clk_i)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wb_clk_i (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v wb_rst_i (in)
+   0.01    1.01 ^ _100175_/ZN (INV_X1)
+   0.00    1.01 ^ _108712_/SN (DFFS_X1)
+           1.01   data arrival time
+
+   5.00    5.00   clock wb_clk_i (rise edge)
+   0.00    5.00   clock network delay (ideal)
+   0.00    5.00   clock reconvergence pessimism
+           5.00 ^ _108712_/CK (DFFS_X1)
+   0.04    5.04   library recovery time
+           5.04   data required time
+---------------------------------------------------------
+           5.04   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           4.03   slack (MET)
+
+
+Startpoint: _103758_ (rising edge-triggered flip-flop clocked by wb_clk_i)
+Endpoint: _111881_ (rising edge-triggered flip-flop clocked by wb_clk_i)
+Path Group: wb_clk_i
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wb_clk_i (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _103758_/CK (DFF_X1)
+  18.89   18.89 ^ _103758_/Q (DFF_X1)
+   0.25   19.14 ^ _076989_/Z (MUX2_X1)
+   0.07   19.21 ^ _076990_/Z (MUX2_X1)
+   0.06   19.27 ^ _076991_/Z (MUX2_X1)
+   0.05   19.33 ^ _076992_/Z (MUX2_X1)
+   0.05   19.38 ^ _076993_/Z (MUX2_X1)
+   0.04   19.42 ^ _076994_/Z (MUX2_X1)
+   0.04   19.46 ^ _076995_/Z (MUX2_X1)
+   0.04   19.50 ^ _077123_/Z (MUX2_X1)
+   0.03   19.52 v _077124_/ZN (NAND2_X1)
+   0.06   19.58 v _077125_/ZN (OR2_X1)
+   0.02   19.61 ^ _077126_/ZN (OAI21_X1)
+   0.04   19.64 ^ _077127_/Z (MUX2_X1)
+   0.00   19.64 ^ _111881_/D (DFFR_X1)
+          19.64   data arrival time
+
+   5.00    5.00   clock wb_clk_i (rise edge)
+   0.00    5.00   clock network delay (ideal)
+   0.00    5.00   clock reconvergence pessimism
+           5.00 ^ _111881_/CK (DFFR_X1)
+  -0.03    4.97   library setup time
+           4.97   data required time
+---------------------------------------------------------
+           4.97   data required time
+         -19.64   data arrival time
+---------------------------------------------------------
+         -14.68   slack (VIOLATED)
+
+
+wns max -14.68
+tns max -2018.78
+% 

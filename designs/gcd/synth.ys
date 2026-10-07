@@ -1,5 +1,5 @@
-read_verilog gcd.v
-synth -top gcd
+read_verilog -I. -Iinclude gcd.v
+synth -flatten -top gcd
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

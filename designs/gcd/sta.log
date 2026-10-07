@@ -1,0 +1,52 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _774_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: resp_msg[15] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _774_/CK (DFF_X1)
+   0.10    0.10 ^ _774_/Q (DFF_X1)
+   0.04    0.14 ^ _614_/ZN (XNOR2_X1)
+   0.03    0.17 v _615_/ZN (OAI21_X1)
+   0.05    0.21 ^ _616_/ZN (AOI21_X1)
+   0.02    0.24 v _618_/ZN (OAI21_X1)
+   0.05    0.28 ^ _619_/ZN (AOI21_X1)
+   0.02    0.31 v _621_/ZN (OAI21_X1)
+   0.05    0.36 ^ _622_/ZN (AOI21_X1)
+   0.03    0.38 v _624_/ZN (OAI21_X1)
+   0.04    0.43 ^ _626_/ZN (AOI21_X1)
+   0.02    0.45 v _628_/ZN (OAI21_X1)
+   0.05    0.50 ^ _629_/ZN (AOI21_X1)
+   0.03    0.52 v _631_/ZN (OAI21_X1)
+   0.05    0.57 ^ _632_/ZN (AOI21_X1)
+   0.03    0.60 v _634_/ZN (OAI21_X1)
+   0.05    0.65 ^ _635_/ZN (AOI21_X1)
+   0.02    0.66 v _636_/ZN (NOR2_X1)
+   0.04    0.70 v _639_/ZN (XNOR2_X1)
+   0.00    0.70 v resp_msg[15] (out)
+           0.70   data arrival time
+
+   2.00    2.00   clock clk (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+  -0.40    1.60   output external delay
+           1.60   data required time
+---------------------------------------------------------
+           1.60   data required time
+          -0.70   data arrival time
+---------------------------------------------------------
+           0.90   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
+% 
