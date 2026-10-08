@@ -2,7 +2,8 @@
 # run_design.sh - synthesize a design (Yosys) and run timing analysis (OpenSTA)
 # Usage: ./run_design.sh <design_folder> <top_module> <clock_period_ns> [clock_port]
 
-set -e  # stop immediately if any command fails
+set -eo pipefail
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"  # stop immediately if any command fails
 
 DESIGN_DIR=$1
 TOP_MODULE=$2
@@ -47,10 +48,14 @@ read_verilog netlist.v
 link_design $TOP_MODULE
 read_sdc constraint.sdc
 report_checks -path_delay max
+report_checks -path_delay max -group_path_count 100000 -endpoint_path_count 1 -format json -digits 6 > endpoint_checks.json
 report_wns
 report_tns
 EOF
 
-/home/rahul/OpenSTA/build/sta sta.tcl | tee sta.log
+/home/rahul/OpenSTA/build/sta -exit sta.tcl | tee sta.log
+"$SCRIPT_DIR/../venv/bin/python" "$SCRIPT_DIR/build_dataset.py" \
+  netlist.v endpoint_checks.json labeled_graph.json
+  
 
 echo "=== Done. See synth.log and sta.log in $DESIGN_DIR ==="

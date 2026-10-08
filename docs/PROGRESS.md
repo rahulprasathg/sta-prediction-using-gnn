@@ -1,25 +1,154 @@
-# FYP Progress
+# PROGRESS.md
 
-## Roadmap
-1. Toolchain validation — COMPLETE
-2. RTL design selection — IN PROGRESS (next step)
-3. Manual end-to-end tracing of one design
-4. Graph parser construction and visual validation
-5. Pipeline automation
-6. XGBoost baseline
-7. GNN implementation (PyTorch Geometric)
+**Project:** Timing Slack Prediction in VLSI Circuits Using Graph Neural Networks
+**Course:** PROJECT WORK 1 [23EC6PWPJ1], BMS College of Engineering, Bengaluru (AY 2026-27)
+**Team:** Nikhil C (1BM23EC167), Parmeet Singh Randhawa (1BM23EC178), Rahul Prasath G (1BM23EC202)
+**Guide:** Dr Madhusudhan KN, Associate Professor, Dept. of ECE
+**Duration:** 12 weeks
+**Repo:** https://github.com/rahulprasathg/sta-prediction-using-gnn.git (branch `main`)
+**Last updated:** 2026-10-08
 
-## Status
-- Toolchain validated end-to-end: RTL -> Yosys synthesis -> gate-level netlist -> OpenSTA timing report.
-- 4-bit counter mapped to Nangate45 cells, real slack values produced under 2ns clock constraint.
-- Prediction target: per-endpoint slack (node regression, PyTorch Geometric).
-- RTL source: OpenROAD-flow-scripts designs (flow/designs/) — cherry-pick RTL/SDC files.
+---
 
-## Environment
-- WSL2 Ubuntu, user: rahul
-- Yosys 0.33
-- OpenSTA 3.1.0 at /home/rahul/OpenSTA/build/sta
-- Nangate45 lib: /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
-- Project dir: ~/fyp
+## 1. Project in one paragraph
 
-Pushed to github.
+Full STA is the gold standard for timing signoff but is slow on large designs, which hurts early design-space exploration. This project trains a GNN to predict **per-endpoint timing slack** directly from a synthesized gate-level netlist, as a fast approximate proxy for STA (not a replacement for signoff). OpenSTA is used only to produce ground-truth labels. The GNN is benchmarked against a tabular **XGBoost** baseline on accuracy (MAE, pass/fail classification) and inference speed vs full STA.
+
+**Pipeline:**
+`RTL (Verilog) -> Yosys -> gate-level netlist -> OpenSTA (ground-truth slack)`
+`netlist -> graph parser (NetworkX) -> features -> XGBoost baseline + GNN (PyTorch Geometric) -> compare vs STA`
+
+---
+
+## 2. Status at a glance
+
+| Step | Task | Status |
+|------|------|--------|
+| 1 | Toolchain validation | DONE |
+| 2 | RTL design selection (8 designs) | DONE |
+| 3 | Manual end-to-end trace of one design (`gcd`) | DONE |
+| 4 | Graph parser construction + visual validation | DONE |
+| 5 | Pipeline automation across all 8 designs | **NEXT / IN PROGRESS** |
+| 6 | XGBoost baseline | Not started |
+| 7 | GNN (PyTorch Geometric; start with GCN or GraphSAGE) | Not started |
+
+The roadmap is deliberately linear and gated: each step is validated before the next begins.
+
+---
+
+## 3. Environment and tooling
+
+- **OS:** WSL2 Ubuntu, user `rahul`; **editor:** VS Code with WSL extension
+- **Synthesis:** Yosys 0.33
+- **STA:** OpenSTA 3.1.0 at `/home/rahul/OpenSTA/build/sta`
+- **PDK:** Nangate45 only (multi-PDK generalization is a possible later extension, out of current scope)
+  - Typical-corner lib: `/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib`
+- **RTL source:** OpenROAD-flow-scripts (ORFS) `flow/designs/`, cherry-picking RTL/SDC files directly (not the full Docker flow)
+- **Project dir:** `~/fyp/` (git initialized, identity configured, remote linked to GitHub)
+- **Docs:** `~/fyp/docs/PROGRESS.md`, `~/fyp/docs/DAILY_LOG.md`
+- **Automation script:** `~/fyp/scripts/run_design.sh`
+  - Does synth -> stat -> SDC -> STA in one command
+  - Args: design folder, top module, clock period
+  - **Single-clock designs only**
+  - Some designs need extras: custom clock port (`ethmac` uses `wb_clk_i`), extra include paths (`jpeg` needs `-I. -Iinclude` on the `read_verilog` line)
+- **Planned ML stack:** NetworkX (graphs), PyTorch Geometric (GNN), XGBoost / scikit-learn (baseline), pandas + matplotlib (analysis). Compute: Colab / Kaggle / local GPU.
+
+---
+
+## 4. Completed work
+
+### Step 1: Toolchain validation
+- RTL -> Yosys synthesis -> gate-level netlist -> OpenSTA timing report confirmed working end to end.
+- A 4-bit counter was mapped to Nangate45 cells and produced real slack values under a 2 ns clock constraint.
+- VS Code connected to WSL2 via the WSL extension; git identity configured.
+- An accidentally nested OpenROAD-flow-scripts clone was cleaned up.
+
+### Step 2: RTL design selection (complete, 8 designs)
+Coverage: combinational vs sequential-heavy, arithmetic vs FSM/control-heavy, varying pipeline depth, single- vs dual-clock.
+
+| Design | Top module | Size / source | Run at | Result |
+|--------|-----------|---------------|--------|--------|
+| `gcd` | (ORFS gcd) | 333 cells | n/a (used for manual trace) | Used for Step 3 and Step 4 validation |
+| `aes` | `aes_cipher_top` | 10,830 cells | 0.82 ns (ORFS default) | WNS -0.71, TNS -177.43 (violating) |
+| | | | 1.55 ns | Fully passing |
+| `dynamic_node` | `dynamic_node_top_wrap` | Single auto-generated pickled-netlist source file | 2.0 ns | WNS -2.34, TNS -720.99 (violating); confirmed `run_design.sh` works on a new design with no manual file writing |
+| `jpeg` | `jpeg_encoder` | 13 plain-Verilog files; needs `-I. -Iinclude` for `dct_cos_table.v` | 1.0 ns | WNS -8.17, TNS -19467.35 (violating) |
+| | | | 10 ns | Fully passing |
+| `uart` | `uart` | Single file | 2 ns | MET, slack +0.91 ns |
+| `spi` | `spi` | Single file | 2 ns | MET, slack +1.45 ns |
+| `ethmac` | `eth_top` | 27 plain-Verilog files, ~12,270 lines (largest design); clock port `wb_clk_i` | 5 ns | WNS -14.68, TNS -2018.78 (violating) |
+| | | | 25 ns | MET, slack +5.32 ns |
+| `fifo` | `fifo` | Async FIFO, dual-clock (`wclk`/`rclk`), gray-code synchronizers, 7 files; 3,205 cells | 4 ns on both clocks | WNS 0.00, TNS 0.00 (passing) |
+
+Notes:
+- `fifo` was **hand-synthesized** (not via `run_design.sh`) with a manual two-clock SDC using `set_clock_groups -asynchronous`.
+- Clock periods are deliberately varied per design (loosened until timing passes) so the dataset contains both violating and passing slack.
+
+**Designs dropped:**
+- `riscv32i` (single-cycle RISC-V core): its `dmem.v` instantiates a `fakeram7_256x32` RAM macro.
+- `swerv`, `tinyRocket`, `bp_quad` and similar multicore/RISC-V designs: depend on fakeram LEF/LIB macros not yet wired into the toolchain. Skipped for now.
+
+### Step 3: Manual end-to-end trace (`gcd`)
+- Completed in a separate conversation.
+
+### Step 4: Graph parser
+- Completed in a separate conversation.
+- Produces a gate-level graph with **gates and flip-flops as distinct node types**.
+- Visually validated by overlaying the actual OpenSTA worst-slack critical path on the full connectivity graph for `gcd`.
+
+---
+
+## 5. Key decisions
+
+- **Prediction target:** per-endpoint slack, as node regression in PyTorch Geometric (consistent with the literature; preferred over per-path slack).
+- **Validate before automating:** one design is traced manually before any automation, to avoid propagating silent errors.
+- **Baseline before GNN:** XGBoost first, so the GNN has a meaningful comparison point.
+- **RTL source:** pre-validated ORFS designs, to avoid unrelated synthesis debugging.
+- **PDK:** Nangate45 only for now.
+- **GNN starting point:** a simple GCN or GraphSAGE architecture.
+
+**Deviation from the synopsis (worth stating in the report):** the synopsis mentions OpenCores / ISPD designs and SkyWater 130nm in places; the implementation uses ORFS designs on Nangate45.
+
+---
+
+## 6. Technical notes
+
+- **CUDD build:** right after cloning, run `find . -exec touch {} +` before `./configure` to reset timestamps; otherwise `aclocal-1.14` errors appear on modern systems.
+- **Planned node features** (beyond gate type, fan-in/fan-out, logic depth): cell intrinsic delay and drive strength (from Liberty), output pin capacitance, fanout branch count per net, depth-from-output (complement to depth-from-input).
+- **Pitfalls hit so far:** pasting file content into the terminal as commands; treating placeholder paths as real paths; git identity not configured; tools not on `$PATH`.
+
+---
+
+## 7. Next steps
+
+1. **Step 5: pipeline automation across all 8 designs** (current focus): one repeatable flow producing netlist, STA slack labels, and graph + features per design.
+   - Note: `fifo` is dual-clock and needs special handling since `run_design.sh` is single-clock only.
+2. **Step 6:** XGBoost baseline on flattened per-endpoint features.
+3. **Step 7:** GNN in PyTorch Geometric (GCN or GraphSAGE first).
+4. Evaluation: MAE, pass/fail classification, inference time vs full STA.
+5. Report writing and presentation.
+
+---
+
+## 8. Reference timeline (from synopsis)
+
+| Weeks | Plan |
+|-------|------|
+| 1-2 | Tool setup, collect RTL, generate netlists + labels; literature review |
+| 3-4 | Feature extraction, build graph representations |
+| 5-7 | XGBoost baseline + GNN development |
+| 8-9 | Training, validation, hyperparameter tuning |
+| 10 | Evaluation: accuracy vs speed against STA |
+| 11 | Report writing |
+| 12 | Buffer, presentation prep |
+
+---
+
+## 9. Literature (from synopsis)
+
+1. Guo et al., "A Timing Engine Inspired GNN Model for Pre-Routing Slack Prediction," DAC 2022
+2. Rao, "Explainable ML Framework for RTL Timing Prediction," Research Square, Jan 2026
+3. Zhao et al., "ML-Based Multi-Corner Timing Prediction for Faster Timing Closure," MDPI Electronics, May 2022
+4. He et al., "Accurate Timing Prediction at Placement Stage with Look-Ahead RC Network," DAC 2022
+5. Li et al., "Pre-Routing Slack Prediction Based on Graph Attention Network," MDPI Automation, May 2025
+6. Bodhe et al., "E2ESlack: An End-to-End Graph-Based Framework for Pre-Routing Slack Prediction," arXiv:2501.07564, Jan 2025
