@@ -1,0 +1,33 @@
+{
+  "design": "spi",
+  "cells": 93,
+  "cell_types": {
+    "INV_X1": 5,
+    "NOR2_X1": 4,
+    "AND3_X1": 3,
+    "AOI21_X1": 10,
+    "OAI21_X1": 2,
+    "MUX2_X1": 17,
+    "AND2_X1": 2,
+    "NAND4_X1": 2,
+    "XNOR2_X1": 1,
+    "AND4_X1": 1,
+    "NAND2_X1": 17,
+    "NAND3_X1": 1,
+    "AOI22_X1": 1,
+    "OAI211_X1": 2,
+    "DFF_X1": 25
+  },
+  "nodes": 103,
+  "edges": 189,
+  "register_endpoints": 25,
+  "output_endpoints": 10,
+  "labels": 35,
+  "slack_min_ns": 1.452,
+  "slack_max_ns": 1.853,
+  "sta_path_edges_checked": 46,
+  "yosys_connectivity_match": true,
+  "endpoint_coverage_complete": true,
+  "isolated_nodes": 0,
+  "combinational_acyclic": true
+}

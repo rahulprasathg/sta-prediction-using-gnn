@@ -1,5 +1,5 @@
-read_verilog dynamic_node.pickle.v
-synth -top dynamic_node_top_wrap
+read_verilog -I. -Iinclude dynamic_node.pickle.v
+synth -flatten -top dynamic_node_top_wrap
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

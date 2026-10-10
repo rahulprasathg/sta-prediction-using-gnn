@@ -14,8 +14,74 @@ def parse_cells(text):
     return cells
 
 def parse_aliases(text):
-    return [(a.strip(), b.strip())
-            for a, b in re.findall(r'^\s*assign\s+(.+?)\s*=\s*(.+?)\s*;', text, re.M)]
+    """Expand direct wire aliases bit-by-bit in flattened Yosys netlists.
+
+    Preserve declared bit order, including ascending buses and escaped names.
+    Reject expressions outside this subset rather than silently losing edges.
+    """
+    identifier = r"(?:\\\S+|[A-Za-z_$][\w$]*)"
+    declarations = {}
+    declaration_re = re.compile(
+        rf"^\s*(?:wire|input|output)\s+(?:\[(\d+):(\d+)\]\s+)?({identifier})\s*;",
+        re.M,
+    )
+    for msb, lsb, name in declaration_re.findall(text):
+        declarations[name] = (int(msb), int(lsb)) if msb else None
+
+    def bit(name, index):
+        # An escaped Verilog identifier ends at whitespace.
+        return f"{name}{' ' if name.startswith(chr(92)) else ''}[{index}]"
+
+    def expand(expr):
+        expr = expr.strip()
+        if expr.startswith('{') and expr.endswith('}'):
+            parts, depth, begin = [], 0, 0
+            body = expr[1:-1]
+            for i, char in enumerate(body):
+                if char == '{':
+                    depth += 1
+                elif char == '}':
+                    depth -= 1
+                elif char == ',' and depth == 0:
+                    parts.extend(expand(body[begin:i]))
+                    begin = i + 1
+            return parts + expand(body[begin:])
+        constant = re.fullmatch(r"(\d+)'([bBhH])([0-9a-fA-FxXzZ]+)", expr)
+        if constant:
+            width, base, digits = constant.groups()
+            if base.lower() == 'h':
+                digits = ''.join(c.lower() * 4 if c.lower() in 'xz'
+                                 else f'{int(c, 16):04b}' for c in digits)
+            elif any(c.lower() not in '01xz' for c in digits):
+                raise ValueError(f'Invalid binary constant: {expr}')
+            width = int(width)
+            pad = digits[0] if digits[0].lower() in 'xz' else '0'
+            return ["1'b" + c.lower() for c in digits.rjust(width, pad)[-width:]]
+        match = re.fullmatch(
+            rf"({identifier})(?:\s*\[(\d+)(?::(\d+))?\])?", expr
+        )
+        if not match:
+            raise ValueError(f'Unsupported alias expression: {expr}')
+        name, first, last = match.groups()
+        if name not in declarations:
+            raise ValueError(f'Undeclared alias signal: {name}')
+        if first is not None:
+            first = int(first)
+            last = int(last) if last is not None else first
+        elif declarations[name] is not None:
+            first, last = declarations[name]
+        else:
+            return [name]
+        step = 1 if last >= first else -1
+        return [bit(name, i) for i in range(first, last + step, step)]
+
+    aliases = []
+    for lhs, rhs in re.findall(r'^\s*assign\s+(.+?)\s*=\s*(.+?)\s*;', text, re.M):
+        left, right = expand(lhs), expand(rhs)
+        if len(left) != len(right):
+            raise ValueError(f'Alias width mismatch: {lhs} = {rhs}')
+        aliases.extend(zip(left, right))
+    return aliases
 
 class UnionFind:
     def __init__(self):

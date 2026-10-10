@@ -1,5 +1,5 @@
 read_verilog -I. -Iinclude spi.v
-synth -top spi
+synth -flatten -top spi
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

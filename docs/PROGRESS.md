@@ -6,7 +6,7 @@
 **Guide:** Dr Madhusudhan KN, Associate Professor, Dept. of ECE
 **Duration:** 12 weeks
 **Repo:** https://github.com/rahulprasathg/sta-prediction-using-gnn.git (branch `main`)
-**Last updated:** 2026-10-08
+**Last updated:** 2026-10-10
 
 ---
 
@@ -74,8 +74,8 @@ Coverage: combinational vs sequential-heavy, arithmetic vs FSM/control-heavy, va
 | `dynamic_node` | `dynamic_node_top_wrap` | Single auto-generated pickled-netlist source file | 2.0 ns | WNS -2.34, TNS -720.99 (violating); confirmed `run_design.sh` works on a new design with no manual file writing |
 | `jpeg` | `jpeg_encoder` | 13 plain-Verilog files; needs `-I. -Iinclude` for `dct_cos_table.v` | 1.0 ns | WNS -8.17, TNS -19467.35 (violating) |
 | | | | 10 ns | Fully passing |
-| `uart` | `uart` | Single file | 2 ns | MET, slack +0.91 ns |
-| `spi` | `spi` | Single file | 2 ns | MET, slack +1.45 ns |
+| `uart` | `uart` | 3 RTL files, 469 flattened cells | 2 ns | MET, minimum endpoint slack +0.8953 ns |
+| `spi` | `spi` | Single file, 93 flattened cells | 2 ns | MET, minimum endpoint slack +1.452 ns |
 | `ethmac` | `eth_top` | 27 plain-Verilog files, ~12,270 lines (largest design); clock port `wb_clk_i` | 5 ns | WNS -14.68, TNS -2018.78 (violating) |
 | | | | 25 ns | MET, slack +5.32 ns |
 | `fifo` | `fifo` | Async FIFO, dual-clock (`wclk`/`rclk`), gray-code synchronizers, 7 files; 3,205 cells | 4 ns on both clocks | WNS 0.00, TNS 0.00 (passing) |
@@ -152,3 +152,22 @@ Notes:
 4. He et al., "Accurate Timing Prediction at Placement Stage with Look-Ahead RC Network," DAC 2022
 5. Li et al., "Pre-Routing Slack Prediction Based on Graph Attention Network," MDPI Automation, May 2025
 6. Bodhe et al., "E2ESlack: An End-to-End Graph-Based Framework for Pre-Routing Slack Prediction," arXiv:2501.07564, Jan 2025
+
+## Validated dataset update — 2026-10-09
+
+GCD, UART, SPI, and dynamic_node now complete synthesis -> OpenSTA endpoint export -> labeled graph.
+
+| Design | Cells | Graph nodes | Graph edges | Register/output labels | Slack range (ns) |
+|--------|-------|-------------|-------------|------------------------|------------------|
+| gcd | 247 | 265 | 564 | 35 / 18 | +0.8989 to +1.516 |
+| uart | 469 | 484 | 1007 | 79 / 15 | +0.8953 to +1.519 |
+| spi | 93 | 103 | 189 | 25 / 10 | +1.452 to +1.853 |
+| dynamic_node | 9902 | 10233 | 22620 | 2257 / 331 | -1.825 to +1.563 |
+
+All four graphs match independent Yosys connectivity; endpoint coverage and all
+exported OpenSTA data-path connections were checked. UART required bit-level
+bus-alias expansion in the parser. The earlier GCD count of 333 cells and
+UART single-file description refer to outdated notes.
+
+Next design: AES. Other designs still require compatibility checks; features,
+constraint metadata, and cross-design dataset preparation remain unfinished.

@@ -27,4 +27,83 @@ Step 5 remains in progress:
 - Add model features and preserve timing constraints with each dataset.
 - Handle FIFO's two-clock constraints separately.
 
-Next milestone: UART parser validation and pipeline run.
+Next milestone at that point: UART parser validation and pipeline run (completed below).
+
+## Update — 2026-10-09: UART pipeline and independent validation
+
+- Ran UART with the updated flattened synthesis flow at a 2 ns clock.
+- Confirmed UART uses uart.v, uart_rx.v, and uart_tx.v (the earlier single-file note was inaccurate).
+- Fixed parse_aliases to expand whole-bus assignments bit-by-bit, preserving
+  declared bit order and escaped identifiers. The previous parser lost the
+  connection from m_axis_tdata to the receiver register bus.
+- Added six regression tests covering escaped bus aliases, ascending ranges,
+  concatenations, slices, constants, and rejected unsupported assignments.
+- UART: 469 cells (79 DFF_X1), 484 graph nodes, 1,007 edges.
+- All 94 endpoints labeled: 79 registers and 15 output bits.
+- Setup/max slack range: +0.8953 to +1.519 ns; WNS/TNS both zero.
+- Independently compared the complete graph with Yosys JSON connectivity,
+  using Liberty-derived pin directions: exact node/edge match.
+- Verified every expected endpoint is labeled once, all output bits have one
+  driver, no isolated nodes, and no combinational cycles after cutting flop outputs.
+- Verified all 735 cell/output edge occurrences in exported OpenSTA data paths.
+- GCD regression: graph nodes, edges, node attributes and labels unchanged
+  (265 nodes, 564 edges, 53 endpoints); independent connectivity and 818
+  OpenSTA data-path edge checks passed.
+- UART artifacts: endpoint_checks.json, endpoint_labels.csv,
+  labeled_graph.json, validation_summary.json alongside constraints and logs.
+- Existing Yosys library warnings concern unsupported scan-flop expressions
+  and ABC library characteristics; the mapped UART uses DFF_X1 only.
+
+Step 5 remains in progress. Next: audit and validate SPI, then the remaining
+designs; add model features and constraint metadata before ML. FIFO still
+requires a separate two-clock flow. No XGBoost or GNN training has started.
+
+
+## Update — 2026-10-09: SPI pipeline and independent validation
+
+- Ran SPI through the existing flattened synthesis, OpenSTA, and dataset flow
+  at its existing 2 ns clock, with 0.4 ns input and output delays.
+- No additional parser changes were required after the UART bus-alias fix.
+- Mapped netlist: 93 cells, including 25 DFF_X1 registers.
+- Graph: 103 nodes and 189 edges; all 35 endpoints labeled (25 registers,
+  10 output bits). Setup/max slack: +1.452 to +1.853 ns; WNS/TNS zero.
+- Independently matched every graph node and edge against Yosys JSON
+  connectivity using Liberty-derived cell pin directions.
+- Verified complete endpoint coverage, exactly one driver per output bit,
+  no isolated nodes, no unexplained undriven nets, and no combinational cycles
+  after cutting register outputs.
+- Verified all 46 cell/output edge occurrences in exported OpenSTA data paths,
+  saved label values, finite slacks, and required-minus-arrival consistency.
+- Saved designs/spi/endpoint_checks.json, endpoint_labels.csv,
+  labeled_graph.json, and validation_summary.json.
+
+Validated designs: GCD, UART, SPI. Step 5 remains in progress.
+Next: audit dynamic_node and validate its pipeline with its existing constraints.
+Remaining designs also include AES, JPEG, ethmac, and the dual-clock FIFO.
+Model features, constraint metadata, and cross-design dataset preparation are
+still required before XGBoost/GNN training.
+
+
+## Update — 2026-10-10: dynamic_node pipeline and independent validation
+
+- Ran dynamic_node_top_wrap through flattened synthesis and endpoint dataset
+  generation at the existing 2 ns clock and 0.4 ns input/output delays.
+- No additional parser changes were needed. All 9,902 cells use supported
+  output pins; all 2,257 registers are DFF_X1.
+- Graph: 10,233 nodes, 22,620 edges. All 2,588 endpoints have labels:
+  2,257 registers and 331 output bits.
+- Setup/max endpoint slack: -1.825 to +1.563 ns; reported WNS -1.83 ns,
+  TNS -622.66 ns. Earlier timing figures predate this flattened run.
+- Exact node/edge match against independent Yosys JSON connectivity using
+  Liberty pin directions; complete endpoint coverage and one driver per output.
+- No isolated nodes, unexplained undriven nets, or combinational cycles after
+  cutting register outputs. Checked 14,457 exported STA path edge occurrences,
+  finite labels, and required-minus-arrival consistency.
+- Saved endpoint_checks.json, endpoint_labels.csv, labeled_graph.json and
+  validation_summary.json in designs/dynamic_node; saved the repeatable
+  validator as scripts/validate_dynamic_node.py.
+
+Completed dataset validation: GCD, UART, SPI, dynamic_node. Next: AES.
+Step 5 remains in progress; JPEG, ethmac and dual-clock FIFO also remain.
+Numerical model features, constraint metadata and cross-design dataset splits
+are still required before model training. Changes have not been committed/pushed.
