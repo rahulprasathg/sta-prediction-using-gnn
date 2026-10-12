@@ -107,3 +107,33 @@ Completed dataset validation: GCD, UART, SPI, dynamic_node. Next: AES.
 Step 5 remains in progress; JPEG, ethmac and dual-clock FIFO also remain.
 Numerical model features, constraint metadata and cross-design dataset splits
 are still required before model training. Changes have not been committed/pushed.
+
+## Update — 2026-10-12: All eight designs validated
+
+Completed graph and endpoint-label validation for GCD, UART, SPI,
+dynamic_node, AES, JPEG, Ethernet MAC, and FIFO.
+
+| Design | Nodes | Edges | Labeled endpoints |
+|--------|------:|------:|------------------:|
+| AES | 10977 | 28951 | 691 |
+| JPEG | 61848 | 138350 | 4403 |
+| Ethernet MAC | 36909 | 82770 | 10629 |
+| FIFO | 3784 | 7721 | 1094 |
+
+- Added decimal-constant parsing and a regression test; all seven tests passed.
+- Preserved constant outputs as unlabeled output nodes.
+- Excluded asynchronous set/reset checks from data-slack targets.
+- Verified graph connectivity independently against Yosys and checked
+  exported OpenSTA data-path connections.
+- JPEG: one constant output and 66 asynchronous checks excluded.
+- Ethernet MAC: two constant outputs and 28 verified cross-clock register
+  exclusions. Clocks: WB 25 ns, TX/RX 40 ns, mutually asynchronous.
+  Management I/O uses simplified core-level timing assumptions.
+- FIFO: fully flattened, with asynchronous 4 ns read/write clocks and
+  12 verified cross-clock register exclusions. Read-output timing is
+  relative to rclk; write-clock-to-read-output paths are excluded.
+- Ethernet MAC and FIFO external reset timing is excluded.
+
+Step 5 remains in progress: numerical features, constraint metadata,
+and cross-design dataset preparation are still required.
+XGBoost and GNN training have not started.

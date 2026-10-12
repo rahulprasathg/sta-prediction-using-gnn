@@ -35,6 +35,13 @@ class AliasTests(unittest.TestCase):
             with self.subTest(text=text), self.assertRaises(ValueError):
                 parse_aliases(text)
 
+    def test_decimal_constant(self):
+        text = "wire [31:0] a;\nassign a = 32'd536870912;"
+        expected = [
+            (f"a[{i}]", "1'b1" if i == 29 else "1'b0")
+            for i in range(31, -1, -1)
+        ]
+        self.assertEqual(parse_aliases(text), expected)
 
 if __name__ == '__main__':
     unittest.main()

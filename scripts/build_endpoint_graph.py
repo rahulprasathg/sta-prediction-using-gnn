@@ -27,10 +27,33 @@ def build_endpoint_graph(path):
             if msb else [name]
         )
         for port in ports:
-            sources = set(drivers.get(uf.find(port), []))
-            if len(sources) != 1:
-                raise ValueError(f"{port}: expected one driver, got {sources}")
+            net = uf.find(port)
+            sources = set(drivers.get(net, []))
             node = "port:" + port
+
+            constants = {
+                value for value in ("0", "1")
+                if uf.find("1'b" + value) == net
+                or uf.find("1'h" + value) == net
+            }
+
+            if constants:
+                if len(constants) != 1 or sources:
+                    raise ValueError(
+                        f"{port}: conflicting constant or cell drivers"
+                    )
+                G.add_node(
+                    node,
+                    cell_type="OUTPUT_PORT",
+                    node_type="output",
+                    constant_value=next(iter(constants)),
+                )
+                continue
+
+            if len(sources) != 1:
+                raise ValueError(
+                    f"{port}: expected one driver, got {sources}"
+                )
             G.add_node(node, cell_type="OUTPUT_PORT", node_type="output")
             G.add_edge(next(iter(sources)), node)
 

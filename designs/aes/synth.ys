@@ -1,11 +1,11 @@
-read_verilog aes_cipher_top.v
-read_verilog aes_inv_cipher_top.v
-read_verilog aes_inv_sbox.v
-read_verilog aes_key_expand_128.v
-read_verilog aes_rcon.v
-read_verilog aes_sbox.v
-read_verilog timescale.v
-synth -top aes_cipher_top
+read_verilog -I. -Iinclude aes_cipher_top.v
+read_verilog -I. -Iinclude aes_inv_cipher_top.v
+read_verilog -I. -Iinclude aes_inv_sbox.v
+read_verilog -I. -Iinclude aes_key_expand_128.v
+read_verilog -I. -Iinclude aes_rcon.v
+read_verilog -I. -Iinclude aes_sbox.v
+read_verilog -I. -Iinclude timescale.v
+synth -flatten -top aes_cipher_top
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

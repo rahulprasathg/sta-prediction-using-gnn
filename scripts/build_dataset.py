@@ -25,6 +25,13 @@ for node in G:
 seen = set()
 for check in checks:
     endpoint = check["endpoint"]
+        # Exclude asynchronous set/reset checks from data-slack targets.
+    if (
+        check["type"] == "check"
+        and check.get("path_group") == "asynchronous"
+        and endpoint.endswith(("/SN", "/RN"))
+    ):
+        continue
     if check["path_type"] != "max":
         raise ValueError(f"Expected setup/max check: {endpoint}")
 

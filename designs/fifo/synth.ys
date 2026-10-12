@@ -5,7 +5,10 @@ read_verilog rptr_empty.v
 read_verilog sync_r2w.v
 read_verilog sync_w2r.v
 read_verilog wptr_full.v
-synth -top fifo
+hierarchy -top fifo
+setattr -mod -unset keep_hierarchy
+setattr -unset keep_hierarchy
+synth -flatten -top fifo
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

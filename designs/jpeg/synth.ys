@@ -12,7 +12,7 @@ read_verilog -I. -Iinclude jpeg_rle1.v
 read_verilog -I. -Iinclude jpeg_rzs.v
 read_verilog -I. -Iinclude timescale.v
 read_verilog -I. -Iinclude zigzag.v
-synth -top jpeg_encoder
+synth -flatten -top jpeg_encoder
 dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
 write_verilog -noattr netlist.v

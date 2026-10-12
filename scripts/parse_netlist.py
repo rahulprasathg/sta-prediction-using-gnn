@@ -46,6 +46,12 @@ def parse_aliases(text):
                     parts.extend(expand(body[begin:i]))
                     begin = i + 1
             return parts + expand(body[begin:])
+        decimal = re.fullmatch(r"(\d+)'[dD]([0-9_]+)", expr)
+        if decimal:
+            width = int(decimal.group(1))
+            value = int(decimal.group(2).replace("_", ""))
+            digits = format(value, f"0{width}b")[-width:]
+            return ["1'b" + digit for digit in digits]
         constant = re.fullmatch(r"(\d+)'([bBhH])([0-9a-fA-FxXzZ]+)", expr)
         if constant:
             width, base, digits = constant.groups()
