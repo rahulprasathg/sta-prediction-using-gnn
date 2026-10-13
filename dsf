@@ -1,0 +1,15 @@
+designs/dynamic_node/constraint.sdc
+designs/dynamic_node/sta.tcl
+designs/dynamic_node/synth.ys
+designs/dynamic_node/validation_summary.json
+designs/spi/sta.tcl
+designs/spi/synth.ys
+designs/spi/validation_summary.json
+designs/uart/sta.tcl
+designs/uart/synth.ys
+designs/uart/validation_summary.json
+docs/DAILY_LOG.md
+docs/PROGRESS.md
+scripts/parse_netlist.py
+scripts/validate_dynamic_node.py
+tests/test_parse_aliases.py

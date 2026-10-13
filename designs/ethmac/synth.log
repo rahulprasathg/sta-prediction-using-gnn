@@ -5970,8 +5970,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.10 sec
-ABC: Memory =   11.38 MB. Time =     0.10 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.09 sec
+ABC: Memory =   11.38 MB. Time =     0.09 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -6072,6 +6072,6 @@ Dumping module `\eth_top'.
      XOR2_X1                       147
 
 Warnings: 41 unique messages, 105 total
-End of script. Logfile hash: bb4e2dc7cb, CPU: user 16.98s system 0.17s, MEM: 132.84 MB peak
+End of script. Logfile hash: ea35716584, CPU: user 17.00s system 0.24s, MEM: 133.25 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 36% 2x abc (9 sec), 18% 53x opt_expr (4 sec), ...
+Time spent: 37% 2x abc (9 sec), 19% 53x opt_expr (4 sec), ...

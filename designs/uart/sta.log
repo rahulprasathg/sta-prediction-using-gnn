@@ -4,8 +4,8 @@ License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 This is free software, and you are free to change and redistribute it
 under certain conditions; type `show_copying' for details. 
 This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
-Startpoint: uart_tx_inst/_743_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: uart_tx_inst/_743_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _1571_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1614_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -13,32 +13,32 @@ Path Type: max
 ---------------------------------------------------------
    0.00    0.00   clock clk (rise edge)
    0.00    0.00   clock network delay (ideal)
-   0.00    0.00 ^ uart_tx_inst/_743_/CK (DFF_X1)
-   0.08    0.08 v uart_tx_inst/_743_/Q (DFF_X1)
-   0.13    0.21 v uart_tx_inst/_579_/ZN (OR4_X1)
-   0.13    0.34 ^ uart_tx_inst/_582_/ZN (NOR4_X1)
-   0.06    0.40 v uart_tx_inst/_584_/ZN (NAND4_X1)
-   0.14    0.54 v uart_tx_inst/_588_/ZN (OR4_X1)
-   0.17    0.71 ^ uart_tx_inst/_591_/ZN (NOR4_X1)
-   0.11    0.81 v uart_tx_inst/_593_/ZN (NAND2_X1)
-   0.21    1.03 ^ uart_tx_inst/_598_/ZN (OAI21_X1)
-   0.01    1.04 v uart_tx_inst/_605_/ZN (AOI21_X1)
-   0.00    1.04 v uart_tx_inst/_743_/D (DFF_X1)
-           1.04   data arrival time
+   0.00    0.00 ^ _1571_/CK (DFF_X1)
+   0.08    0.08 v _1571_/Q (DFF_X1)
+   0.12    0.21 v _1213_/ZN (OR4_X1)
+   0.07    0.27 v _1214_/ZN (OR2_X1)
+   0.14    0.41 v _1217_/ZN (OR4_X1)
+   0.13    0.54 v _1222_/ZN (OR4_X1)
+   0.15    0.69 ^ _1224_/ZN (NOR2_X1)
+   0.05    0.74 v _1352_/ZN (OAI21_X1)
+   0.27    1.01 ^ _1482_/ZN (AOI211_X1)
+   0.03    1.04 v _1483_/ZN (NAND3_X1)
+   0.03    1.07 ^ _1484_/ZN (OAI21_X1)
+   0.00    1.07 ^ _1614_/D (DFF_X1)
+           1.07   data arrival time
 
    2.00    2.00   clock clk (rise edge)
    0.00    2.00   clock network delay (ideal)
    0.00    2.00   clock reconvergence pessimism
-           2.00 ^ uart_tx_inst/_743_/CK (DFF_X1)
-  -0.05    1.95   library setup time
-           1.95   data required time
+           2.00 ^ _1614_/CK (DFF_X1)
+  -0.04    1.96   library setup time
+           1.96   data required time
 ---------------------------------------------------------
-           1.95   data required time
-          -1.04   data arrival time
+           1.96   data required time
+          -1.07   data arrival time
 ---------------------------------------------------------
-           0.91   slack (MET)
+           0.90   slack (MET)
 
 
 wns max 0.00
 tns max 0.00
-% 

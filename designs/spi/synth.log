@@ -127,28 +127,30 @@ Cleaned up 5 empty switches.
 2.2.12. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.3. Executing OPT_EXPR pass (perform const folding).
+2.3. Executing FLATTEN pass (flatten design).
+
+2.4. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 0 unused cells and 68 unused wires.
 <suppressed ~1 debug messages>
 
-2.5. Executing CHECK pass (checking for obvious problems).
+2.6. Executing CHECK pass (checking for obvious problems).
 Checking module spi...
 Found and reported 0 problems.
 
-2.6. Executing OPT pass (performing simple optimizations).
+2.7. Executing OPT pass (performing simple optimizations).
 
-2.6.1. Executing OPT_EXPR pass (perform const folding).
+2.7.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.6.2. Executing OPT_MERGE pass (detect identical cells).
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -169,27 +171,27 @@ Running muxtree optimizer on module \spi..
 Removed 13 multiplexer ports.
 <suppressed ~5 debug messages>
 
-2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.6.5. Executing OPT_MERGE pass (detect identical cells).
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 0 unused cells and 13 unused wires.
 <suppressed ~1 debug messages>
 
-2.6.8. Executing OPT_EXPR pass (perform const folding).
+2.7.8. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
 
-2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -197,53 +199,53 @@ Running muxtree optimizer on module \spi..
 Removed 0 multiplexer ports.
 <suppressed ~5 debug messages>
 
-2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.6.12. Executing OPT_MERGE pass (detect identical cells).
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.6.15. Executing OPT_EXPR pass (perform const folding).
+2.7.15. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.6.16. Finished OPT passes. (There is nothing left to do.)
+2.7.16. Finished OPT passes. (There is nothing left to do.)
 
-2.7. Executing FSM pass (extract and optimize FSM).
+2.8. Executing FSM pass (extract and optimize FSM).
 
-2.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
 
-2.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
 
-2.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
 
-2.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
 
-2.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
 
-2.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
 
-2.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
 
-2.8. Executing OPT pass (performing simple optimizations).
+2.9. Executing OPT pass (performing simple optimizations).
 
-2.8.1. Executing OPT_EXPR pass (perform const folding).
+2.9.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.8.2. Executing OPT_MERGE pass (detect identical cells).
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -251,15 +253,15 @@ Running muxtree optimizer on module \spi..
 Removed 0 multiplexer ports.
 <suppressed ~5 debug messages>
 
-2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.8.5. Executing OPT_MERGE pass (detect identical cells).
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
 Adding SRST signal on $procdff$110 ($dff) from module spi (D = \miso_d, Q = \miso_q, rval = 1'1).
 Adding EN signal on $auto$ff.cc:266:slice$111 ($sdff) from module spi (D = \miso_d, Q = \miso_q).
 Adding SRST signal on $procdff$109 ($dff) from module spi (D = \dout_d, Q = \dout_q, rval = 8'00000000).
@@ -269,18 +271,18 @@ Adding EN signal on $auto$ff.cc:266:slice$125 ($sdff) from module spi (D = $add$
 Adding SRST signal on $procdff$107 ($dff) from module spi (D = $3\done_d[0:0], Q = \done_q, rval = 1'0).
 Adding EN signal on $procdff$106 ($dff) from module spi (D = \data_d, Q = \data_q).
 
-2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 11 unused cells and 11 unused wires.
 <suppressed ~15 debug messages>
 
-2.8.8. Executing OPT_EXPR pass (perform const folding).
+2.9.8. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 <suppressed ~2 debug messages>
 
-2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+2.9.9. Rerunning OPT passes. (Maybe there is more to do..)
 
-2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -288,50 +290,50 @@ Running muxtree optimizer on module \spi..
 Removed 0 multiplexer ports.
 <suppressed ~3 debug messages>
 
-2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.8.12. Executing OPT_MERGE pass (detect identical cells).
+2.9.12. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+2.9.13. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.8.15. Executing OPT_EXPR pass (perform const folding).
+2.9.15. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.8.16. Finished OPT passes. (There is nothing left to do.)
+2.9.16. Finished OPT passes. (There is nothing left to do.)
 
-2.9. Executing WREDUCE pass (reducing word size of cells).
+2.10. Executing WREDUCE pass (reducing word size of cells).
 
-2.10. Executing PEEPOPT pass (run peephole optimizers).
+2.11. Executing PEEPOPT pass (run peephole optimizers).
 
-2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.12. Executing ALUMACC pass (create $alu and $macc cells).
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
 Extracting $alu and $macc cells in module spi:
   creating $macc model for $add$spi.v:68$4 ($add).
   creating $alu model for $macc $add$spi.v:68$4.
   creating $alu cell for $add$spi.v:68$4: $auto$alumacc.cc:485:replace_alu$137
   created 1 $alu and 0 $macc cells.
 
-2.13. Executing SHARE pass (SAT-based resource sharing).
+2.14. Executing SHARE pass (SAT-based resource sharing).
 
-2.14. Executing OPT pass (performing simple optimizations).
+2.15. Executing OPT pass (performing simple optimizations).
 
-2.14.1. Executing OPT_EXPR pass (perform const folding).
+2.15.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.14.2. Executing OPT_MERGE pass (detect identical cells).
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -339,85 +341,85 @@ Running muxtree optimizer on module \spi..
 Removed 0 multiplexer ports.
 <suppressed ~3 debug messages>
 
-2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.14.5. Executing OPT_MERGE pass (detect identical cells).
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.14.8. Executing OPT_EXPR pass (perform const folding).
+2.15.8. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.14.9. Finished OPT passes. (There is nothing left to do.)
+2.15.9. Finished OPT passes. (There is nothing left to do.)
 
-2.15. Executing MEMORY pass.
+2.16. Executing MEMORY pass.
 
-2.15.1. Executing OPT_MEM pass (optimize memories).
+2.16.1. Executing OPT_MEM pass (optimize memories).
 Performed a total of 0 transformations.
 
-2.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
 Performed a total of 0 transformations.
 
-2.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
 
-2.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
 
-2.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
 
-2.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
 
-2.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
 Performed a total of 0 transformations.
 
-2.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
 
-2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.17. Executing OPT pass (performing simple optimizations).
+2.18. Executing OPT pass (performing simple optimizations).
 
-2.17.1. Executing OPT_EXPR pass (perform const folding).
+2.18.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 <suppressed ~5 debug messages>
 
-2.17.2. Executing OPT_MERGE pass (detect identical cells).
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 0 unused cells and 4 unused wires.
 <suppressed ~1 debug messages>
 
-2.17.5. Finished fast OPT passes.
+2.18.5. Finished fast OPT passes.
 
-2.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
 
-2.19. Executing OPT pass (performing simple optimizations).
+2.20. Executing OPT pass (performing simple optimizations).
 
-2.19.1. Executing OPT_EXPR pass (perform const folding).
+2.20.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.19.2. Executing OPT_MERGE pass (detect identical cells).
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \spi..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -425,29 +427,29 @@ Running muxtree optimizer on module \spi..
 Removed 0 multiplexer ports.
 <suppressed ~1 debug messages>
 
-2.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \spi.
 Performed a total of 0 changes.
 
-2.19.5. Executing OPT_MERGE pass (detect identical cells).
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.19.6. Executing OPT_SHARE pass.
+2.20.6. Executing OPT_SHARE pass.
 
-2.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 
-2.19.9. Executing OPT_EXPR pass (perform const folding).
+2.20.9. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.19.10. Finished OPT passes. (There is nothing left to do.)
+2.20.10. Finished OPT passes. (There is nothing left to do.)
 
-2.20. Executing TECHMAP pass (map to technology primitives).
+2.21. Executing TECHMAP pass (map to technology primitives).
 
-2.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
 Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
 Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
 Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
@@ -475,7 +477,7 @@ Generating RTLIL representation for module `\_90_demux'.
 Generating RTLIL representation for module `\_90_lut'.
 Successfully finished Verilog frontend.
 
-2.20.2. Continuing TECHMAP pass.
+2.21.2. Continuing TECHMAP pass.
 Using extmapper simplemap for cells of type $logic_not.
 Using extmapper simplemap for cells of type $logic_and.
 Using extmapper simplemap for cells of type $eq.
@@ -498,32 +500,32 @@ Using extmapper simplemap for cells of type $or.
 No more expansions possible.
 <suppressed ~240 debug messages>
 
-2.21. Executing OPT pass (performing simple optimizations).
+2.22. Executing OPT pass (performing simple optimizations).
 
-2.21.1. Executing OPT_EXPR pass (perform const folding).
+2.22.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 <suppressed ~28 debug messages>
 
-2.21.2. Executing OPT_MERGE pass (detect identical cells).
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 <suppressed ~21 debug messages>
 Removed a total of 7 cells.
 
-2.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 1 unused cells and 43 unused wires.
 <suppressed ~2 debug messages>
 
-2.21.5. Finished fast OPT passes.
+2.22.5. Finished fast OPT passes.
 
-2.22. Executing ABC pass (technology mapping using ABC).
+2.23. Executing ABC pass (technology mapping using ABC).
 
-2.22.1. Extracting gate netlist of module `\spi' to `<abc-temp-dir>/input.blif'..
+2.23.1. Extracting gate netlist of module `\spi' to `<abc-temp-dir>/input.blif'..
 Extracted 39 gates and 62 wires to a netlist network with 23 inputs and 18 outputs.
 
-2.22.1.1. Executing ABC.
+2.23.1.1. Executing ABC.
 Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
@@ -535,7 +537,7 @@ ABC: + dretime
 ABC: + map 
 ABC: + write_blif <abc-temp-dir>/output.blif 
 
-2.22.1.2. Re-integrating ABC results.
+2.23.1.2. Re-integrating ABC results.
 ABC RESULTS:               NOT cells:        2
 ABC RESULTS:             ORNOT cells:        1
 ABC RESULTS:                OR cells:        4
@@ -549,34 +551,34 @@ ABC RESULTS:           input signals:       23
 ABC RESULTS:          output signals:       18
 Removing temp directory.
 
-2.23. Executing OPT pass (performing simple optimizations).
+2.24. Executing OPT pass (performing simple optimizations).
 
-2.23.1. Executing OPT_EXPR pass (perform const folding).
+2.24.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module spi.
 
-2.23.2. Executing OPT_MERGE pass (detect identical cells).
+2.24.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\spi'.
 Removed a total of 0 cells.
 
-2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+2.24.3. Executing OPT_DFF pass (perform DFF optimizations).
 
-2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+2.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \spi..
 Removed 0 unused cells and 55 unused wires.
 <suppressed ~1 debug messages>
 
-2.23.5. Finished fast OPT passes.
+2.24.5. Finished fast OPT passes.
 
-2.24. Executing HIERARCHY pass (managing design hierarchy).
+2.25. Executing HIERARCHY pass (managing design hierarchy).
 
-2.24.1. Analyzing design hierarchy..
+2.25.1. Analyzing design hierarchy..
 Top module:  \spi
 
-2.24.2. Analyzing design hierarchy..
+2.25.2. Analyzing design hierarchy..
 Top module:  \spi
 Removed 0 unused modules.
 
-2.25. Printing statistics.
+2.26. Printing statistics.
 
 === spi ===
 
@@ -602,7 +604,7 @@ Removed 0 unused modules.
      $_SDFF_PP0_                     1
      $_XOR_                          2
 
-2.26. Executing CHECK pass (checking for obvious problems).
+2.27. Executing CHECK pass (checking for obvious problems).
 Checking module spi...
 Found and reported 0 problems.
 
@@ -718,7 +720,7 @@ ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
 ABC: + read_lib -w /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.09 sec
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -763,8 +765,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.12 sec
-ABC: Memory =   11.38 MB. Time =     0.12 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.13 sec
+ABC: Memory =   11.38 MB. Time =     0.13 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -837,6 +839,6 @@ Dumping module `\spi'.
      XNOR2_X1                        1
 
 Warnings: 8 unique messages, 72 total
-End of script. Logfile hash: 9012fd4892, CPU: user 0.39s system 0.15s, MEM: 28.00 MB peak
+End of script. Logfile hash: 975d72f2f8, CPU: user 0.28s system 0.05s, MEM: 28.25 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 44% 2x abc (0 sec), 31% 1x dfflibmap (0 sec), ...
+Time spent: 53% 2x abc (0 sec), 22% 1x dfflibmap (0 sec), ...

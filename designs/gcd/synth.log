@@ -929,7 +929,7 @@ ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
 ABC: + read_lib -w /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Parsing finished successfully.  Parsing time =     0.06 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -974,8 +974,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.13 sec
-ABC: Memory =   11.38 MB. Time =     0.13 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -1054,6 +1054,6 @@ Dumping module `\gcd'.
      XOR2_X1                         1
 
 Warnings: 8 unique messages, 72 total
-End of script. Logfile hash: 29c0a366cc, CPU: user 0.54s system 0.08s, MEM: 28.75 MB peak
+End of script. Logfile hash: 41d9d97fb1, CPU: user 0.41s system 0.05s, MEM: 29.12 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 42% 2x abc (0 sec), 18% 1x dfflibmap (0 sec), ...
+Time spent: 41% 2x abc (0 sec), 16% 1x dfflibmap (0 sec), ...

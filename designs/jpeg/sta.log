@@ -5,8 +5,7 @@ This is free software, and you are free to change and redistribute it
 under certain conditions; type `show_copying' for details. 
 This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
 Startpoint: rst (input port clocked by clk)
-Endpoint: fdct_zigzag/dct_mod/_189_
-          (recovery check against rising-edge clock clk)
+Endpoint: _190885_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
 
@@ -16,26 +15,24 @@ Path Type: max
    0.00    0.00   clock network delay (ideal)
    0.20    0.20 ^ input external delay
    0.00    0.20 ^ rst (in)
-   0.00    0.20 ^ fdct_zigzag/dct_mod/_189_/SN (DFFS_X1)
+   0.00    0.20 ^ _190885_/SN (DFFS_X1)
            0.20   data arrival time
 
-   1.00    1.00   clock clk (rise edge)
-   0.00    1.00   clock network delay (ideal)
-   0.00    1.00   clock reconvergence pessimism
-           1.00 ^ fdct_zigzag/dct_mod/_189_/CK (DFFS_X1)
-   0.04    1.04   library recovery time
-           1.04   data required time
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _190885_/CK (DFFS_X1)
+   0.04   10.04   library recovery time
+          10.04   data required time
 ---------------------------------------------------------
-           1.04   data required time
+          10.04   data required time
           -0.20   data arrival time
 ---------------------------------------------------------
-           0.84   slack (MET)
+           9.84   slack (MET)
 
 
-Startpoint: fdct_zigzag/dct_mod/_198_
-            (rising edge-triggered flip-flop clocked by clk)
-Endpoint: fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_3087_
-          (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _190884_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _191596_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -43,47 +40,26 @@ Path Type: max
 ---------------------------------------------------------
    0.00    0.00   clock clk (rise edge)
    0.00    0.00   clock network delay (ideal)
-   0.00    0.00 ^ fdct_zigzag/dct_mod/_198_/CK (DFFR_X1)
-   6.90    6.90 ^ fdct_zigzag/dct_mod/_198_/Q (DFFR_X1)
-   0.88    7.78 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2281_/ZN (NAND2_X1)
-   0.34    8.12 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2283_/Z (XOR2_X1)
-   0.08    8.20 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2285_/ZN (XNOR2_X1)
-   0.07    8.27 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2288_/ZN (XNOR2_X1)
-   0.07    8.35 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2290_/Z (XOR2_X1)
-   0.07    8.41 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2313_/ZN (OR3_X1)
-   0.04    8.45 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2315_/ZN (AND3_X1)
-   0.08    8.54 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2318_/ZN (OR3_X1)
-   0.04    8.58 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2320_/ZN (AND3_X1)
-   0.09    8.67 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2323_/ZN (OR3_X1)
-   0.04    8.71 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2325_/ZN (AOI21_X1)
-   0.02    8.73 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2332_/ZN (OAI21_X1)
-   0.05    8.78 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2386_/ZN (AOI21_X1)
-   0.03    8.81 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2444_/ZN (OAI21_X1)
-   0.05    8.86 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2506_/ZN (AOI21_X1)
-   0.03    8.89 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2567_/ZN (OAI21_X1)
-   0.05    8.94 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2628_/ZN (AOI21_X1)
-   0.03    8.97 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2690_/ZN (OAI21_X1)
-   0.04    9.01 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2750_/ZN (AOI21_X1)
-   0.01    9.03 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2812_/ZN (NOR2_X1)
-   0.04    9.07 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2816_/ZN (AOI21_X1)
-   0.02    9.09 v fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2869_/ZN (OAI21_X1)
-   0.04    9.13 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_2903_/ZN (OAI22_X1)
-   0.00    9.13 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_3087_/D (DFF_X1)
-           9.13   data arrival time
+   0.00    0.00 ^ _190884_/CK (DFFR_X1)
+   5.88    5.88 ^ _190884_/Q (DFFR_X1)
+  32.91   38.79 v _132358_/ZN (INV_X1)
+   3.88   42.67 v _150259_/Z (MUX2_X1)
+   0.14   42.81 ^ _150260_/ZN (OAI21_X1)
+   0.00   42.81 ^ _191596_/D (DFF_X1)
+          42.81   data arrival time
 
-   1.00    1.00   clock clk (rise edge)
-   0.00    1.00   clock network delay (ideal)
-   0.00    1.00   clock reconvergence pessimism
-           1.00 ^ fdct_zigzag/dct_mod/dct_block_0/dct_unit_1/macu/_3087_/CK (DFF_X1)
-  -0.04    0.96   library setup time
-           0.96   data required time
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _191596_/CK (DFF_X1)
+  -0.07    9.93   library setup time
+           9.93   data required time
 ---------------------------------------------------------
-           0.96   data required time
-          -9.13   data arrival time
+           9.93   data required time
+         -42.81   data arrival time
 ---------------------------------------------------------
-          -8.17   slack (VIOLATED)
+         -32.89   slack (VIOLATED)
 
 
-wns max -8.17
-tns max -19467.35
-% 
+wns max -32.89
+tns max -20660.09

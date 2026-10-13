@@ -1,0 +1,65 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _288_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock blif_clk_net (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.40    0.40 v input external delay
+   0.00    0.40 v blif_reset_net (in)
+   0.01    0.41 ^ _220_/ZN (INV_X1)
+   0.00    0.41 ^ _288_/RN (DFFR_X1)
+           0.41   data arrival time
+
+   2.00    2.00   clock blif_clk_net (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _288_/CK (DFFR_X1)
+   0.05    2.05   library recovery time
+           2.05   data required time
+---------------------------------------------------------
+           2.05   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           1.64   slack (MET)
+
+
+Startpoint: G0 (input port clocked by blif_clk_net)
+Endpoint: _297_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock blif_clk_net (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.40    0.40 v input external delay
+   0.00    0.40 v G0 (in)
+   0.06    0.46 ^ _241_/ZN (AOI211_X1)
+   0.04    0.49 ^ _242_/ZN (AND2_X1)
+   0.00    0.49 ^ _297_/D (DFFR_X1)
+           0.49   data arrival time
+
+   2.00    2.00   clock blif_clk_net (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _297_/CK (DFFR_X1)
+  -0.03    1.97   library setup time
+           1.97   data required time
+---------------------------------------------------------
+           1.97   data required time
+          -0.49   data arrival time
+---------------------------------------------------------
+           1.47   slack (MET)
+
+
+wns max 0.00
+tns max 0.00

@@ -1,0 +1,14 @@
+endpoint,endpoint_kind,graph_node,slack_ns
+_525_/D,register,_525_,1.369
+_526_/D,register,_526_,1.375
+_527_/D,register,_527_,1.462
+_528_/D,register,_528_,1.63
+_529_/D,register,_529_,1.6580000000000001
+_530_/D,register,_530_,1.618
+cblank,output,port:cblank,1.2690000000000001
+cclr,output,port:cclr,1.291
+csm,output,port:csm,1.365
+csync,output,port:csync,1.25
+pc,output,port:pc,1.2790000000000001
+pclr,output,port:pclr,1.302
+vsync,output,port:vsync,1.3190000000000002

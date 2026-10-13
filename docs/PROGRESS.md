@@ -201,3 +201,31 @@ dynamic_node, AES, JPEG, Ethernet MAC, and FIFO.
 Step 5 remains in progress: numerical features, constraint metadata,
 and cross-design dataset preparation are still required.
 XGBoost and GNN training have not started.
+
+## 2026-10-13 — Five ISCAS’89 designs validated
+
+Source: https://github.com/bluesceada/iscas89_hl_verilog
+Files: ISCAS89/{s298,s344,s386,s400,s510}.v
+
+All five use top module <design>_bench, rising-edge blif_clk_net
+at 2 ns, and active-high asynchronous blif_reset_net.
+Input/output delays are 0.4 ns under the current pipeline constraints.
+
+| Design | Nodes | Edges | Register/output labels | Slack range (ns) | Async checks excluded |
+|--------|------:|------:|------------------------|------------------|----------------------:|
+| s298 | 95 | 179 | 14 / 6 | +1.474 to +1.604 | 14 |
+| s344 | 107 | 192 | 15 / 11 | +1.387 to +1.541 | 15 |
+| s386 | 104 | 225 | 6 / 7 | +1.047 to +1.463 | 6 |
+| s400 | 131 | 247 | 21 / 6 | +1.449 to +1.541 | 21 |
+| s510 | 149 | 368 | 6 / 7 | +1.250 to +1.658 | 6 |
+
+- Independent Yosys connectivity, endpoint coverage, slack consistency,
+  exported data-path edges, and combinational acyclicity checks passed.
+- Asynchronous reset checks were excluded from data-slack labels.
+- No constant outputs or isolated nodes were found in these five designs.
+- s400 CLR remains a timed functional input.
+- Existing constant-output handling and verified cross-clock exclusions
+  for earlier designs remain unchanged.
+- Total validated designs: 13. Generated datasets included in version control.
+- Numerical features, constraint metadata, and cross-design dataset
+  preparation remain pending.

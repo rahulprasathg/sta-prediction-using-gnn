@@ -1,0 +1,6 @@
+read_verilog -I. -Iinclude s510.v
+synth -flatten -top s510_bench
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+write_verilog -noattr netlist.v
+stat
