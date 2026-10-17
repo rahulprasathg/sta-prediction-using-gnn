@@ -1,0 +1,14 @@
+design,endpoints,device,warmups,repeats,median_batch_ms,p10_batch_ms,p90_batch_ms,scope
+gcd,53,cuda:0,5,30,4.300106500068068,3.454306700223242,7.12099980023595,encoding + fresh DMatrix + prediction to host
+uart,94,cuda:0,5,30,3.8988535000044067,3.315850499757289,5.642404699756301,encoding + fresh DMatrix + prediction to host
+spi,35,cuda:0,5,30,3.5819894999349344,3.4362421998139325,4.090807700140431,encoding + fresh DMatrix + prediction to host
+dynamic_node,2588,cuda:0,5,30,5.611758499981079,4.960624699924665,7.030330999668877,encoding + fresh DMatrix + prediction to host
+aes,691,cuda:0,5,30,4.087751500037484,3.700992799758751,5.008284499899673,encoding + fresh DMatrix + prediction to host
+jpeg,4403,cuda:0,5,30,14.060979499845416,7.756257699884372,21.37514119981461,encoding + fresh DMatrix + prediction to host
+ethmac,10629,cuda:0,5,30,13.387946999955602,12.429166299716599,17.890177299659626,encoding + fresh DMatrix + prediction to host
+fifo,1094,cuda:0,5,30,6.968609500063394,4.618787499930477,13.65257729989935,encoding + fresh DMatrix + prediction to host
+s298,20,cuda:0,5,30,3.982798999913939,3.399090900029478,4.950204099759503,encoding + fresh DMatrix + prediction to host
+s344,26,cuda:0,5,30,3.603419000228314,3.3219515999007854,4.1471557001841575,encoding + fresh DMatrix + prediction to host
+s386,13,cuda:0,5,30,3.756845499992778,3.316282300011153,4.876437100210751,encoding + fresh DMatrix + prediction to host
+s400,27,cuda:0,5,30,3.695151499869098,3.2714707998820813,5.831620300023134,encoding + fresh DMatrix + prediction to host
+s510,13,cuda:0,5,30,3.6122094998063403,3.3308360997580166,4.5230927001284735,encoding + fresh DMatrix + prediction to host

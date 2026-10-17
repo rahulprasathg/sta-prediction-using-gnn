@@ -1,0 +1,14 @@
+node,endpoint_clock,clock_period_ns,configured_input_delay_ns,endpoint_output_delay_ns
+_525_,blif_clk_net,2.0,0.4,0.0
+_526_,blif_clk_net,2.0,0.4,0.0
+_527_,blif_clk_net,2.0,0.4,0.0
+_528_,blif_clk_net,2.0,0.4,0.0
+_529_,blif_clk_net,2.0,0.4,0.0
+_530_,blif_clk_net,2.0,0.4,0.0
+port:cblank,blif_clk_net,2.0,0.4,0.4
+port:cclr,blif_clk_net,2.0,0.4,0.4
+port:csm,blif_clk_net,2.0,0.4,0.4
+port:csync,blif_clk_net,2.0,0.4,0.4
+port:pc,blif_clk_net,2.0,0.4,0.4
+port:pclr,blif_clk_net,2.0,0.4,0.4
+port:vsync,blif_clk_net,2.0,0.4,0.4

@@ -1,0 +1,9 @@
+{
+  "scope": "12 exploratory held-out designs; excludes GCD development case",
+  "designs": 12,
+  "endpoints": 19633,
+  "macro_mae_ns": 4.272247322724329,
+  "pooled_mae_ns": 13.710832082881119,
+  "pooled_rmse_ns": 17.135875739851958,
+  "mean_baseline_macro_mae_ns": 12.922092508496538
+}

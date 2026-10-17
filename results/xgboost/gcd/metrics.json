@@ -1,0 +1,53 @@
+{
+  "test_design": "gcd",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "train_endpoints": 19633,
+  "test_endpoints": 53,
+  "features": [
+    "cell_type",
+    "node_kind",
+    "data_input_pin_count",
+    "data_predecessor_count",
+    "data_successor_count",
+    "logic_depth",
+    "clock_period_ns",
+    "configured_input_delay_ns",
+    "endpoint_output_delay_ns"
+  ],
+  "parameters": {
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "training_device": "cuda:0",
+  "xgboost_version": "3.4.1",
+  "xgboost": {
+    "mae_ns": 6.130443072538555,
+    "rmse_ns": 8.650784810740207
+  },
+  "training_mean_baseline": {
+    "mae_ns": 11.447133539785247,
+    "rmse_ns": 11.447994146546845
+  },
+  "training_mean_slack_ns": 12.599935426577698
+}

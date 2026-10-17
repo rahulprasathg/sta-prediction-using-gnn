@@ -165,3 +165,82 @@ Input/output delays are 0.4 ns under the current pipeline constraints.
 - Total validated designs: 13. Generated datasets remain are included in version control.
 - Numerical features, constraint metadata, and cross-design dataset
   preparation remain pending.
+
+  ## 2026-10-16 — XGBoost v3 exploratory baseline
+
+### Dataset and features
+- Prepared 19,686 labeled endpoints across 13 validated designs.
+- Added structural features, endpoint clock periods, and configured I/O delays.
+- Added two-hop upstream cell counts and full-upstream maximum fan-out,
+  stopping at launch-register boundaries.
+- Feature checks covered known logic depths, register boundaries,
+  reset-pin exclusion, and upstream fan-out propagation.
+- Joined features only to validated endpoint labels; unlabeled nodes remain excluded.
+- Current table: data/ml/endpoints_v3.csv.
+- Slack is the target, not an input. Design IDs, node names, and clock
+  names are excluded from model inputs.
+- Constraint metadata reflects the inspected SDC configurations and must
+  be updated if those constraints change.
+
+### Training and evaluation
+- Local NVIDIA RTX 4050 GPU training verified with XGBoost 3.4.1.
+- V3 uses 300 trees, depth 4, learning rate 0.05, and equal endpoint weights.
+- Completed 13 leave-one-design-out runs, fitting preprocessing only on
+  each fold's training designs.
+- V3 reduced MAE relative to v2 on 12 of 13 designs; JPEG did not improve.
+- GCD and JPEG informed development. Results are exploratory, not an
+  untouched final evaluation.
+
+| Design | V3 MAE (ns) | Detected / actual violations |
+|--------|------------:|----------------------------:|
+| gcd | 1.0573 | 0 / 0 |
+| uart | 0.7872 | 0 / 0 |
+| spi | 0.3946 | 0 / 0 |
+| dynamic_node | 0.6500 | 344 / 489 |
+| aes | 0.5164 | 152 / 172 |
+| jpeg | 7.8181 | 35 / 637 |
+| ethmac | 14.7227 | 0 / 0 |
+| fifo | 1.9456 | 32 / 32 |
+| s298 | 0.1592 | 0 / 0 |
+| s344 | 0.5059 | 0 / 0 |
+| s386 | 0.1899 | 0 / 0 |
+| s400 | 0.3299 | 0 / 0 |
+| s510 | 0.5489 | 0 / 0 |
+
+Zero actual violations means recall is undefined, not perfect.
+False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
+
+### Limitations and remaining work
+- JPEG misses 602 of 637 violations; Ethernet MAC MAE remains high.
+- Holding out these designs leaves substantial timing/constraint coverage gaps.
+- Full-upstream fan-out is a structural proxy, not electrical capacitance
+  or identification of the worst timing path.
+- Current labels include negative slack in AES, JPEG, dynamic_node, and FIFO;
+  older passing-status notes do not describe the current complete label sets.
+- V3 is frozen as the first working baseline, not a timing-signoff substitute.
+- Step 6 remains in progress: plots, inference timing, reproducibility
+  records, and the documentation/Git handoff remain.
+- GNN training has not started.
+
+### 2026-10-16 — Baseline plots and inference benchmark
+
+- Generated and visually reviewed the v2/v3 MAE comparison and
+  per-design actual-versus-predicted plots.
+- Recorded installed package versions in requirements-ml-lock.txt;
+  pip check reported no broken requirements.
+- Benchmarked all 13 saved v3 models on the local RTX 4050:
+  5 warm-up runs and 30 measured runs per design.
+- Median batch times ranged from 6.270 to 22.254 ms.
+  JPEG: 13.321 ms for 4,403 endpoints.
+  Ethernet MAC: 22.254 ms for 10,629 endpoints.
+- Timing includes feature encoding, fresh DMatrix construction, and
+  prediction returned to host memory. It excludes file reading,
+  model loading, and netlist feature extraction.
+- Reloaded-model predictions matched the saved predictions within
+  the benchmark's numerical tolerance.
+- Results: results/xgboost_v3/inference_benchmark.csv.
+- No end-to-end speedup over OpenSTA has been established.
+- Total validated designs: 13. Generated datasets are included in version control.
+  are complete; final repository review and commit/push remain.
+- Accuracy limitations remain, particularly JPEG and Ethernet MAC.
+  GNN training has not started.

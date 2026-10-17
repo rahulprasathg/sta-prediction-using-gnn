@@ -1,0 +1,14 @@
+design,role,true_positives,false_negatives,false_positives,true_negatives,violation_recall,violation_precision,false_alarm_rate
+gcd,development,0,0,21,32,,0.0,0.39622641509433965
+uart,exploratory_evaluation,0,0,55,39,,0.0,0.5851063829787234
+spi,exploratory_evaluation,0,0,10,25,,0.0,0.2857142857142857
+dynamic_node,exploratory_evaluation,19,470,57,2042,0.03885480572597137,0.25,0.027155788470700333
+aes,exploratory_evaluation,44,128,13,506,0.2558139534883721,0.7719298245614035,0.025048169556840076
+jpeg,exploratory_evaluation,0,637,51,3715,0.0,0.0,0.013542219861922463
+ethmac,exploratory_evaluation,0,0,419,10210,,0.0,0.03942045347633832
+fifo,exploratory_evaluation,0,32,2,1060,0.0,0.0,0.0018832391713747645
+s298,exploratory_evaluation,0,0,1,19,,0.0,0.05
+s344,exploratory_evaluation,0,0,7,19,,0.0,0.2692307692307692
+s386,exploratory_evaluation,0,0,1,12,,0.0,0.07692307692307693
+s400,exploratory_evaluation,0,0,3,24,,0.0,0.1111111111111111
+s510,exploratory_evaluation,0,0,0,13,,,0.0
