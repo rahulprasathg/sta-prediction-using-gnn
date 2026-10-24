@@ -1,0 +1,44 @@
+Startpoint: _774_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: resp_msg[15] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _774_/CK (DFF_X1)
+   0.115191    0.115191 ^ _774_/Q (DFF_X1)
+   0.045333    0.160524 ^ _614_/ZN (XNOR2_X1)
+   0.027160    0.187685 v _615_/ZN (OAI21_X1)
+   0.050947    0.238632 ^ _616_/ZN (AOI21_X1)
+   0.026973    0.265604 v _618_/ZN (OAI21_X1)
+   0.050246    0.315850 ^ _619_/ZN (AOI21_X1)
+   0.030257    0.346107 v _621_/ZN (OAI21_X1)
+   0.056251    0.402358 ^ _622_/ZN (AOI21_X1)
+   0.029318    0.431676 v _624_/ZN (OAI21_X1)
+   0.048393    0.480069 ^ _626_/ZN (AOI21_X1)
+   0.027801    0.507869 v _628_/ZN (OAI21_X1)
+   0.054771    0.562641 ^ _629_/ZN (AOI21_X1)
+   0.027250    0.589890 v _631_/ZN (OAI21_X1)
+   0.056390    0.646280 ^ _632_/ZN (AOI21_X1)
+   0.027486    0.673767 v _634_/ZN (OAI21_X1)
+   0.055171    0.728938 ^ _635_/ZN (AOI21_X1)
+   0.016139    0.745076 v _636_/ZN (NOR2_X1)
+   0.059294    0.804371 ^ _639_/ZN (XNOR2_X1)
+   0.000403    0.804774 ^ resp_msg[15] (out)
+               0.804774   data arrival time
+
+   2.000000    2.000000   clock clk (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+  -0.400000    1.550000   output external delay
+               1.550000   data required time
+-----------------------------------------------------------------
+               1.550000   data required time
+              -0.804774   data arrival time
+-----------------------------------------------------------------
+               0.745226   slack (MET)
+
+

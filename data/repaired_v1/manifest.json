@@ -1,0 +1,244 @@
+{
+  "status": "validated_graphs",
+  "withheld": {},
+  "profile": "benchmark_v1",
+  "designs": {
+    "gcd": {
+      "nodes": 268,
+      "edges": 567,
+      "labeled_endpoints": 53,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/gcd/post_repair.v",
+        "checks": "/home/rahul/fyp/results/constraint_profile/gcd/benchmark_v1/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/gcd/equivalence.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "ccd20ac6e280a2c782722ed295775c296c764f55d44fca08c6056441a20ed7d8",
+        "checks": "4b086c41fc9cc406d775c06221c21a6bc22fddd379d13c7a6e23a53e97a169e9",
+        "proof": "4985bada760b953c29b54a48ca4853737d76ef0adc8b0dfd49ac879aed05f3f2",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "uart": {
+      "nodes": 518,
+      "edges": 1101,
+      "labeled_endpoints": 94,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/equivalence.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "5368e87174fae5339fbddd1b39a4037fb05fc8d88df3adf621685f88304c6eb0",
+        "checks": "07a73675788c45ec1c1c1f7e92f0f04b1a9e89c3e96141c5548e87dee0fefabd",
+        "proof": "576b8e0058f02c7cb2a8de431f80acf09292bf514127f06928aacb51afd23842",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "dynamic_node": {
+      "nodes": 10910,
+      "edges": 25045,
+      "labeled_endpoints": 2588,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/equivalence.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "096aec0edb4b2bcb9a4678889d04ed126032740908fafafb8751f7bd07c27f08",
+        "checks": "db7f55bcf86d0e3223e7ea1472dbd2f6b43394188f7f861b6a7086d9cc751805",
+        "proof": "013699a658f98a4575386f4e69c993fbed87896da6cc4b3dc21e5a3547dde3a5",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "aes": {
+      "nodes": 11603,
+      "edges": 29719,
+      "labeled_endpoints": 691,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/setup_repair/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/setup_repair/equivalence.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "c937187b169a1350fefcbba6f4428bcc4b55f8358ce36f9de1854b4780ffe366",
+        "checks": "2f0e3192c7af6f07d75877eaa0950e27a8ab274f7902889bfcb08c8477a57211",
+        "proof": "8064fcb3c16a69b9ae789ffceeccd3e023cfa84d8ab0b19655abe359467efb5a",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "fifo": {
+      "nodes": 3872,
+      "edges": 8852,
+      "labeled_endpoints": 1094,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/equivalence_induction.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "3b61f0dee526207041da439073825ded42e00c0e6c8b8d20b67f3fc7bb587f4c",
+        "checks": "ff68b2b80e8d41badc4190a77ba755a4ff0bcd775ef17248e9d3aa321cf57961",
+        "proof": "1fd106ca99580c462972861ff96b42c6571cfd0dc85cbac419c7de574168faaa",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "spi": {
+      "nodes": 115,
+      "edges": 210,
+      "labeled_endpoints": 35,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/equivalence.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "8f031baf5342a3d159c3b76831ffabbe573cbc5f509cd1b61f3318151fbcec16",
+        "checks": "2882c86c03cbd1f9fdf3dde0d4be18148899503433530de83aa23564396d2930",
+        "proof": "1cefc6d11be7480e7f27e23c2e7b25d044cb6a0a186814d043723612f8c2dcda",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "s298": {
+      "nodes": 99,
+      "edges": 203,
+      "labeled_endpoints": 20,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/equivalence_global_clock.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "59d15a7fe318e5526b30bee27c01f0320149bc53bd672b3b9469d93eb148f854",
+        "checks": "2aa57e61c8b3eea240ac91a62532f17fd374734b01150b51031988a914b6e9e7",
+        "proof": "e1ed5725bed5cca5ff6475354d750555db01a3b6238e85aa721713053c21ffb5",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "s344": {
+      "nodes": 117,
+      "edges": 222,
+      "labeled_endpoints": 26,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/equivalence_global_clock.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "9e0a7c14f91d109a8fa0f262a7ddaf2766a13c3f19748b5eeabbbeb08eaec5ed",
+        "checks": "ef75991eab1e27356378bc01493d31568ba60fb0fb5f781754c4bc383a7144a6",
+        "proof": "9f063cd4adf0c2e53ba79395e28e1bd723015ad0ec4fa00a305f057567f99f85",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "s386": {
+      "nodes": 112,
+      "edges": 257,
+      "labeled_endpoints": 13,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/equivalence_global_clock.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "77a7a03580a9d3c63455b6e8c1c7a690015fbf4207b641e9a01250fdfd265c1c",
+        "checks": "c8e2d9d8453d66b35663564ca618b01990b730d999f93de0c479c06eb6551191",
+        "proof": "333d0f172c37d44d56dac50921233460ed5db5753706e62ed0472994f52a1fd6",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "s400": {
+      "nodes": 135,
+      "edges": 282,
+      "labeled_endpoints": 27,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/equivalence_global_clock.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "acb91b9a42ddab51908a0834599880e064b9c2584d5362cbcf575c947ee828dd",
+        "checks": "c503afc76163d67d4e624a096d4339adea53719021c6c2ff53fc6b82e2ad15e0",
+        "proof": "b3b6209992c0b519b97092e7865bb7e486141df9c175139679b92d3a7b30fc8f",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "s510": {
+      "nodes": 169,
+      "edges": 401,
+      "labeled_endpoints": 13,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/post_repair.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/equivalence_global_clock.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "2d186c2b311edb8f94fb477c8f43bb209509f51d62f4c801d8fc091a0e0c21cf",
+        "checks": "05edc4ce205be444248d2e23e98d4de24f1db62c71ae86bda0f990fad9102cc9",
+        "proof": "1e0ae09bbcef5d649d0c168ca2ec002f1251907ee4b6a4a20909359ce485b53a",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "corresponding state with explicit clock/reset assumptions where used; not physical signoff"
+    },
+    "ethmac": {
+      "nodes": 37575,
+      "edges": 85524,
+      "labeled_endpoints": 10629,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/post_repair_constant_fixed.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/constant_fixed/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/equivalence_constant_fixed.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "234645adeed119618c31d0b4bc9a931cb11366ed4aafb4f7757189a0ea9fb0d7",
+        "checks": "fb866bba2366911c44c056e523a7097975de3d8bb20771356dc0d152322fba98",
+        "proof": "1252568bd15a9ff432b238a39e386e6f6bd0cffe39bd2eb24f88dcba2ab22bbf",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "clk2fflogic and induction from corresponding states; documented asynchronous reset-edge assumption",
+      "scope": "typical, ideal clocks, placement RC; reset timing excluded; minimum I/O budgets not supplied; not signoff"
+    },
+    "jpeg": {
+      "nodes": 62324,
+      "edges": 142895,
+      "labeled_endpoints": 4403,
+      "sources": {
+        "netlist": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/post_repair_constant_fixed.v",
+        "checks": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/constant_fixed/endpoint_checks.json",
+        "proof": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/equivalence_checkpointed.log",
+        "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl"
+      },
+      "sha256": {
+        "netlist": "dae5aab8da8ec26e2f75a350223a2d5f3c638c86920b023f98a3a04fc8a1609a",
+        "checks": "94b259f9a08457c8cad246e64492537f2d5524322848d715268c9ecb85f4ee11",
+        "proof": "90e5fec2edb687c12938c9b19d8543cfcb47fd6969912ce62fda30ad15cbfab9",
+        "profile": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+      },
+      "proof_scope": "explicit clock/reset model, induction from corresponding states; negative hold-time assumption for asynchronous reset release at clock edge",
+      "scope": "typical ideal-clock placement-RC experiment, not signoff"
+    }
+  },
+  "total_labeled_endpoints": 19686
+}

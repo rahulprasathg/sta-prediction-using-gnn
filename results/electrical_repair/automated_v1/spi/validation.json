@@ -1,0 +1,10 @@
+{
+  "design": "spi",
+  "status": "electrical_candidate_validated",
+  "equivalence": true,
+  "endpoints": 35,
+  "endpoint_identity_preserved": true,
+  "electrical_violations": 0,
+  "worst_reported_max_slack_ns": 1.345819,
+  "scope": "typical ideal-clock placement-RC experiment; not signoff; datasets unchanged"
+}

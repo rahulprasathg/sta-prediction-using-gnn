@@ -1,0 +1,59 @@
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _300_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.042102    0.442102 v blif_reset_net (in)
+   0.022066    0.464168 ^ _286_/ZN (INV_X1)
+   0.000015    0.464183 ^ _300_/RN (DFFR_X1)
+               0.464183   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _300_/CK (DFFR_X1)
+   0.066306    2.016306   library recovery time
+               2.016306   data required time
+-----------------------------------------------------------------
+               2.016306   data required time
+              -0.464183   data arrival time
+-----------------------------------------------------------------
+               1.552123   slack (MET)
+
+
+Startpoint: G0 (input port clocked by blif_clk_net)
+Endpoint: _297_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.026228    0.426228 v G0 (in)
+   0.067841    0.494070 ^ _241_/ZN (AOI211_X1)
+   0.036154    0.530224 ^ _242_/ZN (AND2_X1)
+   0.000003    0.530227 ^ _297_/D (DFFR_X1)
+               0.530227   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _297_/CK (DFFR_X1)
+  -0.028814    1.921185   library setup time
+               1.921185   data required time
+-----------------------------------------------------------------
+               1.921185   data required time
+              -0.530227   data arrival time
+-----------------------------------------------------------------
+               1.390958   slack (MET)
+
+

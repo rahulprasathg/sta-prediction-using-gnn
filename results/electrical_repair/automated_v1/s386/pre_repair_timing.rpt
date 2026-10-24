@@ -1,0 +1,60 @@
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _371_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.021545    0.421545 v blif_reset_net (in)
+   0.016925    0.438470 ^ _290_/ZN (INV_X1)
+   0.000012    0.438482 ^ _371_/RN (DFFR_X1)
+               0.438482   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _371_/CK (DFFR_X1)
+   0.066532    2.016532   library recovery time
+               2.016532   data required time
+-----------------------------------------------------------------
+               2.016532   data required time
+              -0.438482   data arrival time
+-----------------------------------------------------------------
+               1.578050   slack (MET)
+
+
+Startpoint: v3 (input port clocked by blif_clk_net)
+Endpoint: v13_D_9 (output port clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.005477    0.405477 v v3 (in)
+   0.034510    0.439987 ^ _288_/ZN (INV_X1)
+   0.061074    0.501061 ^ _310_/ZN (AND4_X1)
+   0.010503    0.511564 v _311_/ZN (NOR2_X1)
+   0.107588    0.619152 ^ _314_/ZN (NOR4_X1)
+   0.000114    0.619266 ^ v13_D_9 (out)
+               0.619266   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+  -0.400000    1.550000   output external delay
+               1.550000   data required time
+-----------------------------------------------------------------
+               1.550000   data required time
+              -0.619266   data arrival time
+-----------------------------------------------------------------
+               0.930734   slack (MET)
+
+

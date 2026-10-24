@@ -1,0 +1,1704 @@
+
+-- Executing script file `/home/rahul/fyp/results/electrical_repair/automated_v1/s298/equivalence_global_clock.ys' --
+
+1. Executing Liberty frontend: /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 126 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /home/rahul/fyp/designs/s298/netlist.v
+Parsing Verilog input from `/home/rahul/fyp/designs/s298/netlist.v' to AST representation.
+Generating RTLIL representation for module `\s298_bench'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \s298_bench
+Used module:     \DFFR_X1
+Used module:     \INV_X1
+Used module:     \AOI211_X1
+Used module:     \XNOR2_X1
+Used module:     \NOR2_X1
+Used module:     \MUX2_X1
+Used module:     \OAI21_X1
+Used module:     \NOR3_X1
+Used module:     \OAI22_X1
+Used module:     \AOI21_X1
+Used module:     \NOR4_X1
+Used module:     \NAND2_X1
+Used module:     \NAND3_X1
+Used module:     \AND2_X1
+Used module:     \NAND4_X1
+Used module:     \OR4_X1
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \s298_bench
+Used module:     \DFFR_X1
+Used module:     \INV_X1
+Used module:     \AOI211_X1
+Used module:     \XNOR2_X1
+Used module:     \NOR2_X1
+Used module:     \MUX2_X1
+Used module:     \OAI21_X1
+Used module:     \NOR3_X1
+Used module:     \OAI22_X1
+Used module:     \AOI21_X1
+Used module:     \NOR4_X1
+Used module:     \NAND2_X1
+Used module:     \NAND3_X1
+Used module:     \AND2_X1
+Used module:     \NAND4_X1
+Used module:     \OR4_X1
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removed 110 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module AOI211_X1.
+Optimizing module XNOR2_X1.
+Optimizing module s298_bench.
+Optimizing module NAND3_X1.
+Optimizing module INV_X1.
+Optimizing module NOR3_X1.
+Optimizing module AOI21_X1.
+Optimizing module OAI21_X1.
+Optimizing module NAND2_X1.
+Optimizing module OR4_X1.
+Optimizing module DFFR_X1.
+Optimizing module MUX2_X1.
+Optimizing module NOR2_X1.
+Optimizing module OAI22_X1.
+Optimizing module NOR4_X1.
+Optimizing module NAND4_X1.
+Optimizing module AND2_X1.
+
+3.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module AOI211_X1.
+Deleting now unused module XNOR2_X1.
+Deleting now unused module NAND3_X1.
+Deleting now unused module INV_X1.
+Deleting now unused module NOR3_X1.
+Deleting now unused module AOI21_X1.
+Deleting now unused module OAI21_X1.
+Deleting now unused module NAND2_X1.
+Deleting now unused module OR4_X1.
+Deleting now unused module DFFR_X1.
+Deleting now unused module MUX2_X1.
+Deleting now unused module NOR2_X1.
+Deleting now unused module OAI22_X1.
+Deleting now unused module NOR4_X1.
+Deleting now unused module NAND4_X1.
+Deleting now unused module AND2_X1.
+<suppressed ~89 debug messages>
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+<suppressed ~34 debug messages>
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 25 unused cells and 353 unused wires.
+<suppressed ~74 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module s298_bench...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s298_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s298_bench.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~3 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s298_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s298_bench.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+3.7.14. Finished OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Printing statistics.
+
+=== s298_bench ===
+
+   Number of wires:                416
+   Number of wire bits:            416
+   Number of public wires:         334
+   Number of public wire bits:     334
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                153
+     $_AND_                         26
+     $_DFF_PP0_                     14
+     $_NOT_                         52
+     $_OR_                          58
+     $_XOR_                          3
+
+3.13. Executing CHECK pass (checking for obvious problems).
+Checking module s298_bench...
+Found and reported 0 problems.
+
+4. Executing CLK2FFLOGIC pass (convert clocked FFs to generic $ff cells).
+Replacing s298_bench.$flatten\_288_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_288_.D, Q=\_288_.IQ
+Replacing s298_bench.$flatten\_289_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_289_.D, Q=\_289_.IQ
+Replacing s298_bench.$flatten\_290_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_290_.D, Q=\_290_.IQ
+Replacing s298_bench.$flatten\_291_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_291_.D, Q=\_291_.IQ
+Replacing s298_bench.$flatten\_292_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_292_.D, Q=\_292_.IQ
+Replacing s298_bench.$flatten\_293_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_293_.D, Q=\_293_.IQ
+Replacing s298_bench.$flatten\_294_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_294_.D, Q=\_294_.IQ
+Replacing s298_bench.$flatten\_295_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_295_.D, Q=\_295_.IQ
+Replacing s298_bench.$flatten\_296_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_296_.D, Q=\_296_.IQ
+Replacing s298_bench.$flatten\_297_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_297_.D, Q=\_297_.IQ
+Replacing s298_bench.$flatten\_298_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_298_.D, Q=\_298_.IQ
+Replacing s298_bench.$flatten\_299_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_299_.D, Q=\_299_.IQ
+Replacing s298_bench.$flatten\_300_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_300_.D, Q=\_300_.IQ
+Replacing s298_bench.$flatten\_301_.$auto$liberty.cc:266:create_ff$196 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_301_.D, Q=\_301_.IQ
+
+5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+Renaming module \s298_bench to \gold.
+
+6. Executing Liberty frontend: /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 126 cell types from liberty file.
+
+7. Executing Verilog-2005 frontend: /home/rahul/fyp/results/electrical_repair/automated_v1/s298/post_repair.v
+Parsing Verilog input from `/home/rahul/fyp/results/electrical_repair/automated_v1/s298/post_repair.v' to AST representation.
+Generating RTLIL representation for module `\s298_bench'.
+Successfully finished Verilog frontend.
+
+8. Executing PREP pass.
+
+8.1. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1.1. Analyzing design hierarchy..
+Top module:  \s298_bench
+Used module:     \BUF_X1
+Used module:     \DFFR_X1
+Used module:     \INV_X1
+Used module:     \AOI211_X1
+Used module:     \XNOR2_X1
+Used module:     \NOR2_X1
+Used module:     \MUX2_X1
+Used module:     \OAI21_X1
+Used module:     \NOR3_X1
+Used module:     \OAI22_X1
+Used module:     \AOI21_X1
+Used module:     \NOR4_X1
+Used module:     \NAND2_X1
+Used module:     \NAND3_X1
+Used module:     \AND2_X1
+Used module:     \NAND4_X1
+Used module:     \OR4_X1
+
+8.1.2. Analyzing design hierarchy..
+Top module:  \s298_bench
+Used module:     \BUF_X1
+Used module:     \DFFR_X1
+Used module:     \INV_X1
+Used module:     \AOI211_X1
+Used module:     \XNOR2_X1
+Used module:     \NOR2_X1
+Used module:     \MUX2_X1
+Used module:     \OAI21_X1
+Used module:     \NOR3_X1
+Used module:     \OAI22_X1
+Used module:     \AOI21_X1
+Used module:     \NOR4_X1
+Used module:     \NAND2_X1
+Used module:     \NAND3_X1
+Used module:     \AND2_X1
+Used module:     \NAND4_X1
+Used module:     \OR4_X1
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removed 109 unused modules.
+
+8.2. Executing PROC pass (convert processes to netlists).
+
+8.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+8.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+8.2.4. Executing PROC_INIT pass (extract init attributes).
+
+8.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+8.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+8.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+8.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+8.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module NOR4_X1.
+Optimizing module AOI211_X1.
+Optimizing module NAND4_X1.
+Optimizing module XNOR2_X1.
+Optimizing module s298_bench.
+Optimizing module NAND3_X1.
+Optimizing module INV_X1.
+Optimizing module AOI21_X1.
+Optimizing module NOR3_X1.
+Optimizing module BUF_X1.
+Optimizing module OAI21_X1.
+Optimizing module NAND2_X1.
+Optimizing module OR4_X1.
+Optimizing module DFFR_X1.
+Optimizing module MUX2_X1.
+Optimizing module NOR2_X1.
+Optimizing module OAI22_X1.
+Optimizing module AND2_X1.
+
+8.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module NOR4_X1.
+Deleting now unused module AOI211_X1.
+Deleting now unused module NAND4_X1.
+Deleting now unused module XNOR2_X1.
+Deleting now unused module NAND3_X1.
+Deleting now unused module INV_X1.
+Deleting now unused module AOI21_X1.
+Deleting now unused module NOR3_X1.
+Deleting now unused module BUF_X1.
+Deleting now unused module OAI21_X1.
+Deleting now unused module NAND2_X1.
+Deleting now unused module OR4_X1.
+Deleting now unused module DFFR_X1.
+Deleting now unused module MUX2_X1.
+Deleting now unused module NOR2_X1.
+Deleting now unused module OAI22_X1.
+Deleting now unused module AND2_X1.
+<suppressed ~93 debug messages>
+
+8.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+<suppressed ~34 debug messages>
+
+8.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 25 unused cells and 225 unused wires.
+<suppressed ~70 debug messages>
+
+8.6. Executing CHECK pass (checking for obvious problems).
+Checking module s298_bench...
+Found and reported 0 problems.
+
+8.7. Executing OPT pass (performing simple optimizations).
+
+8.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+8.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+8.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s298_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s298_bench.
+Performed a total of 0 changes.
+
+8.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+8.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~7 debug messages>
+
+8.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+8.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s298_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s298_bench.
+Performed a total of 0 changes.
+
+8.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+8.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+8.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+8.7.14. Finished OPT passes. (There is nothing left to do.)
+
+8.8. Executing WREDUCE pass (reducing word size of cells).
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing OPT pass (performing simple optimizations).
+
+8.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s298_bench.
+
+8.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s298_bench'.
+Removed a total of 0 cells.
+
+8.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+
+8.11.4. Finished fast OPT passes.
+
+8.12. Printing statistics.
+
+=== s298_bench ===
+
+   Number of wires:                411
+   Number of wire bits:            411
+   Number of public wires:         329
+   Number of public wire bits:     329
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                153
+     $_AND_                         26
+     $_DFF_PP0_                     14
+     $_NOT_                         52
+     $_OR_                          58
+     $_XOR_                          3
+
+8.13. Executing CHECK pass (checking for obvious problems).
+Checking module s298_bench...
+Found and reported 0 problems.
+
+9. Executing CLK2FFLOGIC pass (convert clocked FFs to generic $ff cells).
+Replacing s298_bench.$flatten\_288_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_288_.D, Q=\_288_.IQ
+Replacing s298_bench.$flatten\_289_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_289_.D, Q=\_289_.IQ
+Replacing s298_bench.$flatten\_290_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_290_.D, Q=\_290_.IQ
+Replacing s298_bench.$flatten\_291_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_291_.D, Q=\_291_.IQ
+Replacing s298_bench.$flatten\_292_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_292_.D, Q=\_292_.IQ
+Replacing s298_bench.$flatten\_293_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_293_.D, Q=\_293_.IQ
+Replacing s298_bench.$flatten\_294_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_294_.D, Q=\_294_.IQ
+Replacing s298_bench.$flatten\_295_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_295_.D, Q=\_295_.IQ
+Replacing s298_bench.$flatten\_296_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_296_.D, Q=\_296_.IQ
+Replacing s298_bench.$flatten\_297_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_297_.D, Q=\_297_.IQ
+Replacing s298_bench.$flatten\_298_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_298_.D, Q=\_298_.IQ
+Replacing s298_bench.$flatten\_299_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_299_.D, Q=\_299_.IQ
+Replacing s298_bench.$flatten\_300_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_300_.D, Q=\_300_.IQ
+Replacing s298_bench.$flatten\_301_.$auto$liberty.cc:266:create_ff$1096 ($_DFF_PP0_): CLK=\blif_clk_net, D=\_301_.D, Q=\_301_.IQ
+
+10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s298_bench..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+Renaming module \s298_bench to \gate.
+
+11. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: G0_gold (\G0_gold), G0_gate (\G0_gate) -> G0
+Presumably equivalent wires: G1_gold (\G1_gold), G1_gate (\G1_gate) -> G1
+Presumably equivalent wires: G10_gold (\_301_.IQ_gold), G10_gate (\_301_.IQ_gate) -> G10
+Presumably equivalent wires: G11_gold (\_300_.IQ_gold), G11_gate (\_300_.IQ_gate) -> G11
+Presumably equivalent wires: G117_gold (\_293_.IQ_gold), G117_gate (\_293_.IQ_gate) -> G117
+Presumably equivalent wires: G118_gold (\_292_.IQ_gold), G118_gate (\_292_.IQ_gate) -> G118
+Presumably equivalent wires: G12_gold (\_299_.IQ_gold), G12_gate (\_299_.IQ_gate) -> G12
+Presumably equivalent wires: G13_gold (\_298_.IQ_gold), G13_gate (\_298_.IQ_gate) -> G13
+Presumably equivalent wires: G132_gold (\_291_.IQ_gold), G132_gate (\_291_.IQ_gate) -> G132
+Presumably equivalent wires: G133_gold (\_290_.IQ_gold), G133_gate (\_290_.IQ_gate) -> G133
+Presumably equivalent wires: G14_gold (\_297_.IQ_gold), G14_gate (\_297_.IQ_gate) -> G14
+Presumably equivalent wires: G15_gold (\_296_.IQ_gold), G15_gate (\_296_.IQ_gate) -> G15
+Presumably equivalent wires: G16_gold (\_295_.IQ_gold), G16_gate (\_295_.IQ_gate) -> G16
+Presumably equivalent wires: G17_gold (\_294_.IQ_gold), G17_gate (\_294_.IQ_gate) -> G17
+Presumably equivalent wires: G18_gold (\_293_.IQ_gold), G18_gate (\_293_.IQ_gate) -> G18
+Presumably equivalent wires: G19_gold (\_292_.IQ_gold), G19_gate (\_292_.IQ_gate) -> G19
+Presumably equivalent wires: G2_gold (\G2_gold), G2_gate (\G2_gate) -> G2
+Presumably equivalent wires: G20_gold (\_291_.IQ_gold), G20_gate (\_291_.IQ_gate) -> G20
+Presumably equivalent wires: G21_gold (\_290_.IQ_gold), G21_gate (\_290_.IQ_gate) -> G21
+Presumably equivalent wires: G22_gold (\_289_.IQ_gold), G22_gate (\_289_.IQ_gate) -> G22
+Presumably equivalent wires: G23_gold (\_288_.IQ_gold), G23_gate (\_288_.IQ_gate) -> G23
+Presumably equivalent wires: G66_gold (\_295_.IQ_gold), G66_gate (\_295_.IQ_gate) -> G66
+Presumably equivalent wires: G67_gold (\_294_.IQ_gold), G67_gate (\_294_.IQ_gate) -> G67
+Presumably equivalent wires: _213_.A_gold (\_300_.IQ_gold), _213_.A_gate (\_300_.IQ_gate) -> _213_.A
+Presumably equivalent wires: _213_.ZN_gold (\_226_.A2_gold), _213_.ZN_gate (\_226_.A2_gate) -> _213_.ZN
+Presumably equivalent wires: _214_.A_gold (\_297_.IQ_gold), _214_.A_gate (\_297_.IQ_gate) -> _214_.A
+Presumably equivalent wires: _214_.ZN_gold (\_244_.A1_gold), _214_.ZN_gate (\_244_.A1_gate) -> _214_.ZN
+Presumably equivalent wires: _215_.A_gold (\_298_.IQ_gold), _215_.A_gate (\_298_.IQ_gate) -> _215_.A
+Presumably equivalent wires: _215_.ZN_gold (\_223_.A2_gold), _215_.ZN_gate (\_223_.A2_gate) -> _215_.ZN
+Presumably equivalent wires: _216_.A_gold (\_301_.IQ_gold), _216_.A_gate (\_301_.IQ_gate) -> _216_.A
+Presumably equivalent wires: _216_.ZN_gold (\_231_.B1_gold), _216_.ZN_gate (\_231_.B1_gate) -> _216_.ZN
+Presumably equivalent wires: _217_.A_gold (\_231_.B1_gold), _217_.A_gate (\_231_.B1_gate) -> _217_.A
+Presumably equivalent wires: _217_.ZN_gold (\_301_.IQ_gold), _217_.ZN_gate (\_301_.IQ_gate) -> _217_.ZN
+Presumably equivalent wires: _218_.A_gold (\_234_.A2_gold), _218_.A_gate (\_234_.A2_gate) -> _218_.A
+Presumably equivalent wires: _218_.ZN_gold (\_299_.IQ_gold), _218_.ZN_gate (\_299_.IQ_gate) -> _218_.ZN
+Presumably equivalent wires: _219_.A_gold (\_223_.A2_gold), _219_.A_gate (\_223_.A2_gate) -> _219_.A
+Presumably equivalent wires: _219_.ZN_gold (\_298_.IQ_gold), _219_.ZN_gate (\_298_.IQ_gate) -> _219_.ZN
+Presumably equivalent wires: _220_.A_gold (\blif_reset_net_gold), _220_.A_gate (\blif_reset_net_gate) -> _220_.A
+Presumably equivalent wires: _221_.A_gold (\G1_gold), _221_.A_gate (\G1_gate) -> _221_.A
+Presumably equivalent wires: _221_.B_gold (\_288_.IQ_gold), _221_.B_gate (\_288_.IQ_gate) -> _221_.B
+Presumably equivalent wires: _221_.ZN_gold (\_222_.A2_gold), _221_.ZN_gate (\_222_.A2_gate) -> _221_.ZN
+Presumably equivalent wires: _222_.A1_gold (\G0_gold), _222_.A1_gate (\G0_gate) -> _222_.A1
+Presumably equivalent wires: _222_.A2_gold (\_222_.A2_gold), _222_.A2_gate (\_222_.A2_gate) -> _222_.A2
+Presumably equivalent wires: _222_.ZN_gold (\_288_.D_gold), _222_.ZN_gate (\_288_.D_gate) -> _222_.ZN
+Presumably equivalent wires: _223_.A1_gold (\_297_.IQ_gold), _223_.A1_gate (\_297_.IQ_gate) -> _223_.A1
+Presumably equivalent wires: _223_.A2_gold (\_223_.A2_gold), _223_.A2_gate (\_223_.A2_gate) -> _223_.A2
+Presumably equivalent wires: _223_.ZN_gold (\_225_.B1_gold), _223_.ZN_gate (\_225_.B1_gate) -> _223_.ZN
+Presumably equivalent wires: _224_.A1_gold (\_299_.IQ_gold), _224_.A1_gate (\_299_.IQ_gate) -> _224_.A1
+Presumably equivalent wires: _224_.A2_gold (\_300_.IQ_gold), _224_.A2_gate (\_300_.IQ_gate) -> _224_.A2
+Presumably equivalent wires: _224_.ZN_gold (\_225_.B2_gold), _224_.ZN_gate (\_225_.B2_gate) -> _224_.ZN
+Presumably equivalent wires: _225_.A_gold (\_296_.IQ_gold), _225_.A_gate (\_296_.IQ_gate) -> _225_.A
+Presumably equivalent wires: _225_.B1_gold (\_225_.B1_gold), _225_.B1_gate (\_225_.B1_gate) -> _225_.B1
+Presumably equivalent wires: _225_.B2_gold (\_225_.B2_gold), _225_.B2_gate (\_225_.B2_gate) -> _225_.B2
+Presumably equivalent wires: _225_.ZN_gold (\_228_.A1_gold), _225_.ZN_gate (\_228_.A1_gate) -> _225_.ZN
+Presumably equivalent wires: _226_.A1_gold (\_299_.IQ_gold), _226_.A1_gate (\_299_.IQ_gate) -> _226_.A1
+Presumably equivalent wires: _226_.A2_gold (\_226_.A2_gold), _226_.A2_gate (\_226_.A2_gate) -> _226_.A2
+Presumably equivalent wires: _226_.A3_gold (\_297_.IQ_gold), _226_.A3_gate (\_297_.IQ_gate) -> _226_.A3
+Presumably equivalent wires: _226_.A4_gold (\_223_.A2_gold), _226_.A4_gate (\_223_.A2_gate) -> _226_.A4
+Presumably equivalent wires: _226_.ZN_gold (\_227_.B2_gold), _226_.ZN_gate (\_227_.B2_gate) -> _226_.ZN
+Presumably equivalent wires: _227_.A_gold (\_289_.IQ_gold), _227_.A_gate (\_289_.IQ_gate) -> _227_.A
+Presumably equivalent wires: _227_.B1_gold (\_296_.IQ_gold), _227_.B1_gate (\_296_.IQ_gate) -> _227_.B1
+Presumably equivalent wires: _227_.B2_gold (\_227_.B2_gold), _227_.B2_gate (\_227_.B2_gate) -> _227_.B2
+Presumably equivalent wires: _227_.ZN_gold (\_228_.A2_gold), _227_.ZN_gate (\_228_.A2_gate) -> _227_.ZN
+Presumably equivalent wires: _228_.A1_gold (\_228_.A1_gold), _228_.A1_gate (\_228_.A1_gate) -> _228_.A1
+Presumably equivalent wires: _228_.A2_gold (\_228_.A2_gold), _228_.A2_gate (\_228_.A2_gate) -> _228_.A2
+Presumably equivalent wires: _228_.ZN_gold (\_247_.S_gold), _228_.ZN_gate (\_247_.S_gate) -> _228_.ZN
+Presumably equivalent wires: _229_.A1_gold (\G0_gold), _229_.A1_gate (\G0_gate) -> _229_.A1
+Presumably equivalent wires: _229_.A2_gold (\_228_.A1_gold), _229_.A2_gate (\_228_.A1_gate) -> _229_.A2
+Presumably equivalent wires: _229_.A3_gold (\_228_.A2_gold), _229_.A3_gate (\_228_.A2_gate) -> _229_.A3
+Presumably equivalent wires: _229_.ZN_gold (\_296_.D_gold), _229_.ZN_gate (\_296_.D_gate) -> _229_.ZN
+Presumably equivalent wires: _230_.A1_gold (\_299_.IQ_gold), _230_.A1_gate (\_299_.IQ_gate) -> _230_.A1
+Presumably equivalent wires: _230_.A2_gold (\_300_.IQ_gold), _230_.A2_gate (\_300_.IQ_gate) -> _230_.A2
+Presumably equivalent wires: _230_.ZN_gold (\_231_.B2_gold), _230_.ZN_gate (\_231_.B2_gate) -> _230_.ZN
+Presumably equivalent wires: _231_.A_gold (\_223_.A2_gold), _231_.A_gate (\_223_.A2_gate) -> _231_.A
+Presumably equivalent wires: _231_.B1_gold (\_231_.B1_gold), _231_.B1_gate (\_231_.B1_gate) -> _231_.B1
+Presumably equivalent wires: _231_.B2_gold (\_231_.B2_gold), _231_.B2_gate (\_231_.B2_gate) -> _231_.B2
+Presumably equivalent wires: _231_.ZN_gold (\_236_.A1_gold), _231_.ZN_gate (\_236_.A1_gate) -> _231_.ZN
+Presumably equivalent wires: _232_.A1_gold (\_300_.IQ_gold), _232_.A1_gate (\_300_.IQ_gate) -> _232_.A1
+Presumably equivalent wires: _232_.A2_gold (\_231_.B1_gold), _232_.A2_gate (\_231_.B1_gate) -> _232_.A2
+Presumably equivalent wires: _232_.A3_gold (\_299_.IQ_gold), _232_.A3_gate (\_299_.IQ_gate) -> _232_.A3
+Presumably equivalent wires: _232_.ZN_gold (\_235_.A2_gold), _232_.ZN_gate (\_235_.A2_gate) -> _232_.ZN
+Presumably equivalent wires: _233_.A1_gold (\_300_.IQ_gold), _233_.A1_gate (\_300_.IQ_gate) -> _233_.A1
+Presumably equivalent wires: _233_.A2_gold (\_301_.IQ_gold), _233_.A2_gate (\_301_.IQ_gate) -> _233_.A2
+Presumably equivalent wires: _233_.ZN_gold (\_234_.A3_gold), _233_.ZN_gate (\_234_.A3_gate) -> _233_.ZN
+Presumably equivalent wires: _234_.A1_gold (\_223_.A2_gold), _234_.A1_gate (\_223_.A2_gate) -> _234_.A1
+Presumably equivalent wires: _234_.A2_gold (\_234_.A2_gold), _234_.A2_gate (\_234_.A2_gate) -> _234_.A2
+Presumably equivalent wires: _234_.A3_gold (\_234_.A3_gold), _234_.A3_gate (\_234_.A3_gate) -> _234_.A3
+Presumably equivalent wires: _234_.ZN_gold (\_235_.A3_gold), _234_.ZN_gate (\_235_.A3_gate) -> _234_.ZN
+Presumably equivalent wires: _235_.A1_gold (\G0_gold), _235_.A1_gate (\G0_gate) -> _235_.A1
+Presumably equivalent wires: _235_.A2_gold (\_235_.A2_gold), _235_.A2_gate (\_235_.A2_gate) -> _235_.A2
+Presumably equivalent wires: _235_.A3_gold (\_235_.A3_gold), _235_.A3_gate (\_235_.A3_gate) -> _235_.A3
+Presumably equivalent wires: _235_.ZN_gold (\_236_.A2_gold), _235_.ZN_gate (\_236_.A2_gate) -> _235_.ZN
+Presumably equivalent wires: _236_.A1_gold (\_236_.A1_gold), _236_.A1_gate (\_236_.A1_gate) -> _236_.A1
+Presumably equivalent wires: _236_.A2_gold (\_236_.A2_gold), _236_.A2_gate (\_236_.A2_gate) -> _236_.A2
+Presumably equivalent wires: _237_.ZN_gold (\_298_.D_gold), _237_.ZN_gate (\_298_.D_gate) -> _237_.ZN
+Presumably equivalent wires: _238_.A1_gold (\_297_.IQ_gold), _238_.A1_gate (\_297_.IQ_gate) -> _238_.A1
+Presumably equivalent wires: _238_.A2_gold (\_298_.IQ_gold), _238_.A2_gate (\_298_.IQ_gate) -> _238_.A2
+Presumably equivalent wires: _238_.A3_gold (\_301_.IQ_gold), _238_.A3_gate (\_301_.IQ_gate) -> _238_.A3
+Presumably equivalent wires: _238_.A4_gold (\_225_.B2_gold), _238_.A4_gate (\_225_.B2_gate) -> _238_.A4
+Presumably equivalent wires: _238_.ZN_gold (\_242_.A1_gold), _238_.ZN_gate (\_242_.A1_gate) -> _238_.ZN
+Presumably equivalent wires: _239_.A1_gold (\_223_.A2_gold), _239_.A1_gate (\_223_.A2_gate) -> _239_.A1
+Presumably equivalent wires: _239_.A2_gold (\_231_.B1_gold), _239_.A2_gate (\_231_.B1_gate) -> _239_.A2
+Presumably equivalent wires: _239_.ZN_gold (\_240_.C2_gold), _239_.ZN_gate (\_240_.C2_gate) -> _239_.ZN
+Presumably equivalent wires: _240_.A_gold (\_288_.IQ_gold), _240_.A_gate (\_288_.IQ_gate) -> _240_.A
+Presumably equivalent wires: _240_.B_gold (\_297_.IQ_gold), _240_.B_gate (\_297_.IQ_gate) -> _240_.B
+Presumably equivalent wires: _240_.C1_gold (\_225_.B2_gold), _240_.C1_gate (\_225_.B2_gate) -> _240_.C1
+Presumably equivalent wires: _240_.C2_gold (\_240_.C2_gold), _240_.C2_gate (\_240_.C2_gate) -> _240_.C2
+Presumably equivalent wires: _240_.ZN_gold (\_241_.B_gold), _240_.ZN_gate (\_241_.B_gate) -> _240_.ZN
+Presumably equivalent wires: _241_.A_gold (\G0_gold), _241_.A_gate (\G0_gate) -> _241_.A
+Presumably equivalent wires: _241_.B_gold (\_241_.B_gold), _241_.B_gate (\_241_.B_gate) -> _241_.B
+Presumably equivalent wires: _241_.C1_gold (\_297_.IQ_gold), _241_.C1_gate (\_297_.IQ_gate) -> _241_.C1
+Presumably equivalent wires: _241_.C2_gold (\_288_.IQ_gold), _241_.C2_gate (\_288_.IQ_gate) -> _241_.C2
+Presumably equivalent wires: _241_.ZN_gold (\_242_.A2_gold), _241_.ZN_gate (\_242_.A2_gate) -> _241_.ZN
+Presumably equivalent wires: _242_.A1_gold (\_242_.A1_gold), _242_.A1_gate (\_242_.A1_gate) -> _242_.A1
+Presumably equivalent wires: _242_.A2_gold (\_242_.A2_gold), _242_.A2_gate (\_242_.A2_gate) -> _242_.A2
+Presumably equivalent wires: _242_.ZN_gold (\_297_.D_gold), _242_.ZN_gate (\_297_.D_gate) -> _242_.ZN
+Presumably equivalent wires: _243_.A1_gold (\_299_.IQ_gold), _243_.A1_gate (\_299_.IQ_gate) -> _243_.A1
+Presumably equivalent wires: _243_.A2_gold (\_297_.IQ_gold), _243_.A2_gate (\_297_.IQ_gate) -> _243_.A2
+Presumably equivalent wires: _243_.A3_gold (\_292_.IQ_gold), _243_.A3_gate (\_292_.IQ_gate) -> _243_.A3
+Presumably equivalent wires: _243_.ZN_gold (\_246_.B2_gold), _243_.ZN_gate (\_246_.B2_gate) -> _243_.ZN
+Presumably equivalent wires: _244_.A1_gold (\_244_.A1_gold), _244_.A1_gate (\_244_.A1_gate) -> _244_.A1
+Presumably equivalent wires: _244_.A2_gold (\_292_.IQ_gold), _244_.A2_gate (\_292_.IQ_gate) -> _244_.A2
+Presumably equivalent wires: _244_.A3_gold (\_223_.A2_gold), _244_.A3_gate (\_223_.A2_gate) -> _244_.A3
+Presumably equivalent wires: _244_.ZN_gold (\_246_.A_gold), _244_.ZN_gate (\_246_.A_gate) -> _244_.ZN
+Presumably equivalent wires: _245_.A_gold (\_298_.IQ_gold), _245_.A_gate (\_298_.IQ_gate) -> _245_.A
+Presumably equivalent wires: _245_.B1_gold (\_225_.B2_gold), _245_.B1_gate (\_225_.B2_gate) -> _245_.B1
+Presumably equivalent wires: _245_.B2_gold (\_297_.IQ_gold), _245_.B2_gate (\_297_.IQ_gate) -> _245_.B2
+Presumably equivalent wires: _245_.ZN_gold (\_246_.B1_gold), _245_.ZN_gate (\_246_.B1_gate) -> _245_.ZN
+Presumably equivalent wires: _246_.A_gold (\_246_.A_gold), _246_.A_gate (\_246_.A_gate) -> _246_.A
+Presumably equivalent wires: _246_.B1_gold (\_246_.B1_gold), _246_.B1_gate (\_246_.B1_gate) -> _246_.B1
+Presumably equivalent wires: _246_.B2_gold (\_246_.B2_gold), _246_.B2_gate (\_246_.B2_gate) -> _246_.B2
+Presumably equivalent wires: _246_.ZN_gold (\_247_.A_gold), _246_.ZN_gate (\_247_.A_gate) -> _246_.ZN
+Presumably equivalent wires: _247_.A_gold (\_247_.A_gold), _247_.A_gate (\_247_.A_gate) -> _247_.A
+Presumably equivalent wires: _247_.B_gold (\_231_.B1_gold), _247_.B_gate (\_231_.B1_gate) -> _247_.B
+Presumably equivalent wires: _247_.S_gold (\_247_.S_gold), _247_.S_gate (\_247_.S_gate) -> _247_.S
+Presumably equivalent wires: _247_.Z_gold (\_292_.D_gold), _247_.Z_gate (\_292_.D_gate) -> _247_.Z
+Presumably equivalent wires: _248_.A1_gold (\_244_.A1_gold), _248_.A1_gate (\_244_.A1_gate) -> _248_.A1
+Presumably equivalent wires: _248_.A2_gold (\_290_.IQ_gold), _248_.A2_gate (\_290_.IQ_gate) -> _248_.A2
+Presumably equivalent wires: _248_.ZN_gold (\_251_.A3_gold), _248_.ZN_gate (\_251_.A3_gate) -> _248_.ZN
+Presumably equivalent wires: _249_.A1_gold (\_299_.IQ_gold), _249_.A1_gate (\_299_.IQ_gate) -> _249_.A1
+Presumably equivalent wires: _249_.A2_gold (\_298_.IQ_gold), _249_.A2_gate (\_298_.IQ_gate) -> _249_.A2
+Presumably equivalent wires: _249_.ZN_gold (\_267_.B2_gold), _249_.ZN_gate (\_267_.B2_gate) -> _249_.ZN
+Presumably equivalent wires: _250_.A1_gold (\_300_.IQ_gold), _250_.A1_gate (\_300_.IQ_gate) -> _250_.A1
+Presumably equivalent wires: _250_.A2_gold (\_297_.IQ_gold), _250_.A2_gate (\_297_.IQ_gate) -> _250_.A2
+Presumably equivalent wires: _250_.B1_gold (\_298_.IQ_gold), _250_.B1_gate (\_298_.IQ_gate) -> _250_.B1
+Presumably equivalent wires: _250_.B2_gold (\_299_.IQ_gold), _250_.B2_gate (\_299_.IQ_gate) -> _250_.B2
+Presumably equivalent wires: _250_.ZN_gold (\_251_.A4_gold), _250_.ZN_gate (\_251_.A4_gate) -> _250_.ZN
+Presumably equivalent wires: _251_.A1_gold (\_225_.B1_gold), _251_.A1_gate (\_225_.B1_gate) -> _251_.A1
+Presumably equivalent wires: _251_.A2_gold (\_247_.S_gold), _251_.A2_gate (\_247_.S_gate) -> _251_.A2
+Presumably equivalent wires: _251_.A3_gold (\_251_.A3_gold), _251_.A3_gate (\_251_.A3_gate) -> _251_.A3
+Presumably equivalent wires: _251_.A4_gold (\_251_.A4_gold), _251_.A4_gate (\_251_.A4_gate) -> _251_.A4
+Presumably equivalent wires: _251_.ZN_gold (\_290_.D_gold), _251_.ZN_gate (\_290_.D_gate) -> _251_.ZN
+Presumably equivalent wires: _252_.A_gold (\_298_.IQ_gold), _252_.A_gate (\_298_.IQ_gate) -> _252_.A
+Presumably equivalent wires: _252_.B1_gold (\_297_.IQ_gold), _252_.B1_gate (\_297_.IQ_gate) -> _252_.B1
+Presumably equivalent wires: _252_.B2_gold (\_299_.IQ_gold), _252_.B2_gate (\_299_.IQ_gate) -> _252_.B2
+Presumably equivalent wires: _252_.ZN_gold (\_254_.A2_gold), _252_.ZN_gate (\_254_.A2_gate) -> _252_.ZN
+Presumably equivalent wires: _253_.A1_gold (\_244_.A1_gold), _253_.A1_gate (\_244_.A1_gate) -> _253_.A1
+Presumably equivalent wires: _253_.A2_gold (\_295_.IQ_gold), _253_.A2_gate (\_295_.IQ_gate) -> _253_.A2
+Presumably equivalent wires: _253_.ZN_gold (\_254_.A3_gold), _253_.ZN_gate (\_254_.A3_gate) -> _253_.ZN
+Presumably equivalent wires: _254_.A1_gold (\_247_.S_gold), _254_.A1_gate (\_247_.S_gate) -> _254_.A1
+Presumably equivalent wires: _254_.A2_gold (\_254_.A2_gold), _254_.A2_gate (\_254_.A2_gate) -> _254_.A2
+Presumably equivalent wires: _254_.A3_gold (\_254_.A3_gold), _254_.A3_gate (\_254_.A3_gate) -> _254_.A3
+Presumably equivalent wires: _254_.ZN_gold (\_295_.D_gold), _254_.ZN_gate (\_295_.D_gate) -> _254_.ZN
+Presumably equivalent wires: _255_.A1_gold (\_223_.A2_gold), _255_.A1_gate (\_223_.A2_gate) -> _255_.A1
+Presumably equivalent wires: _255_.A2_gold (\_225_.B2_gold), _255_.A2_gate (\_225_.B2_gate) -> _255_.A2
+Presumably equivalent wires: _255_.ZN_gold (\_264_.A2_gold), _255_.ZN_gate (\_264_.A2_gate) -> _255_.ZN
+Presumably equivalent wires: _256_.A_gold (\_244_.A1_gold), _256_.A_gate (\_244_.A1_gate) -> _256_.A
+Presumably equivalent wires: _256_.B1_gold (\_223_.A2_gold), _256_.B1_gate (\_223_.A2_gate) -> _256_.B1
+Presumably equivalent wires: _256_.B2_gold (\_225_.B2_gold), _256_.B2_gate (\_225_.B2_gate) -> _256_.B2
+Presumably equivalent wires: _256_.ZN_gold (\_257_.A_gold), _256_.ZN_gate (\_257_.A_gate) -> _256_.ZN
+Presumably equivalent wires: _257_.A_gold (\_257_.A_gold), _257_.A_gate (\_257_.A_gate) -> _257_.A
+Presumably equivalent wires: _257_.B1_gold (\_231_.B2_gold), _257_.B1_gate (\_231_.B2_gate) -> _257_.B1
+Presumably equivalent wires: _257_.B2_gold (\_244_.A1_gold), _257_.B2_gate (\_244_.A1_gate) -> _257_.B2
+Presumably equivalent wires: _257_.ZN_gold (\_259_.A3_gold), _257_.ZN_gate (\_259_.A3_gate) -> _257_.ZN
+Presumably equivalent wires: _258_.A1_gold (\_294_.IQ_gold), _258_.A1_gate (\_294_.IQ_gate) -> _258_.A1
+Presumably equivalent wires: _258_.A2_gold (\_254_.A2_gold), _258_.A2_gate (\_254_.A2_gate) -> _258_.A2
+Presumably equivalent wires: _258_.ZN_gold (\_259_.A4_gold), _258_.ZN_gate (\_259_.A4_gate) -> _258_.ZN
+Presumably equivalent wires: _259_.A1_gold (\_225_.B1_gold), _259_.A1_gate (\_225_.B1_gate) -> _259_.A1
+Presumably equivalent wires: _259_.A2_gold (\_247_.S_gold), _259_.A2_gate (\_247_.S_gate) -> _259_.A2
+Presumably equivalent wires: _259_.A3_gold (\_259_.A3_gold), _259_.A3_gate (\_259_.A3_gate) -> _259_.A3
+Presumably equivalent wires: _259_.A4_gold (\_259_.A4_gold), _259_.A4_gate (\_259_.A4_gate) -> _259_.A4
+Presumably equivalent wires: _259_.ZN_gold (\_294_.D_gold), _259_.ZN_gate (\_294_.D_gate) -> _259_.ZN
+Presumably equivalent wires: _260_.A1_gold (\_299_.IQ_gold), _260_.A1_gate (\_299_.IQ_gate) -> _260_.A1
+Presumably equivalent wires: _260_.A2_gold (\_231_.B1_gold), _260_.A2_gate (\_231_.B1_gate) -> _260_.A2
+Presumably equivalent wires: _260_.ZN_gold (\_261_.A_gold), _260_.ZN_gate (\_261_.A_gate) -> _260_.ZN
+Presumably equivalent wires: _261_.A_gold (\_261_.A_gold), _261_.A_gate (\_261_.A_gate) -> _261_.A
+Presumably equivalent wires: _261_.B1_gold (\_234_.A3_gold), _261_.B1_gate (\_234_.A3_gate) -> _261_.B1
+Presumably equivalent wires: _261_.B2_gold (\_299_.IQ_gold), _261_.B2_gate (\_299_.IQ_gate) -> _261_.B2
+Presumably equivalent wires: _261_.ZN_gold (\_262_.A3_gold), _261_.ZN_gate (\_262_.A3_gate) -> _261_.ZN
+Presumably equivalent wires: _262_.A1_gold (\G0_gold), _262_.A1_gate (\G0_gate) -> _262_.A1
+Presumably equivalent wires: _262_.A2_gold (\_225_.B2_gold), _262_.A2_gate (\_225_.B2_gate) -> _262_.A2
+Presumably equivalent wires: _262_.A3_gold (\_262_.A3_gold), _262_.A3_gate (\_262_.A3_gate) -> _262_.A3
+Presumably equivalent wires: _262_.ZN_gold (\_299_.D_gold), _262_.ZN_gate (\_299_.D_gate) -> _262_.ZN
+Presumably equivalent wires: _263_.A_gold (\_298_.IQ_gold), _263_.A_gate (\_298_.IQ_gate) -> _263_.A
+Presumably equivalent wires: _263_.B1_gold (\_299_.IQ_gold), _263_.B1_gate (\_299_.IQ_gate) -> _263_.B1
+Presumably equivalent wires: _263_.B2_gold (\_297_.IQ_gold), _263_.B2_gate (\_297_.IQ_gate) -> _263_.B2
+Presumably equivalent wires: _263_.ZN_gold (\_254_.A2_gold), _263_.ZN_gate (\_254_.A2_gate) -> _263_.ZN
+Presumably equivalent wires: _264_.A1_gold (\_244_.A1_gold), _264_.A1_gate (\_244_.A1_gate) -> _264_.A1
+Presumably equivalent wires: _264_.A2_gold (\_264_.A2_gold), _264_.A2_gate (\_264_.A2_gate) -> _264_.A2
+Presumably equivalent wires: _264_.B1_gold (\_254_.A2_gold), _264_.B1_gate (\_254_.A2_gate) -> _264_.B1
+Presumably equivalent wires: _264_.B2_gold (\_293_.IQ_gold), _264_.B2_gate (\_293_.IQ_gate) -> _264_.B2
+Presumably equivalent wires: _264_.ZN_gold (\_265_.A3_gold), _264_.ZN_gate (\_265_.A3_gate) -> _264_.ZN
+Presumably equivalent wires: _265_.A1_gold (\_225_.B1_gold), _265_.A1_gate (\_225_.B1_gate) -> _265_.A1
+Presumably equivalent wires: _265_.A2_gold (\_247_.S_gold), _265_.A2_gate (\_247_.S_gate) -> _265_.A2
+Presumably equivalent wires: _265_.A3_gold (\_265_.A3_gold), _265_.A3_gate (\_265_.A3_gate) -> _265_.A3
+Presumably equivalent wires: _265_.ZN_gold (\_293_.D_gold), _265_.ZN_gate (\_293_.D_gate) -> _265_.ZN
+Presumably equivalent wires: _266_.A1_gold (\_299_.IQ_gold), _266_.A1_gate (\_299_.IQ_gate) -> _266_.A1
+Presumably equivalent wires: _266_.A2_gold (\_226_.A2_gold), _266_.A2_gate (\_226_.A2_gate) -> _266_.A2
+Presumably equivalent wires: _266_.A3_gold (\_298_.IQ_gold), _266_.A3_gate (\_298_.IQ_gate) -> _266_.A3
+Presumably equivalent wires: _266_.ZN_gold (\_268_.A1_gold), _266_.ZN_gate (\_268_.A1_gate) -> _266_.ZN
+Presumably equivalent wires: _267_.A_gold (\_297_.IQ_gold), _267_.A_gate (\_297_.IQ_gate) -> _267_.A
+Presumably equivalent wires: _267_.B1_gold (\_291_.IQ_gold), _267_.B1_gate (\_291_.IQ_gate) -> _267_.B1
+Presumably equivalent wires: _267_.B2_gold (\_267_.B2_gold), _267_.B2_gate (\_267_.B2_gate) -> _267_.B2
+Presumably equivalent wires: _267_.ZN_gold (\_268_.A2_gold), _267_.ZN_gate (\_268_.A2_gate) -> _267_.ZN
+Presumably equivalent wires: _268_.A1_gold (\_268_.A1_gold), _268_.A1_gate (\_268_.A1_gate) -> _268_.A1
+Presumably equivalent wires: _268_.A2_gold (\_268_.A2_gold), _268_.A2_gate (\_268_.A2_gate) -> _268_.A2
+Presumably equivalent wires: _268_.ZN_gold (\_269_.A_gold), _268_.ZN_gate (\_269_.A_gate) -> _268_.ZN
+Presumably equivalent wires: _269_.A_gold (\_269_.A_gold), _269_.A_gate (\_269_.A_gate) -> _269_.A
+Presumably equivalent wires: _269_.B_gold (\_231_.B1_gold), _269_.B_gate (\_231_.B1_gate) -> _269_.B
+Presumably equivalent wires: _269_.S_gold (\_247_.S_gold), _269_.S_gate (\_247_.S_gate) -> _269_.S
+Presumably equivalent wires: _269_.Z_gold (\_291_.D_gold), _269_.Z_gate (\_291_.D_gate) -> _269_.Z
+Presumably equivalent wires: _270_.A1_gold (\G0_gold), _270_.A1_gate (\G0_gate) -> _270_.A1
+Presumably equivalent wires: _270_.A2_gold (\_301_.IQ_gold), _270_.A2_gate (\_301_.IQ_gate) -> _270_.A2
+Presumably equivalent wires: _270_.ZN_gold (\_301_.D_gold), _270_.ZN_gate (\_301_.D_gate) -> _270_.ZN
+Presumably equivalent wires: _271_.A_gold (\_289_.IQ_gold), _271_.A_gate (\_289_.IQ_gate) -> _271_.A
+Presumably equivalent wires: _271_.B_gold (\G2_gold), _271_.B_gate (\G2_gate) -> _271_.B
+Presumably equivalent wires: _271_.ZN_gold (\_272_.A2_gold), _271_.ZN_gate (\_272_.A2_gate) -> _271_.ZN
+Presumably equivalent wires: _272_.A1_gold (\G0_gold), _272_.A1_gate (\G0_gate) -> _272_.A1
+Presumably equivalent wires: _272_.A2_gold (\_272_.A2_gold), _272_.A2_gate (\_272_.A2_gate) -> _272_.A2
+Presumably equivalent wires: _272_.ZN_gold (\_289_.D_gold), _272_.ZN_gate (\_289_.D_gate) -> _272_.ZN
+Presumably equivalent wires: _273_.A_gold (\_300_.IQ_gold), _273_.A_gate (\_300_.IQ_gate) -> _273_.A
+Presumably equivalent wires: _273_.B_gold (\_301_.IQ_gold), _273_.B_gate (\_301_.IQ_gate) -> _273_.B
+Presumably equivalent wires: _273_.ZN_gold (\_274_.B_gold), _273_.ZN_gate (\_274_.B_gate) -> _273_.ZN
+Presumably equivalent wires: _274_.A_gold (\G0_gold), _274_.A_gate (\G0_gate) -> _274_.A
+Presumably equivalent wires: _274_.B_gold (\_274_.B_gold), _274_.B_gate (\_274_.B_gate) -> _274_.B
+Presumably equivalent wires: _274_.C1_gold (\_261_.A_gold), _274_.C1_gate (\_261_.A_gate) -> _274_.C1
+Presumably equivalent wires: _274_.C2_gold (\_298_.IQ_gold), _274_.C2_gate (\_298_.IQ_gate) -> _274_.C2
+Presumably equivalent wires: _274_.ZN_gold (\_300_.D_gold), _274_.ZN_gate (\_300_.D_gate) -> _274_.ZN
+Presumably equivalent wires: _275_.A_gold (\blif_reset_net_gold), _275_.A_gate (\blif_reset_net_gate) -> _275_.A
+Presumably equivalent wires: _276_.A_gold (\blif_reset_net_gold), _276_.A_gate (\blif_reset_net_gate) -> _276_.A
+Presumably equivalent wires: _277_.A_gold (\blif_reset_net_gold), _277_.A_gate (\blif_reset_net_gate) -> _277_.A
+Presumably equivalent wires: _278_.A_gold (\blif_reset_net_gold), _278_.A_gate (\blif_reset_net_gate) -> _278_.A
+Presumably equivalent wires: _279_.A_gold (\blif_reset_net_gold), _279_.A_gate (\blif_reset_net_gate) -> _279_.A
+Presumably equivalent wires: _280_.A_gold (\blif_reset_net_gold), _280_.A_gate (\blif_reset_net_gate) -> _280_.A
+Presumably equivalent wires: _281_.A_gold (\blif_reset_net_gold), _281_.A_gate (\blif_reset_net_gate) -> _281_.A
+Presumably equivalent wires: _282_.A_gold (\blif_reset_net_gold), _282_.A_gate (\blif_reset_net_gate) -> _282_.A
+Presumably equivalent wires: _283_.A_gold (\blif_reset_net_gold), _283_.A_gate (\blif_reset_net_gate) -> _283_.A
+Presumably equivalent wires: _284_.A_gold (\blif_reset_net_gold), _284_.A_gate (\blif_reset_net_gate) -> _284_.A
+Presumably equivalent wires: _285_.A_gold (\blif_reset_net_gold), _285_.A_gate (\blif_reset_net_gate) -> _285_.A
+Presumably equivalent wires: _286_.A_gold (\blif_reset_net_gold), _286_.A_gate (\blif_reset_net_gate) -> _286_.A
+Presumably equivalent wires: _287_.A_gold (\blif_reset_net_gold), _287_.A_gate (\blif_reset_net_gate) -> _287_.A
+Presumably equivalent wires: _288_.CK_gold (\blif_clk_net_gold), _288_.CK_gate (\blif_clk_net_gate) -> _288_.CK
+Presumably equivalent wires: _288_.D_gold (\_288_.D_gold), _288_.D_gate (\_288_.D_gate) -> _288_.D
+Presumably equivalent wires: _288_.IQ_gold (\_288_.IQ_gold), _288_.IQ_gate (\_288_.IQ_gate) -> _288_.IQ
+Presumably equivalent wires: _288_.Q_gold (\_288_.IQ_gold), _288_.Q_gate (\_288_.IQ_gate) -> _288_.Q
+Presumably equivalent wires: _289_.CK_gold (\blif_clk_net_gold), _289_.CK_gate (\blif_clk_net_gate) -> _289_.CK
+Presumably equivalent wires: _289_.D_gold (\_289_.D_gold), _289_.D_gate (\_289_.D_gate) -> _289_.D
+Presumably equivalent wires: _289_.IQ_gold (\_289_.IQ_gold), _289_.IQ_gate (\_289_.IQ_gate) -> _289_.IQ
+Presumably equivalent wires: _289_.Q_gold (\_289_.IQ_gold), _289_.Q_gate (\_289_.IQ_gate) -> _289_.Q
+Presumably equivalent wires: _290_.CK_gold (\blif_clk_net_gold), _290_.CK_gate (\blif_clk_net_gate) -> _290_.CK
+Presumably equivalent wires: _290_.D_gold (\_290_.D_gold), _290_.D_gate (\_290_.D_gate) -> _290_.D
+Presumably equivalent wires: _290_.IQ_gold (\_290_.IQ_gold), _290_.IQ_gate (\_290_.IQ_gate) -> _290_.IQ
+Presumably equivalent wires: _290_.Q_gold (\_290_.IQ_gold), _290_.Q_gate (\_290_.IQ_gate) -> _290_.Q
+Presumably equivalent wires: _291_.CK_gold (\blif_clk_net_gold), _291_.CK_gate (\blif_clk_net_gate) -> _291_.CK
+Presumably equivalent wires: _291_.D_gold (\_291_.D_gold), _291_.D_gate (\_291_.D_gate) -> _291_.D
+Presumably equivalent wires: _291_.IQ_gold (\_291_.IQ_gold), _291_.IQ_gate (\_291_.IQ_gate) -> _291_.IQ
+Presumably equivalent wires: _291_.Q_gold (\_291_.IQ_gold), _291_.Q_gate (\_291_.IQ_gate) -> _291_.Q
+Presumably equivalent wires: _292_.CK_gold (\blif_clk_net_gold), _292_.CK_gate (\blif_clk_net_gate) -> _292_.CK
+Presumably equivalent wires: _292_.D_gold (\_292_.D_gold), _292_.D_gate (\_292_.D_gate) -> _292_.D
+Presumably equivalent wires: _292_.IQ_gold (\_292_.IQ_gold), _292_.IQ_gate (\_292_.IQ_gate) -> _292_.IQ
+Presumably equivalent wires: _292_.Q_gold (\_292_.IQ_gold), _292_.Q_gate (\_292_.IQ_gate) -> _292_.Q
+Presumably equivalent wires: _293_.CK_gold (\blif_clk_net_gold), _293_.CK_gate (\blif_clk_net_gate) -> _293_.CK
+Presumably equivalent wires: _293_.D_gold (\_293_.D_gold), _293_.D_gate (\_293_.D_gate) -> _293_.D
+Presumably equivalent wires: _293_.IQ_gold (\_293_.IQ_gold), _293_.IQ_gate (\_293_.IQ_gate) -> _293_.IQ
+Presumably equivalent wires: _293_.Q_gold (\_293_.IQ_gold), _293_.Q_gate (\_293_.IQ_gate) -> _293_.Q
+Presumably equivalent wires: _294_.CK_gold (\blif_clk_net_gold), _294_.CK_gate (\blif_clk_net_gate) -> _294_.CK
+Presumably equivalent wires: _294_.D_gold (\_294_.D_gold), _294_.D_gate (\_294_.D_gate) -> _294_.D
+Presumably equivalent wires: _294_.IQ_gold (\_294_.IQ_gold), _294_.IQ_gate (\_294_.IQ_gate) -> _294_.IQ
+Presumably equivalent wires: _294_.Q_gold (\_294_.IQ_gold), _294_.Q_gate (\_294_.IQ_gate) -> _294_.Q
+Presumably equivalent wires: _295_.CK_gold (\blif_clk_net_gold), _295_.CK_gate (\blif_clk_net_gate) -> _295_.CK
+Presumably equivalent wires: _295_.D_gold (\_295_.D_gold), _295_.D_gate (\_295_.D_gate) -> _295_.D
+Presumably equivalent wires: _295_.IQ_gold (\_295_.IQ_gold), _295_.IQ_gate (\_295_.IQ_gate) -> _295_.IQ
+Presumably equivalent wires: _295_.Q_gold (\_295_.IQ_gold), _295_.Q_gate (\_295_.IQ_gate) -> _295_.Q
+Presumably equivalent wires: _296_.CK_gold (\blif_clk_net_gold), _296_.CK_gate (\blif_clk_net_gate) -> _296_.CK
+Presumably equivalent wires: _296_.D_gold (\_296_.D_gold), _296_.D_gate (\_296_.D_gate) -> _296_.D
+Presumably equivalent wires: _296_.IQ_gold (\_296_.IQ_gold), _296_.IQ_gate (\_296_.IQ_gate) -> _296_.IQ
+Presumably equivalent wires: _296_.Q_gold (\_296_.IQ_gold), _296_.Q_gate (\_296_.IQ_gate) -> _296_.Q
+Presumably equivalent wires: _297_.CK_gold (\blif_clk_net_gold), _297_.CK_gate (\blif_clk_net_gate) -> _297_.CK
+Presumably equivalent wires: _297_.D_gold (\_297_.D_gold), _297_.D_gate (\_297_.D_gate) -> _297_.D
+Presumably equivalent wires: _297_.IQ_gold (\_297_.IQ_gold), _297_.IQ_gate (\_297_.IQ_gate) -> _297_.IQ
+Presumably equivalent wires: _297_.IQN_gold (\_244_.A1_gold), _297_.IQN_gate (\_244_.A1_gate) -> _297_.IQN
+Presumably equivalent wires: _297_.Q_gold (\_297_.IQ_gold), _297_.Q_gate (\_297_.IQ_gate) -> _297_.Q
+Presumably equivalent wires: _297_.QN_gold (\_244_.A1_gold), _297_.QN_gate (\_244_.A1_gate) -> _297_.QN
+Presumably equivalent wires: _298_.CK_gold (\blif_clk_net_gold), _298_.CK_gate (\blif_clk_net_gate) -> _298_.CK
+Presumably equivalent wires: _298_.D_gold (\_298_.D_gold), _298_.D_gate (\_298_.D_gate) -> _298_.D
+Presumably equivalent wires: _298_.IQ_gold (\_298_.IQ_gold), _298_.IQ_gate (\_298_.IQ_gate) -> _298_.IQ
+Presumably equivalent wires: _298_.IQN_gold (\_223_.A2_gold), _298_.IQN_gate (\_223_.A2_gate) -> _298_.IQN
+Presumably equivalent wires: _298_.Q_gold (\_298_.IQ_gold), _298_.Q_gate (\_298_.IQ_gate) -> _298_.Q
+Presumably equivalent wires: _298_.QN_gold (\_223_.A2_gold), _298_.QN_gate (\_223_.A2_gate) -> _298_.QN
+Presumably equivalent wires: _299_.CK_gold (\blif_clk_net_gold), _299_.CK_gate (\blif_clk_net_gate) -> _299_.CK
+Presumably equivalent wires: _299_.D_gold (\_299_.D_gold), _299_.D_gate (\_299_.D_gate) -> _299_.D
+Presumably equivalent wires: _299_.IQ_gold (\_299_.IQ_gold), _299_.IQ_gate (\_299_.IQ_gate) -> _299_.IQ
+Presumably equivalent wires: _299_.IQN_gold (\_234_.A2_gold), _299_.IQN_gate (\_234_.A2_gate) -> _299_.IQN
+Presumably equivalent wires: _299_.Q_gold (\_299_.IQ_gold), _299_.Q_gate (\_299_.IQ_gate) -> _299_.Q
+Presumably equivalent wires: _299_.QN_gold (\_234_.A2_gold), _299_.QN_gate (\_234_.A2_gate) -> _299_.QN
+Presumably equivalent wires: _300_.CK_gold (\blif_clk_net_gold), _300_.CK_gate (\blif_clk_net_gate) -> _300_.CK
+Presumably equivalent wires: _300_.D_gold (\_300_.D_gold), _300_.D_gate (\_300_.D_gate) -> _300_.D
+Presumably equivalent wires: _300_.IQ_gold (\_300_.IQ_gold), _300_.IQ_gate (\_300_.IQ_gate) -> _300_.IQ
+Presumably equivalent wires: _300_.Q_gold (\_300_.IQ_gold), _300_.Q_gate (\_300_.IQ_gate) -> _300_.Q
+Presumably equivalent wires: _301_.CK_gold (\blif_clk_net_gold), _301_.CK_gate (\blif_clk_net_gate) -> _301_.CK
+Presumably equivalent wires: _301_.D_gold (\_301_.D_gold), _301_.D_gate (\_301_.D_gate) -> _301_.D
+Presumably equivalent wires: _301_.IQ_gold (\_301_.IQ_gold), _301_.IQ_gate (\_301_.IQ_gate) -> _301_.IQ
+Presumably equivalent wires: _301_.IQN_gold (\_231_.B1_gold), _301_.IQN_gate (\_231_.B1_gate) -> _301_.IQN
+Presumably equivalent wires: _301_.Q_gold (\_301_.IQ_gold), _301_.Q_gate (\_301_.IQ_gate) -> _301_.Q
+Presumably equivalent wires: _301_.QN_gold (\_231_.B1_gold), _301_.QN_gate (\_231_.B1_gate) -> _301_.QN
+Presumably equivalent wires: blif_clk_net_gold (\blif_clk_net_gold), blif_clk_net_gate (\blif_clk_net_gate) -> blif_clk_net
+Presumably equivalent wires: blif_reset_net_gold (\blif_reset_net_gold), blif_reset_net_gate (\blif_reset_net_gate) -> blif_reset_net
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1578_gate ($_FF_): \_288_.IQ_gate -> \_288_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1580_gate ($_FF_): \_288_.D_gate -> \_288_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1594_gate ($_FF_): \_289_.IQ_gate -> \_289_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1596_gate ($_FF_): \_289_.D_gate -> \_289_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1610_gate ($_FF_): \_290_.IQ_gate -> \_290_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1612_gate ($_FF_): \_290_.D_gate -> \_290_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1626_gate ($_FF_): \_291_.IQ_gate -> \_291_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1628_gate ($_FF_): \_291_.D_gate -> \_291_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1642_gate ($_FF_): \_292_.IQ_gate -> \_292_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1644_gate ($_FF_): \_292_.D_gate -> \_292_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1658_gate ($_FF_): \_293_.IQ_gate -> \_293_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1660_gate ($_FF_): \_293_.D_gate -> \_293_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1674_gate ($_FF_): \_294_.IQ_gate -> \_294_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1676_gate ($_FF_): \_294_.D_gate -> \_294_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1690_gate ($_FF_): \_295_.IQ_gate -> \_295_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1692_gate ($_FF_): \_295_.D_gate -> \_295_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1706_gate ($_FF_): \_296_.IQ_gate -> \_296_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1708_gate ($_FF_): \_296_.D_gate -> \_296_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1722_gate ($_FF_): \_297_.IQ_gate -> \_297_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1724_gate ($_FF_): \_297_.D_gate -> \_297_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1738_gate ($_FF_): \_298_.IQ_gate -> \_298_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1740_gate ($_FF_): \_298_.D_gate -> \_298_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1754_gate ($_FF_): \_299_.IQ_gate -> \_299_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1756_gate ($_FF_): \_299_.D_gate -> \_299_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1770_gate ($_FF_): \_300_.IQ_gate -> \_300_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1772_gate ($_FF_): \_300_.D_gate -> \_300_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1786_gate ($_FF_): \_301_.IQ_gate -> \_301_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$1788_gate ($_FF_): \_301_.D_gate -> \_301_.D
+Changing input A of cell $flatten\_213_.$auto$liberty.cc:58:create_inv_cell$1141_gate ($_NOT_): \_300_.IQ_gate -> \_300_.IQ
+Changing input A of cell $flatten\_214_.$auto$liberty.cc:58:create_inv_cell$1141_gate ($_NOT_): \_297_.IQ_gate -> \_297_.IQ
+Changing input A of cell $flatten\_215_.$auto$liberty.cc:58:create_inv_cell$1141_gate ($_NOT_): \_298_.IQ_gate -> \_298_.IQ
+Changing input A of cell $flatten\_216_.$auto$liberty.cc:58:create_inv_cell$1141_gate ($_NOT_): \_301_.IQ_gate -> \_301_.IQ
+Changing input B of cell $flatten\_221_.$auto$liberty.cc:66:create_xor_cell$1565_gate ($_XOR_): \_288_.IQ_gate -> \_288_.IQ
+Changing input B of cell $flatten\_222_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_222_.A2_gate -> \_222_.A2
+Changing input A of cell $flatten\_223_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_223_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_223_.A2_gate -> \_223_.A2
+Changing input A of cell $flatten\_224_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_224_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_300_.IQ_gate -> \_300_.IQ
+Changing input A of cell $flatten\_225_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_225_.B1_gate -> \_225_.B1
+Changing input B of cell $flatten\_225_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_225_.B2_gate -> \_225_.B2
+Changing input A of cell $flatten\_225_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_296_.IQ_gate -> \_296_.IQ
+Changing input A of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$1447_gate ($_OR_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$1447_gate ($_OR_): \_226_.A2_gate -> \_226_.A2
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$1449_gate ($_OR_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$1451_gate ($_OR_): \_223_.A2_gate -> \_223_.A2
+Changing input A of cell $flatten\_227_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_296_.IQ_gate -> \_296_.IQ
+Changing input B of cell $flatten\_227_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_227_.B2_gate -> \_227_.B2
+Changing input A of cell $flatten\_227_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_289_.IQ_gate -> \_289_.IQ
+Changing input A of cell $flatten\_228_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_228_.A1_gate -> \_228_.A1
+Changing input B of cell $flatten\_228_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_228_.A2_gate -> \_228_.A2
+Changing input B of cell $flatten\_229_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_228_.A1_gate -> \_228_.A1
+Changing input B of cell $flatten\_229_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_228_.A2_gate -> \_228_.A2
+Changing input A of cell $flatten\_230_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_230_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_300_.IQ_gate -> \_300_.IQ
+Changing input A of cell $flatten\_231_.$auto$liberty.cc:75:create_and_cell$1279_gate ($_AND_): \_223_.A2_gate -> \_223_.A2
+Changing input A of cell $flatten\_231_.$auto$liberty.cc:84:create_or_cell$1277_gate ($_OR_): \_231_.B1_gate -> \_231_.B1
+Changing input B of cell $flatten\_231_.$auto$liberty.cc:84:create_or_cell$1277_gate ($_OR_): \_231_.B2_gate -> \_231_.B2
+Changing input A of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_300_.IQ_gate -> \_300_.IQ
+Changing input B of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_231_.B1_gate -> \_231_.B1
+Changing input B of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_299_.IQ_gate -> \_299_.IQ
+Changing input A of cell $flatten\_233_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_300_.IQ_gate -> \_300_.IQ
+Changing input B of cell $flatten\_233_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_301_.IQ_gate -> \_301_.IQ
+Changing input A of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_223_.A2_gate -> \_223_.A2
+Changing input B of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_234_.A2_gate -> \_234_.A2
+Changing input B of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_234_.A3_gate -> \_234_.A3
+Changing input B of cell $flatten\_235_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_235_.A2_gate -> \_235_.A2
+Changing input B of cell $flatten\_235_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_235_.A3_gate -> \_235_.A3
+Changing input A of cell $flatten\_236_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_236_.A1_gate -> \_236_.A1
+Changing input B of cell $flatten\_236_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_236_.A2_gate -> \_236_.A2
+Changing input A of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$1199_gate ($_AND_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$1199_gate ($_AND_): \_298_.IQ_gate -> \_298_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$1201_gate ($_AND_): \_301_.IQ_gate -> \_301_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$1203_gate ($_AND_): \_225_.B2_gate -> \_225_.B2
+Changing input A of cell $flatten\_239_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_223_.A2_gate -> \_223_.A2
+Changing input B of cell $flatten\_239_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_231_.B1_gate -> \_231_.B1
+Changing input A of cell $flatten\_240_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_225_.B2_gate -> \_225_.B2
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_240_.C2_gate -> \_240_.C2
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:84:create_or_cell$981_gate ($_OR_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:84:create_or_cell$983_gate ($_OR_): \_288_.IQ_gate -> \_288_.IQ
+Changing input A of cell $flatten\_241_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_241_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_288_.IQ_gate -> \_288_.IQ
+Changing input B of cell $flatten\_241_.$auto$liberty.cc:84:create_or_cell$981_gate ($_OR_): \_241_.B_gate -> \_241_.B
+Changing input A of cell $flatten\_242_.$auto$liberty.cc:75:create_and_cell$901_gate ($_AND_): \_242_.A1_gate -> \_242_.A1
+Changing input B of cell $flatten\_242_.$auto$liberty.cc:75:create_and_cell$901_gate ($_AND_): \_242_.A2_gate -> \_242_.A2
+Changing input A of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$1181_gate ($_AND_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$1181_gate ($_AND_): \_297_.IQ_gate -> \_297_.IQ
+Changing input B of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$1183_gate ($_AND_): \_292_.IQ_gate -> \_292_.IQ
+Changing input A of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_244_.A1_gate -> \_244_.A1
+Changing input B of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_292_.IQ_gate -> \_292_.IQ
+Changing input B of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_223_.A2_gate -> \_223_.A2
+Changing input A of cell $flatten\_245_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_225_.B2_gate -> \_225_.B2
+Changing input B of cell $flatten\_245_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_297_.IQ_gate -> \_297_.IQ
+Changing input A of cell $flatten\_245_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_298_.IQ_gate -> \_298_.IQ
+Changing input A of cell $flatten\_246_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_246_.B1_gate -> \_246_.B1
+Changing input B of cell $flatten\_246_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_246_.B2_gate -> \_246_.B2
+Changing input A of cell $flatten\_246_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_246_.A_gate -> \_246_.A
+Changing input A of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$1153_gate ($_AND_): \_247_.S_gate -> \_247_.S
+Changing input B of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$1153_gate ($_AND_): \_231_.B1_gate -> \_231_.B1
+Changing input A of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$1157_gate ($_AND_): \_247_.A_gate -> \_247_.A
+Changing input A of cell $flatten\_248_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_244_.A1_gate -> \_244_.A1
+Changing input B of cell $flatten\_248_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_290_.IQ_gate -> \_290_.IQ
+Changing input A of cell $flatten\_249_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_249_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_298_.IQ_gate -> \_298_.IQ
+Changing input A of cell $flatten\_250_.$auto$liberty.cc:84:create_or_cell$1295_gate ($_OR_): \_300_.IQ_gate -> \_300_.IQ
+Changing input B of cell $flatten\_250_.$auto$liberty.cc:84:create_or_cell$1295_gate ($_OR_): \_297_.IQ_gate -> \_297_.IQ
+Changing input A of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$1253_gate ($_OR_): \_225_.B1_gate -> \_225_.B1
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$1253_gate ($_OR_): \_247_.S_gate -> \_247_.S
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$1255_gate ($_OR_): \_251_.A3_gate -> \_251_.A3
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$1257_gate ($_OR_): \_251_.A4_gate -> \_251_.A4
+Changing input A of cell $flatten\_252_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_298_.IQ_gate -> \_298_.IQ
+Changing input A of cell $flatten\_253_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_244_.A1_gate -> \_244_.A1
+Changing input B of cell $flatten\_253_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_295_.IQ_gate -> \_295_.IQ
+Changing input A of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_247_.S_gate -> \_247_.S
+Changing input B of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_254_.A2_gate -> \_254_.A2
+Changing input B of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_254_.A3_gate -> \_254_.A3
+Changing input A of cell $flatten\_255_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_223_.A2_gate -> \_223_.A2
+Changing input B of cell $flatten\_255_.$auto$liberty.cc:75:create_and_cell$1169_gate ($_AND_): \_225_.B2_gate -> \_225_.B2
+Changing input A of cell $flatten\_256_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_244_.A1_gate -> \_244_.A1
+Changing input A of cell $flatten\_257_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_231_.B2_gate -> \_231_.B2
+Changing input B of cell $flatten\_257_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_244_.A1_gate -> \_244_.A1
+Changing input A of cell $flatten\_257_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_257_.A_gate -> \_257_.A
+Changing input A of cell $flatten\_258_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_294_.IQ_gate -> \_294_.IQ
+Changing input B of cell $flatten\_258_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_254_.A2_gate -> \_254_.A2
+Changing input B of cell $flatten\_259_.$auto$liberty.cc:84:create_or_cell$1255_gate ($_OR_): \_259_.A3_gate -> \_259_.A3
+Changing input B of cell $flatten\_259_.$auto$liberty.cc:84:create_or_cell$1257_gate ($_OR_): \_259_.A4_gate -> \_259_.A4
+Changing input A of cell $flatten\_260_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_299_.IQ_gate -> \_299_.IQ
+Changing input B of cell $flatten\_260_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_231_.B1_gate -> \_231_.B1
+Changing input A of cell $flatten\_261_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_234_.A3_gate -> \_234_.A3
+Changing input B of cell $flatten\_261_.$auto$liberty.cc:75:create_and_cell$937_gate ($_AND_): \_299_.IQ_gate -> \_299_.IQ
+Changing input A of cell $flatten\_261_.$auto$liberty.cc:84:create_or_cell$939_gate ($_OR_): \_261_.A_gate -> \_261_.A
+Changing input B of cell $flatten\_262_.$auto$liberty.cc:84:create_or_cell$1235_gate ($_OR_): \_225_.B2_gate -> \_225_.B2
+Changing input B of cell $flatten\_262_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_262_.A3_gate -> \_262_.A3
+Changing input A of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$1295_gate ($_OR_): \_244_.A1_gate -> \_244_.A1
+Changing input B of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$1295_gate ($_OR_): \_264_.A2_gate -> \_264_.A2
+Changing input A of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$1297_gate ($_OR_): \_254_.A2_gate -> \_254_.A2
+Changing input B of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$1297_gate ($_OR_): \_293_.IQ_gate -> \_293_.IQ
+Changing input B of cell $flatten\_265_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_265_.A3_gate -> \_265_.A3
+Changing input B of cell $flatten\_266_.$auto$liberty.cc:84:create_or_cell$1237_gate ($_OR_): \_298_.IQ_gate -> \_298_.IQ
+Changing input A of cell $flatten\_267_.$auto$liberty.cc:75:create_and_cell$1279_gate ($_AND_): \_297_.IQ_gate -> \_297_.IQ
+Changing input A of cell $flatten\_267_.$auto$liberty.cc:84:create_or_cell$1277_gate ($_OR_): \_291_.IQ_gate -> \_291_.IQ
+Changing input B of cell $flatten\_267_.$auto$liberty.cc:84:create_or_cell$1277_gate ($_OR_): \_267_.B2_gate -> \_267_.B2
+Changing input A of cell $flatten\_268_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_268_.A1_gate -> \_268_.A1
+Changing input B of cell $flatten\_268_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_268_.A2_gate -> \_268_.A2
+Changing input A of cell $flatten\_269_.$auto$liberty.cc:75:create_and_cell$1157_gate ($_AND_): \_269_.A_gate -> \_269_.A
+Changing input B of cell $flatten\_270_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_301_.IQ_gate -> \_301_.IQ
+Changing input A of cell $flatten\_271_.$auto$liberty.cc:66:create_xor_cell$1565_gate ($_XOR_): \_289_.IQ_gate -> \_289_.IQ
+Changing input B of cell $flatten\_272_.$auto$liberty.cc:84:create_or_cell$1223_gate ($_OR_): \_272_.A2_gate -> \_272_.A2
+Changing input A of cell $flatten\_273_.$auto$liberty.cc:66:create_xor_cell$1565_gate ($_XOR_): \_300_.IQ_gate -> \_300_.IQ
+Changing input B of cell $flatten\_273_.$auto$liberty.cc:66:create_xor_cell$1565_gate ($_XOR_): \_301_.IQ_gate -> \_301_.IQ
+Changing input A of cell $flatten\_274_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_261_.A_gate -> \_261_.A
+Changing input B of cell $flatten\_274_.$auto$liberty.cc:75:create_and_cell$979_gate ($_AND_): \_298_.IQ_gate -> \_298_.IQ
+Changing input B of cell $flatten\_274_.$auto$liberty.cc:84:create_or_cell$981_gate ($_OR_): \_274_.B_gate -> \_274_.B
+Changing input A of cell $flatten\_299_.$auto$liberty.cc:262:create_ff$1095_gate ($_NOT_): \_299_.IQ_gate -> \_299_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$678_gold ($_FF_): \_288_.IQ_gold -> \_288_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$680_gold ($_FF_): \_288_.D_gold -> \_288_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$694_gold ($_FF_): \_289_.IQ_gold -> \_289_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$696_gold ($_FF_): \_289_.D_gold -> \_289_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$710_gold ($_FF_): \_290_.IQ_gold -> \_290_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$712_gold ($_FF_): \_290_.D_gold -> \_290_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$726_gold ($_FF_): \_291_.IQ_gold -> \_291_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$728_gold ($_FF_): \_291_.D_gold -> \_291_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$742_gold ($_FF_): \_292_.IQ_gold -> \_292_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$744_gold ($_FF_): \_292_.D_gold -> \_292_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$758_gold ($_FF_): \_293_.IQ_gold -> \_293_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$760_gold ($_FF_): \_293_.D_gold -> \_293_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$774_gold ($_FF_): \_294_.IQ_gold -> \_294_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$776_gold ($_FF_): \_294_.D_gold -> \_294_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$790_gold ($_FF_): \_295_.IQ_gold -> \_295_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$792_gold ($_FF_): \_295_.D_gold -> \_295_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$806_gold ($_FF_): \_296_.IQ_gold -> \_296_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$808_gold ($_FF_): \_296_.D_gold -> \_296_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$822_gold ($_FF_): \_297_.IQ_gold -> \_297_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$824_gold ($_FF_): \_297_.D_gold -> \_297_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$838_gold ($_FF_): \_298_.IQ_gold -> \_298_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$840_gold ($_FF_): \_298_.D_gold -> \_298_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$854_gold ($_FF_): \_299_.IQ_gold -> \_299_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$856_gold ($_FF_): \_299_.D_gold -> \_299_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$870_gold ($_FF_): \_300_.IQ_gold -> \_300_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$872_gold ($_FF_): \_300_.D_gold -> \_300_.D
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$886_gold ($_FF_): \_301_.IQ_gold -> \_301_.IQ
+Changing input D of cell $auto$clk2fflogic.cc:93:sample_data$888_gold ($_FF_): \_301_.D_gold -> \_301_.D
+Changing input A of cell $flatten\_213_.$auto$liberty.cc:58:create_inv_cell$241_gold ($_NOT_): \_300_.IQ_gold -> \_300_.IQ
+Changing input A of cell $flatten\_214_.$auto$liberty.cc:58:create_inv_cell$241_gold ($_NOT_): \_297_.IQ_gold -> \_297_.IQ
+Changing input A of cell $flatten\_215_.$auto$liberty.cc:58:create_inv_cell$241_gold ($_NOT_): \_298_.IQ_gold -> \_298_.IQ
+Changing input A of cell $flatten\_216_.$auto$liberty.cc:58:create_inv_cell$241_gold ($_NOT_): \_301_.IQ_gold -> \_301_.IQ
+Changing input B of cell $flatten\_221_.$auto$liberty.cc:66:create_xor_cell$665_gold ($_XOR_): \_288_.IQ_gold -> \_288_.IQ
+Changing input B of cell $flatten\_222_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_222_.A2_gold -> \_222_.A2
+Changing input A of cell $flatten\_223_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_223_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_223_.A2_gold -> \_223_.A2
+Changing input A of cell $flatten\_224_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_224_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_300_.IQ_gold -> \_300_.IQ
+Changing input A of cell $flatten\_225_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_225_.B1_gold -> \_225_.B1
+Changing input B of cell $flatten\_225_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_225_.B2_gold -> \_225_.B2
+Changing input A of cell $flatten\_225_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_296_.IQ_gold -> \_296_.IQ
+Changing input A of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$547_gold ($_OR_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$547_gold ($_OR_): \_226_.A2_gold -> \_226_.A2
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$549_gold ($_OR_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_226_.$auto$liberty.cc:84:create_or_cell$551_gold ($_OR_): \_223_.A2_gold -> \_223_.A2
+Changing input A of cell $flatten\_227_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_296_.IQ_gold -> \_296_.IQ
+Changing input B of cell $flatten\_227_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_227_.B2_gold -> \_227_.B2
+Changing input A of cell $flatten\_227_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_289_.IQ_gold -> \_289_.IQ
+Changing input A of cell $flatten\_228_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_228_.A1_gold -> \_228_.A1
+Changing input B of cell $flatten\_228_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_228_.A2_gold -> \_228_.A2
+Changing input B of cell $flatten\_229_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_228_.A1_gold -> \_228_.A1
+Changing input B of cell $flatten\_229_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_228_.A2_gold -> \_228_.A2
+Changing input A of cell $flatten\_230_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_230_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_300_.IQ_gold -> \_300_.IQ
+Changing input A of cell $flatten\_231_.$auto$liberty.cc:75:create_and_cell$379_gold ($_AND_): \_223_.A2_gold -> \_223_.A2
+Changing input A of cell $flatten\_231_.$auto$liberty.cc:84:create_or_cell$377_gold ($_OR_): \_231_.B1_gold -> \_231_.B1
+Changing input B of cell $flatten\_231_.$auto$liberty.cc:84:create_or_cell$377_gold ($_OR_): \_231_.B2_gold -> \_231_.B2
+Changing input A of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_300_.IQ_gold -> \_300_.IQ
+Changing input B of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_231_.B1_gold -> \_231_.B1
+Changing input B of cell $flatten\_232_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_299_.IQ_gold -> \_299_.IQ
+Changing input A of cell $flatten\_233_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_300_.IQ_gold -> \_300_.IQ
+Changing input B of cell $flatten\_233_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_301_.IQ_gold -> \_301_.IQ
+Changing input A of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_223_.A2_gold -> \_223_.A2
+Changing input B of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_234_.A2_gold -> \_234_.A2
+Changing input B of cell $flatten\_234_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_234_.A3_gold -> \_234_.A3
+Changing input B of cell $flatten\_235_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_235_.A2_gold -> \_235_.A2
+Changing input B of cell $flatten\_235_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_235_.A3_gold -> \_235_.A3
+Changing input A of cell $flatten\_236_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_236_.A1_gold -> \_236_.A1
+Changing input B of cell $flatten\_236_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_236_.A2_gold -> \_236_.A2
+Changing input A of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$299_gold ($_AND_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$299_gold ($_AND_): \_298_.IQ_gold -> \_298_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$301_gold ($_AND_): \_301_.IQ_gold -> \_301_.IQ
+Changing input B of cell $flatten\_238_.$auto$liberty.cc:75:create_and_cell$303_gold ($_AND_): \_225_.B2_gold -> \_225_.B2
+Changing input A of cell $flatten\_239_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_223_.A2_gold -> \_223_.A2
+Changing input B of cell $flatten\_239_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_231_.B1_gold -> \_231_.B1
+Changing input A of cell $flatten\_240_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_225_.B2_gold -> \_225_.B2
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_240_.C2_gold -> \_240_.C2
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:84:create_or_cell$81_gold ($_OR_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_240_.$auto$liberty.cc:84:create_or_cell$83_gold ($_OR_): \_288_.IQ_gold -> \_288_.IQ
+Changing input A of cell $flatten\_241_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_241_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_288_.IQ_gold -> \_288_.IQ
+Changing input B of cell $flatten\_241_.$auto$liberty.cc:84:create_or_cell$81_gold ($_OR_): \_241_.B_gold -> \_241_.B
+Changing input A of cell $flatten\_242_.$auto$liberty.cc:75:create_and_cell$1_gold ($_AND_): \_242_.A1_gold -> \_242_.A1
+Changing input B of cell $flatten\_242_.$auto$liberty.cc:75:create_and_cell$1_gold ($_AND_): \_242_.A2_gold -> \_242_.A2
+Changing input A of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$281_gold ($_AND_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$281_gold ($_AND_): \_297_.IQ_gold -> \_297_.IQ
+Changing input B of cell $flatten\_243_.$auto$liberty.cc:75:create_and_cell$283_gold ($_AND_): \_292_.IQ_gold -> \_292_.IQ
+Changing input A of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_244_.A1_gold -> \_244_.A1
+Changing input B of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_292_.IQ_gold -> \_292_.IQ
+Changing input B of cell $flatten\_244_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_223_.A2_gold -> \_223_.A2
+Changing input A of cell $flatten\_245_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_225_.B2_gold -> \_225_.B2
+Changing input B of cell $flatten\_245_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_297_.IQ_gold -> \_297_.IQ
+Changing input A of cell $flatten\_245_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_298_.IQ_gold -> \_298_.IQ
+Changing input A of cell $flatten\_246_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_246_.B1_gold -> \_246_.B1
+Changing input B of cell $flatten\_246_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_246_.B2_gold -> \_246_.B2
+Changing input A of cell $flatten\_246_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_246_.A_gold -> \_246_.A
+Changing input A of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$253_gold ($_AND_): \_247_.S_gold -> \_247_.S
+Changing input B of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$253_gold ($_AND_): \_231_.B1_gold -> \_231_.B1
+Changing input A of cell $flatten\_247_.$auto$liberty.cc:75:create_and_cell$257_gold ($_AND_): \_247_.A_gold -> \_247_.A
+Changing input A of cell $flatten\_248_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_244_.A1_gold -> \_244_.A1
+Changing input B of cell $flatten\_248_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_290_.IQ_gold -> \_290_.IQ
+Changing input A of cell $flatten\_249_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_249_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_298_.IQ_gold -> \_298_.IQ
+Changing input A of cell $flatten\_250_.$auto$liberty.cc:84:create_or_cell$395_gold ($_OR_): \_300_.IQ_gold -> \_300_.IQ
+Changing input B of cell $flatten\_250_.$auto$liberty.cc:84:create_or_cell$395_gold ($_OR_): \_297_.IQ_gold -> \_297_.IQ
+Changing input A of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$353_gold ($_OR_): \_225_.B1_gold -> \_225_.B1
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$353_gold ($_OR_): \_247_.S_gold -> \_247_.S
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$355_gold ($_OR_): \_251_.A3_gold -> \_251_.A3
+Changing input B of cell $flatten\_251_.$auto$liberty.cc:84:create_or_cell$357_gold ($_OR_): \_251_.A4_gold -> \_251_.A4
+Changing input A of cell $flatten\_252_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_298_.IQ_gold -> \_298_.IQ
+Changing input A of cell $flatten\_253_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_244_.A1_gold -> \_244_.A1
+Changing input B of cell $flatten\_253_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_295_.IQ_gold -> \_295_.IQ
+Changing input A of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_247_.S_gold -> \_247_.S
+Changing input B of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_254_.A2_gold -> \_254_.A2
+Changing input B of cell $flatten\_254_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_254_.A3_gold -> \_254_.A3
+Changing input A of cell $flatten\_255_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_223_.A2_gold -> \_223_.A2
+Changing input B of cell $flatten\_255_.$auto$liberty.cc:75:create_and_cell$269_gold ($_AND_): \_225_.B2_gold -> \_225_.B2
+Changing input A of cell $flatten\_256_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_244_.A1_gold -> \_244_.A1
+Changing input A of cell $flatten\_257_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_231_.B2_gold -> \_231_.B2
+Changing input B of cell $flatten\_257_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_244_.A1_gold -> \_244_.A1
+Changing input A of cell $flatten\_257_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_257_.A_gold -> \_257_.A
+Changing input A of cell $flatten\_258_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_294_.IQ_gold -> \_294_.IQ
+Changing input B of cell $flatten\_258_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_254_.A2_gold -> \_254_.A2
+Changing input B of cell $flatten\_259_.$auto$liberty.cc:84:create_or_cell$355_gold ($_OR_): \_259_.A3_gold -> \_259_.A3
+Changing input B of cell $flatten\_259_.$auto$liberty.cc:84:create_or_cell$357_gold ($_OR_): \_259_.A4_gold -> \_259_.A4
+Changing input A of cell $flatten\_260_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_299_.IQ_gold -> \_299_.IQ
+Changing input B of cell $flatten\_260_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_231_.B1_gold -> \_231_.B1
+Changing input A of cell $flatten\_261_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_234_.A3_gold -> \_234_.A3
+Changing input B of cell $flatten\_261_.$auto$liberty.cc:75:create_and_cell$37_gold ($_AND_): \_299_.IQ_gold -> \_299_.IQ
+Changing input A of cell $flatten\_261_.$auto$liberty.cc:84:create_or_cell$39_gold ($_OR_): \_261_.A_gold -> \_261_.A
+Changing input B of cell $flatten\_262_.$auto$liberty.cc:84:create_or_cell$335_gold ($_OR_): \_225_.B2_gold -> \_225_.B2
+Changing input B of cell $flatten\_262_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_262_.A3_gold -> \_262_.A3
+Changing input A of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$395_gold ($_OR_): \_244_.A1_gold -> \_244_.A1
+Changing input B of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$395_gold ($_OR_): \_264_.A2_gold -> \_264_.A2
+Changing input A of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$397_gold ($_OR_): \_254_.A2_gold -> \_254_.A2
+Changing input B of cell $flatten\_264_.$auto$liberty.cc:84:create_or_cell$397_gold ($_OR_): \_293_.IQ_gold -> \_293_.IQ
+Changing input B of cell $flatten\_265_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_265_.A3_gold -> \_265_.A3
+Changing input B of cell $flatten\_266_.$auto$liberty.cc:84:create_or_cell$337_gold ($_OR_): \_298_.IQ_gold -> \_298_.IQ
+Changing input A of cell $flatten\_267_.$auto$liberty.cc:75:create_and_cell$379_gold ($_AND_): \_297_.IQ_gold -> \_297_.IQ
+Changing input A of cell $flatten\_267_.$auto$liberty.cc:84:create_or_cell$377_gold ($_OR_): \_291_.IQ_gold -> \_291_.IQ
+Changing input B of cell $flatten\_267_.$auto$liberty.cc:84:create_or_cell$377_gold ($_OR_): \_267_.B2_gold -> \_267_.B2
+Changing input A of cell $flatten\_268_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_268_.A1_gold -> \_268_.A1
+Changing input B of cell $flatten\_268_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_268_.A2_gold -> \_268_.A2
+Changing input A of cell $flatten\_269_.$auto$liberty.cc:75:create_and_cell$257_gold ($_AND_): \_269_.A_gold -> \_269_.A
+Changing input B of cell $flatten\_270_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_301_.IQ_gold -> \_301_.IQ
+Changing input A of cell $flatten\_271_.$auto$liberty.cc:66:create_xor_cell$665_gold ($_XOR_): \_289_.IQ_gold -> \_289_.IQ
+Changing input B of cell $flatten\_272_.$auto$liberty.cc:84:create_or_cell$323_gold ($_OR_): \_272_.A2_gold -> \_272_.A2
+Changing input A of cell $flatten\_273_.$auto$liberty.cc:66:create_xor_cell$665_gold ($_XOR_): \_300_.IQ_gold -> \_300_.IQ
+Changing input B of cell $flatten\_273_.$auto$liberty.cc:66:create_xor_cell$665_gold ($_XOR_): \_301_.IQ_gold -> \_301_.IQ
+Changing input A of cell $flatten\_274_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_261_.A_gold -> \_261_.A
+Changing input B of cell $flatten\_274_.$auto$liberty.cc:75:create_and_cell$79_gold ($_AND_): \_298_.IQ_gold -> \_298_.IQ
+Changing input B of cell $flatten\_274_.$auto$liberty.cc:84:create_or_cell$81_gold ($_OR_): \_274_.B_gold -> \_274_.B
+Changing input A of cell $flatten\_299_.$auto$liberty.cc:262:create_ff$195_gold ($_NOT_): \_299_.IQ_gold -> \_299_.IQ
+
+12. Executing HIERARCHY pass (managing design hierarchy).
+
+12.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+12.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+13. Executing EQUIV_SIMPLE pass.
+Found 312 unproven $equiv cells (312 groups) in equiv:
+  Trying to prove $equiv for \_213_.ZN: success!
+  Trying to prove $equiv for \_213_.A: success!
+  Trying to prove $equiv for \_215_.A: success!
+  Trying to prove $equiv for \_214_.A: success!
+  Trying to prove $equiv for \_216_.A: success!
+  Trying to prove $equiv for \_218_.A: success!
+  Trying to prove $equiv for \_217_.A: success!
+  Trying to prove $equiv for \_221_.ZN: success!
+  Trying to prove $equiv for \_220_.A: success!
+  Trying to prove $equiv for \_219_.A: success!
+  Trying to prove $equiv for \_221_.B: success!
+  Trying to prove $equiv for \_221_.A: success!
+  Trying to prove $equiv for \_223_.A2: success!
+  Trying to prove $equiv for \_222_.A1: success!
+  Trying to prove $equiv for \_222_.A2: success!
+  Trying to prove $equiv for \_224_.A1: success!
+  Trying to prove $equiv for \_224_.A2: success!
+  Trying to prove $equiv for \_223_.A1: success!
+  Trying to prove $equiv for \_225_.B1: success!
+  Trying to prove $equiv for \_225_.ZN: success!
+  Trying to prove $equiv for \_225_.B2: success!
+  Trying to prove $equiv for \_226_.A3: success!
+  Trying to prove $equiv for \_226_.A4: success!
+  Trying to prove $equiv for \_228_.ZN: success!
+  Trying to prove $equiv for \_225_.A: success!
+  Trying to prove $equiv for \_227_.B2: success!
+  Trying to prove $equiv for \_226_.A1: success!
+  Trying to prove $equiv for \_226_.A2: success!
+  Trying to prove $equiv for \_228_.A1: success!
+  Trying to prove $equiv for \_228_.A2: success!
+  Trying to prove $equiv for \_227_.A: success!
+  Trying to prove $equiv for \_227_.B1: success!
+  Trying to prove $equiv for \_229_.A1: success!
+  Trying to prove $equiv for \_229_.A2: success!
+  Trying to prove $equiv for \_229_.ZN: success!
+  Trying to prove $equiv for \_229_.A3: success!
+  Trying to prove $equiv for \_231_.B1: success!
+  Trying to prove $equiv for \_230_.A1: success!
+  Trying to prove $equiv for \_231_.B2: success!
+  Trying to prove $equiv for \_230_.A2: success!
+  Trying to prove $equiv for \_231_.ZN: success!
+  Trying to prove $equiv for \_232_.A1: success!
+  Trying to prove $equiv for \_232_.A2: success!
+  Trying to prove $equiv for \_232_.A3: success!
+  Trying to prove $equiv for \_231_.A: success!
+  Trying to prove $equiv for \_234_.A3: success!
+  Trying to prove $equiv for \_234_.ZN: success!
+  Trying to prove $equiv for \_233_.A2: success!
+  Trying to prove $equiv for \_233_.A1: success!
+  Trying to prove $equiv for \_235_.A1: success!
+  Trying to prove $equiv for \_235_.A2: success!
+  Trying to prove $equiv for \_234_.A1: success!
+  Trying to prove $equiv for \_235_.A3: success!
+  Trying to prove $equiv for \_234_.A2: success!
+  Trying to prove $equiv for \_237_.ZN: success!
+  Trying to prove $equiv for \_238_.A4: success!
+  Trying to prove $equiv for \_239_.ZN: success!
+  Trying to prove $equiv for \_238_.ZN: success!
+  Trying to prove $equiv for \_236_.A1: success!
+  Trying to prove $equiv for \_236_.A2: success!
+  Trying to prove $equiv for \_239_.A1: success!
+  Trying to prove $equiv for \_238_.A1: success!
+  Trying to prove $equiv for \_238_.A2: success!
+  Trying to prove $equiv for \_238_.A3: success!
+  Trying to prove $equiv for \_241_.C2: success!
+  Trying to prove $equiv for \_240_.C1: success!
+  Trying to prove $equiv for \_240_.C2: success!
+  Trying to prove $equiv for \_240_.A: success!
+  Trying to prove $equiv for \_240_.ZN: success!
+  Trying to prove $equiv for \_242_.A2: success!
+  Trying to prove $equiv for \_240_.B: success!
+  Trying to prove $equiv for \_242_.ZN: success!
+  Trying to prove $equiv for \_241_.C1: success!
+  Trying to prove $equiv for \_241_.B: success!
+  Trying to prove $equiv for \_241_.A: success!
+  Trying to prove $equiv for \_243_.A2: success!
+  Trying to prove $equiv for \_242_.A1: success!
+  Trying to prove $equiv for \_243_.A3: success!
+  Trying to prove $equiv for \_243_.ZN: success!
+  Trying to prove $equiv for \_244_.A3: success!
+  Trying to prove $equiv for \_243_.A1: success!
+  Trying to prove $equiv for \_244_.A1: success!
+  Trying to prove $equiv for \_244_.A2: success!
+  Trying to prove $equiv for \_245_.B2: success!
+  Trying to prove $equiv for \_245_.B1: success!
+  Trying to prove $equiv for \_245_.A: success!
+  Trying to prove $equiv for \_246_.B2: success!
+  Trying to prove $equiv for \_246_.B1: success!
+  Trying to prove $equiv for \_246_.A: success!
+  Trying to prove $equiv for \_247_.Z: success!
+  Trying to prove $equiv for \_247_.A: success!
+  Trying to prove $equiv for \_247_.S: success!
+  Trying to prove $equiv for \_247_.B: success!
+  Trying to prove $equiv for \_248_.A2: success!
+  Trying to prove $equiv for \_250_.B2: success!
+  Trying to prove $equiv for \_250_.ZN: success!
+  Trying to prove $equiv for \_249_.A2: success!
+  Trying to prove $equiv for \_252_.ZN: success!
+  Trying to prove $equiv for \_249_.A1: success!
+  Trying to prove $equiv for \_248_.A1: success!
+  Trying to prove $equiv for \_250_.B1: success!
+  Trying to prove $equiv for \_250_.A2: success!
+  Trying to prove $equiv for \_250_.A1: success!
+  Trying to prove $equiv for \_253_.ZN: success!
+  Trying to prove $equiv for \_251_.A3: success!
+  Trying to prove $equiv for \_251_.A4: success!
+  Trying to prove $equiv for \_251_.A2: success!
+  Trying to prove $equiv for \_251_.A1: success!
+  Trying to prove $equiv for \_252_.B2: success!
+  Trying to prove $equiv for \_252_.B1: success!
+  Trying to prove $equiv for \_252_.A: success!
+  Trying to prove $equiv for \_254_.ZN: success!
+  Trying to prove $equiv for \_253_.A2: success!
+  Trying to prove $equiv for \_253_.A1: success!
+  Trying to prove $equiv for \_254_.A1: success!
+  Trying to prove $equiv for \_254_.A2: success!
+  Trying to prove $equiv for \_254_.A3: success!
+  Trying to prove $equiv for \_255_.A2: success!
+  Trying to prove $equiv for \_256_.B2: success!
+  Trying to prove $equiv for \_256_.ZN: success!
+  Trying to prove $equiv for \_255_.A1: success!
+  Trying to prove $equiv for \_256_.A: success!
+  Trying to prove $equiv for \_256_.B1: success!
+  Trying to prove $equiv for \_258_.A2: success!
+  Trying to prove $equiv for \_257_.B1: success!
+  Trying to prove $equiv for \_257_.A: success!
+  Trying to prove $equiv for \_257_.B2: success!
+  Trying to prove $equiv for \_259_.A4: success!
+  Trying to prove $equiv for \_260_.ZN: success!
+  Trying to prove $equiv for \_259_.ZN: success!
+  Trying to prove $equiv for \_258_.A1: success!
+  Trying to prove $equiv for \_259_.A1: success!
+  Trying to prove $equiv for \_259_.A2: success!
+  Trying to prove $equiv for \_259_.A3: success!
+  Trying to prove $equiv for \_261_.B2: success!
+  Trying to prove $equiv for \_261_.ZN: success!
+  Trying to prove $equiv for \_260_.A1: success!
+  Trying to prove $equiv for \_261_.A: success!
+  Trying to prove $equiv for \_261_.B1: success!
+  Trying to prove $equiv for \_262_.A2: success!
+  Trying to prove $equiv for \_262_.A1: success!
+  Trying to prove $equiv for \_262_.A3: success!
+  Trying to prove $equiv for \_264_.ZN: success!
+  Trying to prove $equiv for \_263_.B1: success!
+  Trying to prove $equiv for \_263_.A: success!
+  Trying to prove $equiv for \_263_.B2: success!
+  Trying to prove $equiv for \_264_.A2: success!
+  Trying to prove $equiv for \_264_.B2: success!
+  Trying to prove $equiv for \_264_.B1: success!
+  Trying to prove $equiv for \_268_.ZN: success!
+  Trying to prove $equiv for \_265_.A3: success!
+  Trying to prove $equiv for \_264_.A1: success!
+  Trying to prove $equiv for \_266_.A3: success!
+  Trying to prove $equiv for \_265_.A1: success!
+  Trying to prove $equiv for \_265_.A2: success!
+  Trying to prove $equiv for \_267_.B2: success!
+  Trying to prove $equiv for \_266_.A1: success!
+  Trying to prove $equiv for \_266_.A2: success!
+  Trying to prove $equiv for \_268_.A2: success!
+  Trying to prove $equiv for \_269_.Z: success!
+  Trying to prove $equiv for \_270_.ZN: success!
+  Trying to prove $equiv for \_267_.A: success!
+  Trying to prove $equiv for \_268_.A1: success!
+  Trying to prove $equiv for \_267_.B1: success!
+  Trying to prove $equiv for \_269_.B: success!
+  Trying to prove $equiv for \_269_.A: success!
+  Trying to prove $equiv for \_269_.S: success!
+  Trying to prove $equiv for \_271_.A: success!
+  Trying to prove $equiv for \_271_.B: success!
+  Trying to prove $equiv for \_270_.A1: success!
+  Trying to prove $equiv for \_270_.A2: success!
+  Trying to prove $equiv for \_272_.A2: success!
+  Trying to prove $equiv for \_272_.A1: success!
+  Trying to prove $equiv for \_274_.C1: success!
+  Trying to prove $equiv for \_274_.C2: success!
+  Trying to prove $equiv for \_273_.A: success!
+  Trying to prove $equiv for \_274_.ZN: success!
+  Trying to prove $equiv for \_275_.A: success!
+  Trying to prove $equiv for \_273_.B: success!
+  Trying to prove $equiv for \_276_.A: success!
+  Trying to prove $equiv for \_274_.A: success!
+  Trying to prove $equiv for \_274_.B: success!
+  Trying to prove $equiv for \_281_.A: success!
+  Trying to prove $equiv for \_278_.A: success!
+  Trying to prove $equiv for \_280_.A: success!
+  Trying to prove $equiv for \_277_.A: success!
+  Trying to prove $equiv for \_279_.A: success!
+  Trying to prove $equiv for \_285_.A: success!
+  Trying to prove $equiv for \_283_.A: success!
+  Trying to prove $equiv for \_284_.A: success!
+  Trying to prove $equiv for \_282_.A: success!
+  Trying to prove $equiv for \_288_.CK: success!
+  Trying to prove $equiv for \_289_.IQ: success!
+  Trying to prove $equiv for \_287_.A: success!
+  Trying to prove $equiv for \_288_.Q: success!
+  Trying to prove $equiv for \_286_.A: success!
+  Trying to prove $equiv for \_291_.IQ: success!
+  Trying to prove $equiv for \_290_.Q: success!
+  Trying to prove $equiv for \_289_.CK: success!
+  Trying to prove $equiv for \_290_.IQ: success!
+  Trying to prove $equiv for \_289_.Q: success!
+  Trying to prove $equiv for \_289_.D: success!
+  Trying to prove $equiv for \_288_.D: success!
+  Trying to prove $equiv for \_290_.CK: success!
+  Trying to prove $equiv for \_290_.D: success!
+  Trying to prove $equiv for \_291_.Q: success!
+  Trying to prove $equiv for \_291_.CK: success!
+  Trying to prove $equiv for \_292_.IQ: success!
+  Trying to prove $equiv for \_292_.Q: success!
+  Trying to prove $equiv for \_291_.D: success!
+  Trying to prove $equiv for \_292_.CK: success!
+  Trying to prove $equiv for \_293_.IQ: success!
+  Trying to prove $equiv for \_293_.CK: success!
+  Trying to prove $equiv for \_294_.IQ: success!
+  Trying to prove $equiv for \_293_.Q: success!
+  Trying to prove $equiv for \_292_.D: success!
+  Trying to prove $equiv for \_293_.D: success!
+  Trying to prove $equiv for \_295_.D: success!
+  Trying to prove $equiv for \_294_.D: success!
+  Trying to prove $equiv for \_295_.CK: success!
+  Trying to prove $equiv for \_294_.CK: success!
+  Trying to prove $equiv for \_296_.IQ: success!
+  Trying to prove $equiv for \_295_.IQ: success!
+  Trying to prove $equiv for \_295_.Q: success!
+  Trying to prove $equiv for \_294_.Q: success!
+  Trying to prove $equiv for \_298_.IQ: success!
+  Trying to prove $equiv for \_297_.Q: success!
+  Trying to prove $equiv for \_296_.CK: success!
+  Trying to prove $equiv for \_297_.IQ: success!
+  Trying to prove $equiv for \_296_.Q: success!
+  Trying to prove $equiv for \_296_.D: success!
+  Trying to prove $equiv for \_297_.IQN: success!
+  Trying to prove $equiv for \_299_.IQN: success!
+  Trying to prove $equiv for \_297_.D: success!
+  Trying to prove $equiv for \_298_.CK: success!
+  Trying to prove $equiv for \_299_.IQ: success!
+  Trying to prove $equiv for \_298_.Q: success!
+  Trying to prove $equiv for \_298_.IQN: success!
+  Trying to prove $equiv for \_297_.CK: success!
+  Trying to prove $equiv for \_299_.D: success!
+  Trying to prove $equiv for \_298_.D: success!
+  Trying to prove $equiv for \_299_.CK: success!
+  Trying to prove $equiv for \_300_.IQ: success!
+  Trying to prove $equiv for \_299_.Q: success!
+  Trying to prove $equiv for \_301_.Q: success!
+  Trying to prove $equiv for \_300_.CK: success!
+  Trying to prove $equiv for \_301_.IQ: success!
+  Trying to prove $equiv for \_300_.Q: success!
+  Trying to prove $equiv for \_300_.D: success!
+  Trying to prove $equiv for \_301_.IQN: success!
+  Trying to prove $equiv for \_301_.CK: success!
+  Trying to prove $equiv for \_301_.D: success!
+  Trying to prove $equiv for \G10: success!
+  Trying to prove $equiv for \G11: success!
+  Trying to prove $equiv for \G117: success!
+  Trying to prove $equiv for \G118: success!
+  Trying to prove $equiv for \G12: success!
+  Trying to prove $equiv for \G13: success!
+  Trying to prove $equiv for \G132: success!
+  Trying to prove $equiv for \G133: success!
+  Trying to prove $equiv for \G14: success!
+  Trying to prove $equiv for \G15: success!
+  Trying to prove $equiv for \G16: success!
+  Trying to prove $equiv for \G17: success!
+  Trying to prove $equiv for \G18: success!
+  Trying to prove $equiv for \G19: success!
+  Trying to prove $equiv for \G20: success!
+  Trying to prove $equiv for \G21: success!
+  Trying to prove $equiv for \G22: success!
+  Trying to prove $equiv for \G23: success!
+  Trying to prove $equiv for \G66: success!
+  Trying to prove $equiv for \G67: success!
+  Trying to prove $equiv for \_214_.ZN: success!
+  Trying to prove $equiv for \_215_.ZN: success!
+  Trying to prove $equiv for \_216_.ZN: success!
+  Trying to prove $equiv for \_217_.ZN: success!
+  Trying to prove $equiv for \_218_.ZN: success!
+  Trying to prove $equiv for \_219_.ZN: success!
+  Trying to prove $equiv for \_222_.ZN: success!
+  Trying to prove $equiv for \_223_.ZN: success!
+  Trying to prove $equiv for \_224_.ZN: success!
+  Trying to prove $equiv for \_227_.ZN: success!
+  Trying to prove $equiv for \_226_.ZN: success!
+  Trying to prove $equiv for \_230_.ZN: success!
+  Trying to prove $equiv for \_233_.ZN: success!
+  Trying to prove $equiv for \_232_.ZN: success!
+  Trying to prove $equiv for \_235_.ZN: success!
+  Trying to prove $equiv for \_239_.A2: success!
+  Trying to prove $equiv for \_241_.ZN: success!
+  Trying to prove $equiv for \_244_.ZN: success!
+  Trying to prove $equiv for \_245_.ZN: success!
+  Trying to prove $equiv for \_246_.ZN: success!
+  Trying to prove $equiv for \_248_.ZN: success!
+  Trying to prove $equiv for \_249_.ZN: success!
+  Trying to prove $equiv for \_251_.ZN: success!
+  Trying to prove $equiv for \_255_.ZN: success!
+  Trying to prove $equiv for \_258_.ZN: success!
+  Trying to prove $equiv for \_257_.ZN: success!
+  Trying to prove $equiv for \_260_.A2: success!
+  Trying to prove $equiv for \_262_.ZN: success!
+  Trying to prove $equiv for \_263_.ZN: success!
+  Trying to prove $equiv for \_265_.ZN: success!
+  Trying to prove $equiv for \_266_.ZN: success!
+  Trying to prove $equiv for \_267_.ZN: success!
+  Trying to prove $equiv for \_271_.ZN: success!
+  Trying to prove $equiv for \_272_.ZN: success!
+  Trying to prove $equiv for \_273_.ZN: success!
+  Trying to prove $equiv for \_288_.IQ: success!
+  Trying to prove $equiv for \_297_.QN: success!
+  Trying to prove $equiv for \_298_.QN: success!
+  Trying to prove $equiv for \_299_.QN: success!
+  Trying to prove $equiv for \_301_.QN: success!
+Proved 312 previously unproven $equiv cells.
+
+14. Executing EQUIV_STATUS pass.
+Found 312 $equiv cells in equiv:
+  Of those cells 312 are proven and 0 are unproven.
+  Equivalence successfully proven!

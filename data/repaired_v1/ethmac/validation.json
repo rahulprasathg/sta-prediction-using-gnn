@@ -1,0 +1,15 @@
+{
+  "design": "ethmac",
+  "status": "candidate_validated",
+  "endpoints": 10629,
+  "proof_points": 150913,
+  "electrical_violations": 0,
+  "proof_scope": "clk2fflogic and induction from corresponding states; documented asynchronous reset-edge assumption",
+  "scope": "typical, ideal clocks, placement RC; reset timing excluded; minimum I/O budgets not supplied; not signoff",
+  "files": {
+    "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/post_repair_constant_fixed.v": "234645adeed119618c31d0b4bc9a931cb11366ed4aafb4f7757189a0ea9fb0d7",
+    "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/constant_fixed/endpoint_checks.json": "fb866bba2366911c44c056e523a7097975de3d8bb20771356dc0d152322fba98",
+    "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/post_repair.spef": "804ec81cf353d37e8fd2b957ee7225423e703636d6e3ac0f9744360626fbb2ac",
+    "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/equivalence_constant_fixed.ys": "b841d25d42ce8a38d6da7acac80f5368559de35c44adc63b62f3297654ed4244"
+  }
+}

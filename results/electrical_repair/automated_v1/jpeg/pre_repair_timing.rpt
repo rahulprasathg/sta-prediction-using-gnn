@@ -1,0 +1,60 @@
+Startpoint: rst (input port clocked by clk)
+Endpoint: _193867_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.200000    0.200000 ^ input external delay
+   0.469877    0.669877 ^ rst (in)
+   0.000000    0.669877 ^ _193867_/RN (DFFR_X1)
+               0.669877   data arrival time
+
+  10.000000   10.000000   clock clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+  -0.050000    9.950000   clock uncertainty
+   0.000000    9.950000   clock reconvergence pessimism
+               9.950000 ^ _193867_/CK (DFFR_X1)
+  -0.016985    9.933016   library recovery time
+               9.933016   data required time
+-----------------------------------------------------------------
+               9.933016   data required time
+              -0.669877   data arrival time
+-----------------------------------------------------------------
+               9.263138   slack (MET)
+
+
+Startpoint: ena (input port clocked by clk)
+Endpoint: _193901_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.200000    0.200000 ^ input external delay
+  21.107618   21.307617 ^ ena (in)
+ 404.292206  425.599823 v _132303_/ZN (INV_X1)
+ 165.079254  590.679077 ^ _189337_/ZN (NOR2_X1)
+   0.588898  591.268005 v _189353_/ZN (OAI21_X1)
+   0.560931  591.828918 ^ _189354_/ZN (OAI21_X1)
+   0.000000  591.828918 ^ _193901_/D (DFFR_X1)
+             591.828918   data arrival time
+
+  10.000000   10.000000   clock clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+  -0.050000    9.950000   clock uncertainty
+   0.000000    9.950000   clock reconvergence pessimism
+               9.950000 ^ _193901_/CK (DFFR_X1)
+  -0.069497    9.880504   library setup time
+               9.880504   data required time
+-----------------------------------------------------------------
+               9.880504   data required time
+            -591.828918   data arrival time
+-----------------------------------------------------------------
+            -581.948364   slack (VIOLATED)
+
+

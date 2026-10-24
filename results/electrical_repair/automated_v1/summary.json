@@ -1,0 +1,52 @@
+{
+  "fifo": {
+    "design": "fifo",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/equivalence.log"
+  },
+  "spi": {
+    "design": "spi",
+    "status": "electrical_candidate_validated",
+    "equivalence": true,
+    "endpoints": 35,
+    "endpoint_identity_preserved": true,
+    "electrical_violations": 0,
+    "worst_reported_max_slack_ns": 1.345819,
+    "scope": "typical ideal-clock placement-RC experiment; not signoff; datasets unchanged"
+  },
+  "s298": {
+    "design": "s298",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/equivalence.log"
+  },
+  "s344": {
+    "design": "s344",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/equivalence.log"
+  },
+  "s386": {
+    "design": "s386",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/equivalence.log"
+  },
+  "s400": {
+    "design": "s400",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/equivalence.log"
+  },
+  "s510": {
+    "design": "s510",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/equivalence.log"
+  },
+  "jpeg": {
+    "design": "jpeg",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/equivalence.log"
+  },
+  "ethmac": {
+    "design": "ethmac",
+    "status": "failed",
+    "error": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/equivalence.log"
+  }
+}

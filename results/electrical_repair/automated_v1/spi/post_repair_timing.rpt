@@ -1,0 +1,32 @@
+Startpoint: rst (input port clocked by clk)
+Endpoint: _269_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.002950    0.402950 v rst (in)
+   0.051709    0.454658 v input10/Z (BUF_X1)
+   0.056997    0.511655 ^ _192_/ZN (NOR2_X1)
+   0.024713    0.536368 v _219_/ZN (OAI21_X1)
+   0.038410    0.574778 ^ _220_/ZN (AOI21_X1)
+   0.000009    0.574788 ^ _269_/D (DFF_X1)
+               0.574788   data arrival time
+
+   2.000000    2.000000   clock clk (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _269_/CK (DFF_X1)
+  -0.029392    1.920607   library setup time
+               1.920607   data required time
+-----------------------------------------------------------------
+               1.920607   data required time
+              -0.574788   data arrival time
+-----------------------------------------------------------------
+               1.345819   slack (MET)
+
+

@@ -1,0 +1,16 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/designs/aes/netlist.v
+prep -top aes_cipher_top -flatten
+rename aes_cipher_top gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/post_repair.v
+prep -top aes_cipher_top -flatten
+rename aes_cipher_top gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

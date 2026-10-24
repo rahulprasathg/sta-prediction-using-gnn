@@ -1,0 +1,65 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       318
+       10 |     +0.0% |       0 |       0 |             0 |       308
+       20 |     +0.0% |       0 |       0 |             0 |       298
+       30 |     +0.0% |       0 |       0 |             0 |       288
+       40 |     +0.0% |       0 |       0 |             0 |       278
+       50 |     +0.0% |       0 |       0 |             0 |       268
+       60 |     +0.3% |       0 |       1 |             1 |       258
+       70 |     +0.3% |       0 |       1 |             1 |       248
+       80 |     +0.3% |       0 |       1 |             1 |       238
+       90 |     +0.3% |       0 |       1 |             1 |       228
+      100 |     +0.3% |       0 |       1 |             1 |       218
+      110 |     +0.3% |       0 |       1 |             1 |       208
+      120 |     +0.3% |       0 |       1 |             1 |       198
+      130 |     +0.3% |       0 |       1 |             1 |       188
+      140 |     +0.3% |       0 |       1 |             1 |       178
+      150 |     +0.3% |       0 |       1 |             1 |       168
+      160 |     +0.3% |       0 |       1 |             1 |       158
+      170 |     +0.6% |       0 |       2 |             2 |       148
+      180 |     +0.6% |       0 |       2 |             2 |       138
+      190 |     +0.6% |       0 |       2 |             2 |       128
+      200 |     +0.6% |       0 |       2 |             2 |       118
+      210 |     +0.6% |       0 |       2 |             2 |       108
+      220 |     +0.6% |       0 |       2 |             2 |        98
+      230 |     +0.6% |       0 |       2 |             2 |        88
+      240 |     +0.6% |       0 |       2 |             2 |        78
+      250 |     +0.6% |       0 |       2 |             2 |        68
+      260 |     +0.6% |       0 |       2 |             2 |        58
+      270 |     +0.6% |       0 |       2 |             2 |        48
+      280 |     +0.6% |       0 |       2 |             2 |        38
+      290 |     +1.0% |       0 |       3 |             3 |        28
+      300 |     +1.0% |       0 |       3 |             3 |        18
+      310 |     +1.0% |       0 |       3 |             3 |         8
+    final |     +1.0% |       0 |       3 |             3 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0036] Found 3 capacitance violations.
+[INFO RSZ-0038] Inserted 3 buffers in 3 nets.
+[INFO DPL-0006] Core area: 1283.45 um^2, Instances area: 409.91 um^2, Utilization: 31.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                     250
+Diamond Move Success:            250 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement          2.4 u
+average displacement        0.0 u
+max displacement            0.9 u
+original HPWL            2682.3 u
+legalized HPWL           2684.4 u
+delta HPWL                    0 %
+
+REPAIR_CANDIDATE_SAVED: /home/rahul/fyp/results/electrical_repair/gcd

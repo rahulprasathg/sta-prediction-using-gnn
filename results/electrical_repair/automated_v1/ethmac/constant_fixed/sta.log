@@ -1,0 +1,94 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: There is 1 input port missing set_input_delay.
+  wb_rst_i
+Startpoint: _111462_ (rising edge-triggered flip-flop clocked by mrx_clk_pad_i)
+Endpoint: _111461_ (rising edge-triggered flip-flop clocked by mrx_clk_pad_i)
+Path Group: mrx_clk_pad_i
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock mrx_clk_pad_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _111462_/CK (DFF_X1)
+   0.097511    0.097511 ^ _111462_/Q (DFF_X1)
+   0.000007    0.097518 ^ _111461_/D (DFF_X1)
+               0.097518   data arrival time
+
+   0.000000    0.000000   clock mrx_clk_pad_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _111461_/CK (DFF_X1)
+   0.016717    0.036717   library hold time
+               0.036717   data required time
+-----------------------------------------------------------------
+               0.036717   data required time
+              -0.097518   data arrival time
+-----------------------------------------------------------------
+               0.060801   slack (MET)
+
+
+Startpoint: _109623_ (rising edge-triggered flip-flop clocked by mtx_clk_pad_i)
+Endpoint: _109624_ (rising edge-triggered flip-flop clocked by mtx_clk_pad_i)
+Path Group: mtx_clk_pad_i
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock mtx_clk_pad_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _109623_/CK (DFFR_X1)
+   0.078772    0.078772 ^ _109623_/QN (DFFR_X1)
+   0.013224    0.091997 v _087682_/ZN (NOR4_X1)
+   0.000044    0.092041 v _109624_/D (DFFR_X1)
+               0.092041   data arrival time
+
+   0.000000    0.000000   clock mtx_clk_pad_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _109624_/CK (DFFR_X1)
+   0.010796    0.030796   library hold time
+               0.030796   data required time
+-----------------------------------------------------------------
+               0.030796   data required time
+              -0.092041   data arrival time
+-----------------------------------------------------------------
+               0.061246   slack (MET)
+
+
+Startpoint: _111460_ (rising edge-triggered flip-flop clocked by wb_clk_i)
+Endpoint: _111459_ (rising edge-triggered flip-flop clocked by wb_clk_i)
+Path Group: wb_clk_i
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wb_clk_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _111460_/CK (DFF_X1)
+   0.098256    0.098256 ^ _111460_/Q (DFF_X1)
+   0.000023    0.098280 ^ _111459_/D (DFF_X1)
+               0.098280   data arrival time
+
+   0.000000    0.000000   clock wb_clk_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _111459_/CK (DFF_X1)
+   0.016894    0.036894   library hold time
+               0.036894   data required time
+-----------------------------------------------------------------
+               0.036894   data required time
+              -0.098280   data arrival time
+-----------------------------------------------------------------
+               0.061385   slack (MET)
+
+
+VALIDATION_REPORTS_SAVED

@@ -1,0 +1,63 @@
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _423_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.002943    0.402943 v blif_reset_net (in)
+   0.077178    0.480122 v input4/Z (BUF_X1)
+   0.027183    0.507304 ^ _402_/ZN (INV_X1)
+   0.000028    0.507333 ^ _423_/RN (DFFR_X1)
+               0.507333   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _423_/CK (DFFR_X1)
+   0.066109    2.016109   library recovery time
+               2.016109   data required time
+-----------------------------------------------------------------
+               2.016109   data required time
+              -0.507333   data arrival time
+-----------------------------------------------------------------
+               1.508777   slack (MET)
+
+
+Startpoint: CLR (input port clocked by blif_clk_net)
+Endpoint: _421_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 ^ input external delay
+   0.003793    0.403793 ^ CLR (in)
+   0.079558    0.483350 ^ input1/Z (BUF_X1)
+   0.033367    0.516717 v _301_/ZN (INV_X1)
+   0.025942    0.542659 ^ _327_/ZN (NAND2_X1)
+   0.023829    0.566488 v _328_/ZN (OAI21_X1)
+   0.042786    0.609274 ^ _330_/ZN (OAI22_X1)
+   0.000023    0.609297 ^ _421_/D (DFFR_X1)
+               0.609297   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _421_/CK (DFFR_X1)
+  -0.034012    1.915988   library setup time
+               1.915988   data required time
+-----------------------------------------------------------------
+               1.915988   data required time
+              -0.609297   data arrival time
+-----------------------------------------------------------------
+               1.306691   slack (MET)
+
+

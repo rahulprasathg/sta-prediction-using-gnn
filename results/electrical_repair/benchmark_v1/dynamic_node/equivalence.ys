@@ -1,0 +1,16 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/designs/dynamic_node/netlist.v
+prep -top dynamic_node_top_wrap -flatten
+rename dynamic_node_top_wrap gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.v
+prep -top dynamic_node_top_wrap -flatten
+rename dynamic_node_top_wrap gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

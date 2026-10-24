@@ -1,0 +1,274 @@
+[
+  {
+    "design": "uart",
+    "case": "baseline",
+    "capacitance": 5,
+    "slew": 2,
+    "worst_reported_max_slack_ns": 0.895253,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "4448a7c5ce2e61c5e2c7ba2506eb412851452e6a4961132d530a130fed6d7fc8",
+    "sdc_sha256": "895a9910b8bb27a32fe4bbfc0e3270f4965e51d28a998b0108c6b95c28d4a920"
+  },
+  {
+    "design": "uart",
+    "case": "benchmark_v1",
+    "capacitance": 5,
+    "slew": 2,
+    "worst_reported_max_slack_ns": 0.837078,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "4448a7c5ce2e61c5e2c7ba2506eb412851452e6a4961132d530a130fed6d7fc8",
+    "sdc_sha256": "895a9910b8bb27a32fe4bbfc0e3270f4965e51d28a998b0108c6b95c28d4a920"
+  },
+  {
+    "design": "spi",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.451872,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "3bbc6f3bb4dcd2f0511599f154d15202c545c9352ae1b05c058c424929d5e8eb",
+    "sdc_sha256": "19b49ec9dfb2727dbec608a2a01a6f7a6beab4ed42c0c09f4b2bfe299d4a3089"
+  },
+  {
+    "design": "spi",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.391139,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "3bbc6f3bb4dcd2f0511599f154d15202c545c9352ae1b05c058c424929d5e8eb",
+    "sdc_sha256": "19b49ec9dfb2727dbec608a2a01a6f7a6beab4ed42c0c09f4b2bfe299d4a3089"
+  },
+  {
+    "design": "dynamic_node",
+    "case": "baseline",
+    "capacitance": 78,
+    "slew": 531,
+    "worst_reported_max_slack_ns": -1.825204,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "cc9052177ff0b82abe682deb5128285b9fde44a20e2d83b7c1636f99c9d5738b",
+    "sdc_sha256": "1447308fcccd37d822d9c9b0470fd94eb73d25f7906457891dce924312f0b5af"
+  },
+  {
+    "design": "dynamic_node",
+    "case": "benchmark_v1",
+    "capacitance": 78,
+    "slew": 531,
+    "worst_reported_max_slack_ns": -1.875408,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "cc9052177ff0b82abe682deb5128285b9fde44a20e2d83b7c1636f99c9d5738b",
+    "sdc_sha256": "1447308fcccd37d822d9c9b0470fd94eb73d25f7906457891dce924312f0b5af"
+  },
+  {
+    "design": "aes",
+    "case": "baseline",
+    "capacitance": 209,
+    "slew": 149,
+    "worst_reported_max_slack_ns": -1.476135,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "5e546c91528fa153b1e703e77028954920c331400b0f8a199f377fba45d86d85",
+    "sdc_sha256": "0bd9b0115a763942b2a0ef2ebfa049310d86a015399bd3b2574c03a3e95e064f"
+  },
+  {
+    "design": "aes",
+    "case": "benchmark_v1",
+    "capacitance": 210,
+    "slew": 150,
+    "worst_reported_max_slack_ns": -2.845368,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "5e546c91528fa153b1e703e77028954920c331400b0f8a199f377fba45d86d85",
+    "sdc_sha256": "0bd9b0115a763942b2a0ef2ebfa049310d86a015399bd3b2574c03a3e95e064f"
+  },
+  {
+    "design": "jpeg",
+    "case": "baseline",
+    "capacitance": 39,
+    "slew": 7734,
+    "worst_reported_max_slack_ns": -32.887642,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "3bc8d330aa0a4a4bbf3a97fce2f49e8a624b7ffbde8c98dac2f4405c4e089ba8",
+    "sdc_sha256": "48ee9036515ebe7aa8ac370e20001f01542ef7772b08dcd048d1a01dc8c84a7b"
+  },
+  {
+    "design": "jpeg",
+    "case": "benchmark_v1",
+    "capacitance": 41,
+    "slew": 12898,
+    "worst_reported_max_slack_ns": -335.098541,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "3bc8d330aa0a4a4bbf3a97fce2f49e8a624b7ffbde8c98dac2f4405c4e089ba8",
+    "sdc_sha256": "48ee9036515ebe7aa8ac370e20001f01542ef7772b08dcd048d1a01dc8c84a7b"
+  },
+  {
+    "design": "ethmac",
+    "case": "baseline",
+    "capacitance": 108,
+    "slew": 7378,
+    "worst_reported_max_slack_ns": 5.322131,
+    "coverage_diagnostics": "Warning: There is 1 input port missing set_input_delay.\n  wb_rst_i",
+    "warnings": [
+      "Warning: There is 1 input port missing set_input_delay."
+    ],
+    "netlist_sha256": "fe8ac03618006646d44ed7a2a432ae008ce9672007fdf60f402cb91e600987f0",
+    "sdc_sha256": "d7db3ff133836379ce1fa13708231596e36d356712fccd28cc5c78c9b1403689"
+  },
+  {
+    "design": "ethmac",
+    "case": "benchmark_v1",
+    "capacitance": 109,
+    "slew": 8662,
+    "worst_reported_max_slack_ns": 5.242942,
+    "coverage_diagnostics": "Warning: There is 1 input port missing set_input_delay.\n  wb_rst_i",
+    "warnings": [
+      "Warning: There is 1 input port missing set_input_delay."
+    ],
+    "netlist_sha256": "fe8ac03618006646d44ed7a2a432ae008ce9672007fdf60f402cb91e600987f0",
+    "sdc_sha256": "d7db3ff133836379ce1fa13708231596e36d356712fccd28cc5c78c9b1403689"
+  },
+  {
+    "design": "fifo",
+    "case": "baseline",
+    "capacitance": 35,
+    "slew": 779,
+    "worst_reported_max_slack_ns": -0.064456,
+    "coverage_diagnostics": "Warning: There are 2 input ports missing set_input_delay.\n  rrst_n\n  wrst_n",
+    "warnings": [
+      "Warning: There are 2 input ports missing set_input_delay."
+    ],
+    "netlist_sha256": "ba887860c90813a47704ae89b61df2fe1c90e517774aa39139c75014ee1a7476",
+    "sdc_sha256": "02f48917e37bf8b077cabbc633fa9233bd97acbcf2ec1a772cc9ffa0e234953c"
+  },
+  {
+    "design": "fifo",
+    "case": "benchmark_v1",
+    "capacitance": 35,
+    "slew": 779,
+    "worst_reported_max_slack_ns": -0.149965,
+    "coverage_diagnostics": "Warning: There are 2 input ports missing set_input_delay.\n  rrst_n\n  wrst_n",
+    "warnings": [
+      "Warning: There are 2 input ports missing set_input_delay."
+    ],
+    "netlist_sha256": "ba887860c90813a47704ae89b61df2fe1c90e517774aa39139c75014ee1a7476",
+    "sdc_sha256": "02f48917e37bf8b077cabbc633fa9233bd97acbcf2ec1a772cc9ffa0e234953c"
+  },
+  {
+    "design": "s298",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.473941,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "b6658a698daa064f21f4ae71ed32a5bba5b59dae323a51dd94ee889022e7ba44",
+    "sdc_sha256": "65417d17b8dd29ec222cff8cf958b8727a9242ff8bb1d698a02f3ebc953b4f66"
+  },
+  {
+    "design": "s298",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.402484,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "b6658a698daa064f21f4ae71ed32a5bba5b59dae323a51dd94ee889022e7ba44",
+    "sdc_sha256": "65417d17b8dd29ec222cff8cf958b8727a9242ff8bb1d698a02f3ebc953b4f66"
+  },
+  {
+    "design": "s344",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.386628,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "34a3bfce8edceddacc83f6c8b75baceaae8c23fa9c497139538cab48fae85cb5",
+    "sdc_sha256": "7fce4b4efb4e7fc45d16dfb1bd6309fa9ef29a0aae6aef5c97d3bc2015bda299"
+  },
+  {
+    "design": "s344",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.305427,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "34a3bfce8edceddacc83f6c8b75baceaae8c23fa9c497139538cab48fae85cb5",
+    "sdc_sha256": "7fce4b4efb4e7fc45d16dfb1bd6309fa9ef29a0aae6aef5c97d3bc2015bda299"
+  },
+  {
+    "design": "s386",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.04741,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "79ea99de888c80e7623ed73907286d5afd6bc8ee323d56641d14b081483b3aa3",
+    "sdc_sha256": "6060426ef858a35fd24bcd8d2b875e197ee1fb3d296e4fb953953cac20a2f791"
+  },
+  {
+    "design": "s386",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 0.948106,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "79ea99de888c80e7623ed73907286d5afd6bc8ee323d56641d14b081483b3aa3",
+    "sdc_sha256": "6060426ef858a35fd24bcd8d2b875e197ee1fb3d296e4fb953953cac20a2f791"
+  },
+  {
+    "design": "s400",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.44887,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "471c04f727801f54258957014077f1305d6931c7454041d9ef21f79894d7b354",
+    "sdc_sha256": "69f83c9bdfad0c03e52850acc78131d4c283b741b386b8a55feab533970d9ebc"
+  },
+  {
+    "design": "s400",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.357375,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "471c04f727801f54258957014077f1305d6931c7454041d9ef21f79894d7b354",
+    "sdc_sha256": "69f83c9bdfad0c03e52850acc78131d4c283b741b386b8a55feab533970d9ebc"
+  },
+  {
+    "design": "s510",
+    "case": "baseline",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.249983,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "c403265e08c0941e183df633d1925f29ae72342391247e5b721b2ff7738b0d09",
+    "sdc_sha256": "9f1e63599440656f4a102d7cfbde1460be3302587f64026db07350b2bb550f1f"
+  },
+  {
+    "design": "s510",
+    "case": "benchmark_v1",
+    "capacitance": 0,
+    "slew": 0,
+    "worst_reported_max_slack_ns": 1.174511,
+    "coverage_diagnostics": "",
+    "warnings": [],
+    "netlist_sha256": "c403265e08c0941e183df633d1925f29ae72342391247e5b721b2ff7738b0d09",
+    "sdc_sha256": "9f1e63599440656f4a102d7cfbde1460be3302587f64026db07350b2bb550f1f"
+  }
+]

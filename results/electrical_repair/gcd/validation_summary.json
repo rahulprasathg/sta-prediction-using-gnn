@@ -1,0 +1,12 @@
+{
+  "endpoints": 53,
+  "register_endpoints": 35,
+  "output_endpoints": 18,
+  "nodes": 268,
+  "edges": 567,
+  "endpoint_identity_preserved": true,
+  "reported_path_edges_present": true,
+  "combinational_acyclic": true,
+  "originals_preserved": true,
+  "equivalence_proven": true
+}

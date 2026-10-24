@@ -1,0 +1,74 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+BEGIN_CAP
+END_CAP
+BEGIN_SLEW
+END_SLEW
+BEGIN_SETUP
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _371_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.016373    0.416373 v blif_reset_net (in)
+   0.015034    0.431407 ^ _290_/ZN (INV_X1)
+   0.000000    0.431407 ^ _371_/RN (DFFR_X1)
+               0.431407   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _371_/CK (DFFR_X1)
+   0.066583    2.016583   library recovery time
+               2.016583   data required time
+-----------------------------------------------------------------
+               2.016583   data required time
+              -0.431407   data arrival time
+-----------------------------------------------------------------
+               1.585176   slack (MET)
+
+
+Startpoint: v3 (input port clocked by blif_clk_net)
+Endpoint: v13_D_9 (output port clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.003725    0.403725 v v3 (in)
+   0.029697    0.433421 ^ _288_/ZN (INV_X1)
+   0.059320    0.492742 ^ _310_/ZN (AND4_X1)
+   0.010169    0.502911 v _311_/ZN (NOR2_X1)
+   0.098983    0.601894 ^ _314_/ZN (NOR4_X1)
+   0.000000    0.601894 ^ v13_D_9 (out)
+               0.601894   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+  -0.400000    1.550000   output external delay
+               1.550000   data required time
+-----------------------------------------------------------------
+               1.550000   data required time
+              -0.601894   data arrival time
+-----------------------------------------------------------------
+               0.948106   slack (MET)
+
+
+END_SETUP
+BEGIN_COVERAGE
+END_COVERAGE

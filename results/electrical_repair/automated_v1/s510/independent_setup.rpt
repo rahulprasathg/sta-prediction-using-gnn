@@ -1,0 +1,62 @@
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _528_ (recovery check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.003116    0.403116 v blif_reset_net (in)
+   0.042838    0.445953 v input1/Z (BUF_X1)
+   0.018606    0.464559 ^ _522_/ZN (INV_X1)
+   0.000014    0.464573 ^ _528_/RN (DFFR_X1)
+               0.464573   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _528_/CK (DFFR_X1)
+   0.066521    2.016521   library recovery time
+               2.016521   data required time
+-----------------------------------------------------------------
+               2.016521   data required time
+              -0.464573   data arrival time
+-----------------------------------------------------------------
+               1.551948   slack (MET)
+
+
+Startpoint: _525_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Endpoint: csync (output port clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _525_/CK (DFFR_X1)
+   0.211042    0.211042 ^ _525_/Q (DFFR_X1)
+   0.047594    0.258636 v _391_/ZN (INV_X1)
+   0.025846    0.284482 ^ _503_/ZN (NAND3_X1)
+   0.029374    0.313856 v _504_/ZN (OAI211_X1)
+   0.076079    0.389935 ^ _505_/ZN (AOI221_X1)
+   0.030429    0.420364 v _506_/ZN (NAND2_X1)
+   0.000290    0.420654 v csync (out)
+               0.420654   data arrival time
+
+   2.000000    2.000000   clock blif_clk_net (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+  -0.400000    1.550000   output external delay
+               1.550000   data required time
+-----------------------------------------------------------------
+               1.550000   data required time
+              -0.420654   data arrival time
+-----------------------------------------------------------------
+               1.129346   slack (MET)
+
+

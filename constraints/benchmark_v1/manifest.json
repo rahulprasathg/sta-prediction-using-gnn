@@ -1,0 +1,12 @@
+{
+  "status": "experimental_assumptions",
+  "liberty": "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib",
+  "liberty_sha256": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+  "input_driver": "BUF_X1",
+  "driver_input_transition_ns": 0.04,
+  "output_load_ff": 3.898636,
+  "load_basis": "4 * BUF_X1/A scalar capacitance 0.974659 fF",
+  "clock_transition_ns": 0.04,
+  "setup_uncertainty_ns": 0.05,
+  "hold_uncertainty_ns": 0.02
+}

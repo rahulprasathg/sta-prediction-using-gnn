@@ -1,0 +1,39 @@
+Startpoint: ld (input port clocked by clk)
+Endpoint: _31915_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.310000    0.310000 ^ input external delay
+   0.823946    1.133946 ^ ld (in)
+   1.465412    2.599358 v _21482_/ZN (INV_X1)
+   2.120065    4.719423 ^ _22532_/ZN (OAI21_X1)
+   0.782719    5.502142 v _22533_/ZN (INV_X1)
+   0.206428    5.708570 ^ _22725_/ZN (NOR2_X1)
+   0.033407    5.741978 v _22727_/ZN (AOI21_X1)
+   0.061906    5.803884 ^ _22728_/ZN (OAI211_X1)
+   0.038270    5.842153 v _22729_/ZN (OAI211_X1)
+   0.038899    5.881052 ^ _22736_/ZN (OAI21_X1)
+   0.013982    5.895034 v _22737_/ZN (NOR2_X1)
+   0.048583    5.943617 ^ _22738_/ZN (AOI21_X1)
+   0.057029    6.000646 ^ _22739_/Z (MUX2_X1)
+   0.000875    6.001521 ^ _31915_/D (DFF_X1)
+               6.001521   data arrival time
+
+   1.550000    1.550000   clock clk (rise edge)
+   0.000000    1.550000   clock network delay (ideal)
+  -0.050000    1.500000   clock uncertainty
+   0.000000    1.500000   clock reconvergence pessimism
+               1.500000 ^ _31915_/CK (DFF_X1)
+  -0.030822    1.469178   library setup time
+               1.469178   data required time
+-----------------------------------------------------------------
+               1.469178   data required time
+              -6.001521   data arrival time
+-----------------------------------------------------------------
+              -4.532342   slack (VIOLATED)
+
+

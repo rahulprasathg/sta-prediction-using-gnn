@@ -1,0 +1,210 @@
+{
+  "format": "gzip",
+  "restore": "python3 scripts/restore_repair_artifacts.py",
+  "files": [
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/constant_fixed/endpoint_checks.json",
+      "archive": "results/electrical_repair/automated_v1/ethmac/constant_fixed/endpoint_checks.json.gz",
+      "bytes": 52052781,
+      "sha256": "fb866bba2366911c44c056e523a7097975de3d8bb20771356dc0d152322fba98"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/endpoint_checks.json",
+      "archive": "results/electrical_repair/automated_v1/ethmac/endpoint_checks.json.gz",
+      "bytes": 52052781,
+      "sha256": "fb866bba2366911c44c056e523a7097975de3d8bb20771356dc0d152322fba98"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/equivalence.log",
+      "archive": "results/electrical_repair/automated_v1/ethmac/equivalence.log.gz",
+      "bytes": 49812978,
+      "sha256": "2d773ecfce9a6054eda136a286646e74633736a7fbadb79f1d4612db381756fa"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/equivalence_constant_fixed.log",
+      "archive": "results/electrical_repair/automated_v1/ethmac/equivalence_constant_fixed.log.gz",
+      "bytes": 51226462,
+      "sha256": "1252568bd15a9ff432b238a39e386e6f6bd0cffe39bd2eb24f88dcba2ab22bbf"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/original_netlist.v",
+      "archive": "results/electrical_repair/automated_v1/ethmac/original_netlist.v.gz",
+      "bytes": 6075595,
+      "sha256": "fe8ac03618006646d44ed7a2a432ae008ce9672007fdf60f402cb91e600987f0"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/post_repair.odb",
+      "archive": "results/electrical_repair/automated_v1/ethmac/post_repair.odb.gz",
+      "bytes": 19775519,
+      "sha256": "0af5b6a0742f54a8ae41ff4b7a38c43e181ffd3e891baa842ef19998d687a72d"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/post_repair.spef",
+      "archive": "results/electrical_repair/automated_v1/ethmac/post_repair.spef.gz",
+      "bytes": 25649273,
+      "sha256": "804ec81cf353d37e8fd2b957ee7225423e703636d6e3ac0f9744360626fbb2ac"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/ethmac/pre_repair.odb",
+      "archive": "results/electrical_repair/automated_v1/ethmac/pre_repair.odb.gz",
+      "bytes": 19524195,
+      "sha256": "e8093c827e3cf96a24c25568265e5ef8f611dcf6f83efa62852614557361344e"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/before_induction.il",
+      "archive": "results/electrical_repair/automated_v1/jpeg/before_induction.il.gz",
+      "bytes": 151136761,
+      "sha256": "83f94ca801c873a521d54208fd358727306c742b1c6c22391d7f9995d5f55325"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/constant_fixed/endpoint_checks.json",
+      "archive": "results/electrical_repair/automated_v1/jpeg/constant_fixed/endpoint_checks.json.gz",
+      "bytes": 28188797,
+      "sha256": "94b259f9a08457c8cad246e64492537f2d5524322848d715268c9ecb85f4ee11"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/endpoint_checks.json",
+      "archive": "results/electrical_repair/automated_v1/jpeg/endpoint_checks.json.gz",
+      "bytes": 28188797,
+      "sha256": "94b259f9a08457c8cad246e64492537f2d5524322848d715268c9ecb85f4ee11"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/equivalence.log",
+      "archive": "results/electrical_repair/automated_v1/jpeg/equivalence.log.gz",
+      "bytes": 71579504,
+      "sha256": "d48cb8fd358bb801468719bbc153186f3b6fb747688f0ee40c0ce09f4c668abf"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/equivalence_checkpointed.log",
+      "archive": "results/electrical_repair/automated_v1/jpeg/equivalence_checkpointed.log.gz",
+      "bytes": 72546662,
+      "sha256": "90e5fec2edb687c12938c9b19d8543cfcb47fd6969912ce62fda30ad15cbfab9"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/equivalence_constant_fixed.log",
+      "archive": "results/electrical_repair/automated_v1/jpeg/equivalence_constant_fixed.log.gz",
+      "bytes": 72546054,
+      "sha256": "7146f41ea14c9955612a111f8e6f8b9babd11839d21e1278360a3177d651df63"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/interrupted_20261024_043059/equivalence_checkpointed.log",
+      "archive": "results/electrical_repair/automated_v1/jpeg/interrupted_20261024_043059/equivalence_checkpointed.log.gz",
+      "bytes": 66296496,
+      "sha256": "17b3351fe59c3727f998c4495140d439885da2522859050758b08bbcf37f27ee"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/original_netlist.v",
+      "archive": "results/electrical_repair/automated_v1/jpeg/original_netlist.v.gz",
+      "bytes": 8900381,
+      "sha256": "3bc8d330aa0a4a4bbf3a97fce2f49e8a624b7ffbde8c98dac2f4405c4e089ba8"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/post_repair.odb",
+      "archive": "results/electrical_repair/automated_v1/jpeg/post_repair.odb.gz",
+      "bytes": 29914940,
+      "sha256": "d28715bca1c3198983721d15c73f8c21df518a468f4436c6d3cfe0722aa115bb"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/post_repair.spef",
+      "archive": "results/electrical_repair/automated_v1/jpeg/post_repair.spef.gz",
+      "bytes": 42135282,
+      "sha256": "d7f8858a2dbfeccd4de9e27b3c799dc8ff9d665da8a0411543e25670af902032"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/post_repair.v",
+      "archive": "results/electrical_repair/automated_v1/jpeg/post_repair.v.gz",
+      "bytes": 7070830,
+      "sha256": "ead21b676adb41fdb1a6b7a3e0a8c545f40dcfc9347f1e4090008008164b6895"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/post_repair_constant_fixed.v",
+      "archive": "results/electrical_repair/automated_v1/jpeg/post_repair_constant_fixed.v.gz",
+      "bytes": 7070853,
+      "sha256": "dae5aab8da8ec26e2f75a350223a2d5f3c638c86920b023f98a3a04fc8a1609a"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/pre_repair.odb",
+      "archive": "results/electrical_repair/automated_v1/jpeg/pre_repair.odb.gz",
+      "bytes": 29731243,
+      "sha256": "7003f168e6d8171b6c8ed6460e1fb266744b171095ce3cb3756fc4f7a7f56e7d"
+    },
+    {
+      "path": "results/electrical_repair/automated_v1/jpeg/pre_repair.v",
+      "archive": "results/electrical_repair/automated_v1/jpeg/pre_repair.v.gz",
+      "bytes": 7245699,
+      "sha256": "3b24785cab9836b69ddae42c54fc0de3a98faefc9c1b69564980125bf7f55869"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/equivalence.log",
+      "archive": "results/electrical_repair/benchmark_v1/aes/equivalence.log.gz",
+      "bytes": 13734740,
+      "sha256": "70339bee2a554a76d92315ca6d466ab578518d68915dea85e951be68e5045115"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/post_repair.odb",
+      "archive": "results/electrical_repair/benchmark_v1/aes/post_repair.odb.gz",
+      "bytes": 6137083,
+      "sha256": "51352fcb9c77edfec4c7d3f8a734b20c8f05d0f52fe8f5ba645d0b8338741f89"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/post_repair.spef",
+      "archive": "results/electrical_repair/benchmark_v1/aes/post_repair.spef.gz",
+      "bytes": 6784615,
+      "sha256": "e44a676924049904572f3f097d781cacfd05c698e0624c7c78e0ccffb5bd64e3"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/pre_repair.odb",
+      "archive": "results/electrical_repair/benchmark_v1/aes/pre_repair.odb.gz",
+      "bytes": 5891597,
+      "sha256": "023511814bd229a7542974edea15a20747f827b5ad80bfd27e8b21b035c50eb0"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/setup_repair/equivalence.log",
+      "archive": "results/electrical_repair/benchmark_v1/aes/setup_repair/equivalence.log.gz",
+      "bytes": 13734941,
+      "sha256": "8064fcb3c16a69b9ae789ffceeccd3e023cfa84d8ab0b19655abe359467efb5a"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.odb",
+      "archive": "results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.odb.gz",
+      "bytes": 6137167,
+      "sha256": "676ffd28859f0e367359a92dcd04bb51720c5dd33f3ea452ce18ecc39ddca8b2"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.spef",
+      "archive": "results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.spef.gz",
+      "bytes": 6784660,
+      "sha256": "bb4e6410c7f5d0a2cd34faa7cab621b1d730a350610c8768f26b41133402803a"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/dynamic_node/endpoint_checks.json",
+      "archive": "results/electrical_repair/benchmark_v1/dynamic_node/endpoint_checks.json.gz",
+      "bytes": 10863648,
+      "sha256": "db7f55bcf86d0e3223e7ea1472dbd2f6b43394188f7f861b6a7086d9cc751805"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/dynamic_node/equivalence.log",
+      "archive": "results/electrical_repair/benchmark_v1/dynamic_node/equivalence.log.gz",
+      "bytes": 12267281,
+      "sha256": "013699a658f98a4575386f4e69c993fbed87896da6cc4b3dc21e5a3547dde3a5"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/dynamic_node/post_repair.odb",
+      "archive": "results/electrical_repair/benchmark_v1/dynamic_node/post_repair.odb.gz",
+      "bytes": 6089807,
+      "sha256": "3b2747520c4ea5947c040371d0f42d9ad6fccfc7f20f3ca1db911dd43e5632f0"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef",
+      "archive": "results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef.gz",
+      "bytes": 8188757,
+      "sha256": "13646136a8c7ed6b2922c6ebc40ad3fbd7982a4a1520d80774fd28a99f14605e"
+    },
+    {
+      "path": "results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb",
+      "archive": "results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb.gz",
+      "bytes": 5818619,
+      "sha256": "1895ac21d3843109086a5752fdae5875ec89ea4646a32d7c5cca4abbc0dfff58"
+    }
+  ]
+}

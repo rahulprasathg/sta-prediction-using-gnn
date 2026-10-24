@@ -1,0 +1,13 @@
+{
+  "design": "fifo",
+  "status": "electrical_candidate_validated",
+  "equivalence": true,
+  "proof_points": 15766,
+  "endpoints": 1094,
+  "endpoint_identity_preserved": true,
+  "electrical_violations": 0,
+  "worst_reported_max_slack_ns": 2.643096,
+  "proof_log": "equivalence_induction.log",
+  "proof_scope": "Corresponding/aligned states; clk2fflogic explicit clock/reset model and equiv_simple followed by equiv_induct. Yosys induction establishes non-divergence from the equivalent-state relation, not equality from independently arbitrary initial memory contents. Negative hold-time assumption on asynchronous reset release at a clock edge.",
+  "timing_scope": "Typical corner, ideal clocks, placement-estimated RC. External reset timing excluded. Minimum I/O budgets remain unspecified; no hold-signoff claim."
+}

@@ -1,0 +1,9 @@
+{
+  "design": "s298",
+  "status": "electrical_candidate_validated",
+  "endpoints": 20,
+  "equivalence": true,
+  "proof": "clk2fflogic plus equiv_simple -seq 3; negative hold-time assumption for simultaneous asynchronous-reset release and clock edge",
+  "electrical_violations": 0,
+  "worst_reported_max_slack_ns": 1.367473
+}

@@ -1,0 +1,9 @@
+{
+  "path": "/var/tmp/jpeg-validation-extra.swap",
+  "size_gib": 8,
+  "persistent_boot_config": false,
+  "reason": "Active proof exhausted 7.6 GiB RAM and original 2 GiB swap; added temporary swap without interrupting proof.",
+  "cleanup": "After proof exits, check available memory before swapoff; never force swapoff during pressure. Remove only this exact file after confirming it is inactive.",
+  "cleanup_completed": true,
+  "cleanup_date": "2026-10-24"
+}

@@ -1,0 +1,66 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: There are 2 input ports missing set_input_delay.
+  rrst_n
+  wrst_n
+Startpoint: _10601_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: _10595_ (rising edge-triggered flip-flop clocked by rclk)
+Path Group: rclk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _10601_/CK (DFFR_X1)
+   0.095808    0.095808 v _10601_/Q (DFFR_X1)
+   0.000003    0.095812 v _10595_/D (DFFR_X1)
+               0.095812   data arrival time
+
+   0.000000    0.000000   clock rclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _10595_/CK (DFFR_X1)
+   0.010872    0.030872   library hold time
+               0.030872   data required time
+-----------------------------------------------------------------
+               0.030872   data required time
+              -0.095812   data arrival time
+-----------------------------------------------------------------
+               0.064940   slack (MET)
+
+
+Startpoint: _10616_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _10610_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _10616_/CK (DFFR_X1)
+   0.095808    0.095808 v _10616_/Q (DFFR_X1)
+   0.000003    0.095812 v _10610_/D (DFFR_X1)
+               0.095812   data arrival time
+
+   0.000000    0.000000   clock wclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _10610_/CK (DFFR_X1)
+   0.010872    0.030872   library hold time
+               0.030872   data required time
+-----------------------------------------------------------------
+               0.030872   data required time
+              -0.095812   data arrival time
+-----------------------------------------------------------------
+               0.064940   slack (MET)
+
+
+VALIDATION_REPORTS_SAVED

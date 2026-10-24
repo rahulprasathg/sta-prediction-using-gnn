@@ -1,0 +1,6 @@
+# Preserve byte-exact generated evidence and upstream technology inputs.
+results/** -text -whitespace
+technology/** -text -whitespace
+data/repaired_v1/** -text
+# Accept CRLF while retaining source whitespace checks.
+scripts/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

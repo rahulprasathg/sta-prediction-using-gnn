@@ -1,0 +1,179 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[INFO ODB-0227] LEF file: technology/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: technology/nangate45/lef/NangateOpenCellLibrary.macro.lef, created 134 library cells
+[INFO IFP-0107] Defining die area using utilization: 30.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.090, 2.800).
+[INFO IFP-0001] Added 15 rows of 119 site FreePDK45_38x28_10R_NP_162NW_34O.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 26.870 26.870 ) um
+[INFO IFP-0101] Core BBox: (  2.090  2.800 ) ( 24.700 23.800 ) um
+[INFO IFP-0102] Core area:                          474.810 um^2
+[INFO IFP-0103] Total instances area:               156.940 um^2
+[INFO IFP-0104] Effective utilization:                0.331
+[INFO IFP-0105] Number of instances:                     96
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 306
+[INFO PPL-0002] Number of I/O             22
+[INFO PPL-0003] Number of I/O w/sink      22
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 341.55 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  2.090  2.800 ) ( 24.700 23.800 ) um
+[INFO GPL-0036] Movable instances area:        156.940 um^2
+[INFO GPL-0037] Total instances area:          156.940 um^2
+[INFO GPL-0035] Pin density area adjust:        13.404 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:                96
+[INFO GPL-0007] Movable instances:                  96
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    122
+[INFO GPL-0011] Number of pins:                    359
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 26.870 26.870 ) um
+[INFO GPL-0013] Core BBox: (  2.090  2.800 ) ( 24.700 23.800 ) um
+[INFO GPL-0016] Core area:                     474.810 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                   474.810 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:        170.344 um^2
+[INFO GPL-0019] Utilization:                    35.876 %
+[INFO GPL-0020] Standard cells area:           170.344 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 96	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000012 HPWL: 1421960
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000008 HPWL: 1086463
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000007 HPWL: 1083292
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000007 HPWL: 1084824
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000007 HPWL: 1082202
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.4000
+[INFO GPL-0024] Movable insts average area:      1.774 um^2
+[INFO GPL-0025] Ideal bin area:                  4.436 um^2
+[INFO GPL-0026] Ideal bin count:                   107
+[INFO GPL-0027] Total bin area:                474.810 um^2
+[INFO GPL-0028] Bin count (X, Y):           8 ,      8
+[INFO GPL-0029] Bin size (W * H):       2.826 *  2.625 um
+[INFO GPL-0030] Number of bins:                     64
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.8890 |  2.297565e+02 |   +0.00% |  5.41e-14 |      
+       10 |   0.8765 |  2.234900e+02 |   -2.73% |  8.81e-14 |      
+       20 |   0.8792 |  2.233715e+02 |   -0.05% |  1.44e-13 |      
+       30 |   0.8786 |  2.233230e+02 |   -0.02% |  2.34e-13 |      
+       40 |   0.8786 |  2.233310e+02 |   +0.00% |  3.81e-13 |      
+       50 |   0.8784 |  2.233360e+02 |   +0.00% |  6.20e-13 |      
+       60 |   0.8785 |  2.233600e+02 |   +0.01% |  1.01e-12 |      
+       70 |   0.8783 |  2.233990e+02 |   +0.02% |  1.65e-12 |      
+       80 |   0.8780 |  2.234625e+02 |   +0.03% |  2.68e-12 |      
+       90 |   0.8777 |  2.236030e+02 |   +0.06% |  4.37e-12 |      
+      100 |   0.8770 |  2.238150e+02 |   +0.09% |  7.11e-12 |      
+      110 |   0.8760 |  2.241815e+02 |   +0.16% |  1.16e-11 |      
+      120 |   0.8750 |  2.247530e+02 |   +0.25% |  1.89e-11 |      
+      130 |   0.8736 |  2.261405e+02 |   +0.62% |  3.07e-11 |      
+      140 |   0.8711 |  2.283445e+02 |   +0.97% |  5.01e-11 |      
+      150 |   0.8663 |  2.338830e+02 |   +2.43% |  8.16e-11 |      
+      160 |   0.8603 |  2.446670e+02 |   +4.61% |  1.33e-10 |      
+      170 |   0.8540 |  2.637635e+02 |   +7.81% |  2.16e-10 |      
+      180 |   0.8265 |  2.840205e+02 |   +7.68% |  3.53e-10 |      
+      190 |   0.7984 |  3.144095e+02 |  +10.70% |  5.74e-10 |      
+      200 |   0.7682 |  3.401475e+02 |   +8.19% |  9.36e-10 |      
+      210 |   0.7287 |  3.749395e+02 |  +10.23% |  1.52e-09 |      
+      220 |   0.6845 |  3.970210e+02 |   +5.89% |  2.48e-09 |      
+      230 |   0.6465 |  4.299685e+02 |   +8.30% |  4.04e-09 |      
+      240 |   0.5961 |  4.537450e+02 |   +5.53% |  6.59e-09 |      
+      250 |   0.5508 |  4.825565e+02 |   +6.35% |  1.07e-08 |      
+      260 |   0.5044 |  5.061520e+02 |   +4.89% |  1.75e-08 |      
+      270 |   0.4464 |  5.244040e+02 |   +3.61% |  2.85e-08 |      
+      280 |   0.3970 |  5.465225e+02 |   +4.22% |  4.64e-08 |      
+      290 |   0.3404 |  5.651695e+02 |   +3.41% |  7.55e-08 |      
+      300 |   0.2950 |  5.785515e+02 |   +2.37% |  1.11e-07 |      
+      310 |   0.2572 |  5.941170e+02 |   +2.69% |  1.64e-07 |      
+      320 |   0.2234 |  6.112120e+02 |   +2.88% |  2.41e-07 |      
+      330 |   0.1823 |  6.240245e+02 |   +2.10% |  3.56e-07 |      
+      340 |   0.1469 |  6.300640e+02 |   +0.97% |  5.24e-07 |      
+      350 |   0.1148 |  6.326505e+02 |   +0.41% |  7.72e-07 |      
+      357 |   0.0975 |  6.348405e+02 |          |  1.05e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 357
+[INFO GPL-1002] Placed Cell Area              170.3436
+[INFO GPL-1003] Available Free Area           474.8100
+[INFO GPL-1004] Minimum Feasible Density        0.3600 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3986
+[INFO GPL-1008]     - For 80% usage of free space: 0.4485
+[INFO GPL-1009]     - For 50% usage of free space: 0.7175
+[INFO GPL-1014] Final placement area: 170.34 (+0.00%)
+[INFO DPL-0006] Core area: 474.81 um^2, Instances area: 156.94 um^2, Utilization: 33.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                      96
+Diamond Move Success:             96 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement         95.9 u
+average displacement        1.0 u
+max displacement            2.1 u
+original HPWL             640.7 u
+legalized HPWL            730.0 u
+delta HPWL                   14 %
+
+[INFO RSZ-0027] Inserted 10 BUF_X1 input buffers.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       132
+       10 |     +0.0% |       0 |       0 |             0 |       122
+       20 |     +0.0% |       0 |       0 |             0 |       112
+       30 |     +0.0% |       0 |       0 |             0 |       102
+       40 |     +0.0% |       0 |       0 |             0 |        92
+       50 |     +0.0% |       0 |       0 |             0 |        82
+       60 |     +0.0% |       0 |       0 |             0 |        72
+       70 |     +0.0% |       0 |       0 |             0 |        62
+       80 |     +0.0% |       0 |       0 |             0 |        52
+       90 |     +0.0% |       0 |       0 |             0 |        42
+      100 |     +0.0% |       0 |       0 |             0 |        32
+      110 |     +0.0% |       0 |       0 |             0 |        22
+      120 |     +0.0% |       0 |       0 |             0 |        12
+      130 |     +0.0% |       0 |       0 |             0 |         2
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO DPL-0006] Core area: 474.81 um^2, Instances area: 164.92 um^2, Utilization: 34.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                     106
+Diamond Move Success:            106 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement          7.8 u
+average displacement        0.1 u
+max displacement            1.5 u
+original HPWL             731.0 u
+legalized HPWL            735.9 u
+delta HPWL                    1 %
+
+REPAIR_CANDIDATE_SAVED: /home/rahul/fyp/results/electrical_repair/automated_v1/s344

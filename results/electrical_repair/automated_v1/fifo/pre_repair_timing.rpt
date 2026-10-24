@@ -1,0 +1,63 @@
+Startpoint: _10518_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: rdata[29] (output port clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _10518_/CK (DFFR_X1)
+   4.111449    4.111449 ^ _10518_/Q (DFFR_X1)
+   0.362636    4.474085 ^ _08466_/Z (MUX2_X1)
+   0.018939    4.493023 v _08470_/ZN (AOI211_X1)
+   0.161726    4.654749 ^ _08473_/ZN (AOI211_X1)
+   0.044327    4.699076 v _08474_/ZN (AOI21_X1)
+   0.145394    4.844471 ^ _08494_/ZN (AOI21_X1)
+   0.003844    4.848314 ^ rdata[29] (out)
+               4.848314   data arrival time
+
+   4.000000    4.000000   clock rclk (rise edge)
+   0.000000    4.000000   clock network delay (ideal)
+  -0.050000    3.950000   clock uncertainty
+   0.000000    3.950000   clock reconvergence pessimism
+  -0.400000    3.550000   output external delay
+               3.550000   data required time
+-----------------------------------------------------------------
+               3.550000   data required time
+              -4.848314   data arrival time
+-----------------------------------------------------------------
+              -1.298314   slack (VIOLATED)
+
+
+Startpoint: winc (input port clocked by wclk)
+Endpoint: _10593_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wclk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 ^ input external delay
+   0.032319    0.432319 ^ winc (in)
+   0.093962    0.526281 v _07237_/ZN (NAND4_X1)
+   0.944474    1.470755 ^ _09510_/ZN (NOR3_X1)
+   0.073221    1.543976 ^ _09542_/Z (MUX2_X1)
+   0.000011    1.543987 ^ _10593_/D (DFF_X1)
+               1.543987   data arrival time
+
+   4.000000    4.000000   clock wclk (rise edge)
+   0.000000    4.000000   clock network delay (ideal)
+  -0.050000    3.950000   clock uncertainty
+   0.000000    3.950000   clock reconvergence pessimism
+               3.950000 ^ _10593_/CK (DFF_X1)
+  -0.033408    3.916592   library setup time
+               3.916592   data required time
+-----------------------------------------------------------------
+               3.916592   data required time
+              -1.543987   data arrival time
+-----------------------------------------------------------------
+               2.372605   slack (MET)
+
+

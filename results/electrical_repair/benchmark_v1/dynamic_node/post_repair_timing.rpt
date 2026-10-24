@@ -1,0 +1,49 @@
+Startpoint: _31889_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _31110_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _31889_/CK (DFF_X2)
+   0.220416    0.220416 ^ _31889_/Q (DFF_X2)
+   0.086883    0.307299 ^ wire650/Z (BUF_X4)
+   0.105556    0.412855 ^ max_cap649/Z (BUF_X4)
+   0.093415    0.506270 ^ max_cap648/Z (BUF_X4)
+   0.095079    0.601349 ^ max_cap647/Z (BUF_X4)
+   0.080760    0.682109 ^ max_cap646/Z (BUF_X4)
+   0.097582    0.779691 ^ max_cap642/Z (BUF_X4)
+   0.077973    0.857664 v _24319_/Z (MUX2_X1)
+   0.057496    0.915160 v _24320_/Z (MUX2_X1)
+   0.059636    0.974796 v _24321_/Z (MUX2_X1)
+   0.100474    1.075270 v _24322_/Z (MUX2_X1)
+   0.070794    1.146063 ^ _24342_/Z (XOR2_X1)
+   0.024010    1.170074 v _24344_/ZN (NAND2_X1)
+   0.102632    1.272705 ^ _24345_/ZN (NOR4_X1)
+   0.031128    1.303833 v _24346_/ZN (NOR3_X1)
+   0.116764    1.420597 ^ _24495_/ZN (AOI221_X1)
+   0.073464    1.494061 ^ _24673_/ZN (AND4_X1)
+   0.042282    1.536343 v _24675_/ZN (OAI21_X1)
+   0.048648    1.584992 v _24680_/ZN (AND2_X1)
+   0.033975    1.618967 v _24857_/ZN (AND3_X1)
+   0.076462    1.695429 ^ _24858_/ZN (AOI221_X1)
+   0.034459    1.729889 v _24862_/ZN (NAND4_X1)
+   0.000008    1.729897 v _31110_/D (DFF_X2)
+               1.729897   data arrival time
+
+   2.000000    2.000000   clock clk (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _31110_/CK (DFF_X2)
+  -0.032411    1.917589   library setup time
+               1.917589   data required time
+-----------------------------------------------------------------
+               1.917589   data required time
+              -1.729897   data arrival time
+-----------------------------------------------------------------
+               0.187692   slack (MET)
+
+

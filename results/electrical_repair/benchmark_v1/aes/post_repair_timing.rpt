@@ -1,0 +1,42 @@
+Startpoint: ld (input port clocked by clk)
+Endpoint: _31918_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.310000    0.310000 v input external delay
+   0.003915    0.313915 v ld (in)
+   0.157949    0.471864 v input129/Z (CLKBUF_X3)
+   0.142697    0.614560 ^ _21482_/ZN (INV_X2)
+   0.096502    0.711062 ^ max_cap624/Z (BUF_X4)
+   0.092825    0.803887 ^ max_cap623/Z (BUF_X4)
+   0.174321    0.978209 ^ _22525_/Z (MUX2_X1)
+   0.077687    1.055895 v _22526_/ZN (INV_X1)
+   0.052371    1.108266 v max_cap600/Z (BUF_X4)
+   0.128812    1.237078 ^ _22650_/ZN (NOR2_X1)
+   0.042310    1.279388 v _22761_/ZN (OAI21_X1)
+   0.049045    1.328433 v _22849_/ZN (AND3_X1)
+   0.075995    1.404429 v _22851_/ZN (OR3_X1)
+   0.017017    1.421446 ^ _22857_/ZN (NAND2_X1)
+   0.014865    1.436310 v _22878_/ZN (AOI211_X1)
+   0.072623    1.508933 ^ _22879_/ZN (AOI21_X1)
+   0.000738    1.509671 ^ _31918_/D (DFF_X1)
+               1.509671   data arrival time
+
+   1.550000    1.550000   clock clk (rise edge)
+   0.000000    1.550000   clock network delay (ideal)
+  -0.050000    1.500000   clock uncertainty
+   0.000000    1.500000   clock reconvergence pessimism
+               1.500000 ^ _31918_/CK (DFF_X1)
+  -0.035230    1.464769   library setup time
+               1.464769   data required time
+-----------------------------------------------------------------
+               1.464769   data required time
+              -1.509671   data arrival time
+-----------------------------------------------------------------
+              -0.044902   slack (VIOLATED)
+
+

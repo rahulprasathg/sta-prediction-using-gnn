@@ -1,0 +1,38 @@
+Startpoint: prescale[3] (input port clocked by clk)
+Endpoint: _1612_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.003298    0.403298 v prescale[3] (in)
+   0.036241    0.439539 v input11/Z (BUF_X1)
+   0.135713    0.575252 v _1264_/ZN (OR4_X1)
+   0.130029    0.705281 ^ _1280_/ZN (NOR4_X1)
+   0.077511    0.782792 ^ _1300_/ZN (AND4_X1)
+   0.079857    0.862649 ^ _1318_/ZN (AND4_X1)
+   0.032016    0.894664 v _1334_/ZN (NAND3_X1)
+   0.066208    0.960872 v _1342_/Z (XOR2_X1)
+   0.048909    1.009781 ^ _1476_/ZN (AOI211_X1)
+   0.019853    1.029634 v _1477_/ZN (AOI21_X1)
+   0.028657    1.058291 ^ _1478_/ZN (NOR2_X1)
+   0.000009    1.058300 ^ _1612_/D (DFF_X1)
+               1.058300   data arrival time
+
+   2.000000    2.000000   clock clk (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+  -0.050000    1.950000   clock uncertainty
+   0.000000    1.950000   clock reconvergence pessimism
+               1.950000 ^ _1612_/CK (DFF_X1)
+  -0.027981    1.922019   library setup time
+               1.922019   data required time
+-----------------------------------------------------------------
+               1.922019   data required time
+              -1.058300   data arrival time
+-----------------------------------------------------------------
+               0.863720   slack (MET)
+
+

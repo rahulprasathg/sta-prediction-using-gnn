@@ -1,0 +1,17 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/designs/s344/netlist.v
+prep -top s344_bench -flatten
+rename s344_bench gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/electrical_repair/automated_v1/s344/post_repair.v
+prep -top s344_bench -flatten
+rename s344_bench gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple -short
+equiv_simple
+equiv_status -assert

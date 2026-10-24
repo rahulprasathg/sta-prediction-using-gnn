@@ -1,0 +1,14 @@
+design,capacitance_violations,slew_violations,worst_cap_pin,worst_slew_pin
+gcd,2,0,_770_/Q,
+uart,5,2,_1387_/ZN,_1387_/ZN
+spi,0,0,,
+dynamic_node,78,531,_31889_/Q,_31889_/Q
+aes,209,149,_32056_/Q,_21510_/ZN
+jpeg,39,7734,_132303_/ZN,_132358_/ZN
+ethmac,108,7378,_103758_/Q,_103758_/Q
+fifo,35,779,_10518_/Q,_10518_/Q
+s298,0,0,,
+s344,0,0,,
+s386,0,0,,
+s400,0,0,,
+s510,0,0,,

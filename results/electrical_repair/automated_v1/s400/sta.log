@@ -1,0 +1,67 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: blif_reset_net (input port clocked by blif_clk_net)
+Endpoint: _419_ (removal check against rising-edge clock blif_clk_net)
+Path Group: asynchronous
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.400000    0.400000 v input external delay
+   0.002943    0.402943 v blif_reset_net (in)
+   0.077178    0.480122 v input4/Z (BUF_X1)
+   0.025909    0.506031 ^ _398_/ZN (INV_X1)
+   0.000012    0.506042 ^ _419_/RN (DFFR_X1)
+               0.506042   data arrival time
+
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _419_/CK (DFFR_X1)
+   0.208296    0.228296   library removal time
+               0.228296   data required time
+-----------------------------------------------------------------
+               0.228296   data required time
+              -0.506042   data arrival time
+-----------------------------------------------------------------
+               0.277746   slack (MET)
+
+
+Startpoint: _417_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Endpoint: _420_ (rising edge-triggered flip-flop clocked by blif_clk_net)
+Path Group: blif_clk_net
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _417_/CK (DFFR_X1)
+   0.078373    0.078373 ^ _417_/QN (DFFR_X1)
+   0.014682    0.093055 v _379_/ZN (AOI21_X1)
+   0.012802    0.105857 ^ _380_/ZN (INV_X1)
+   0.000042    0.105899 ^ _420_/D (DFFR_X1)
+               0.105899   data arrival time
+
+   0.000000    0.000000   clock blif_clk_net (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.020000    0.020000   clock uncertainty
+   0.000000    0.020000   clock reconvergence pessimism
+               0.020000 ^ _420_/CK (DFFR_X1)
+   0.015642    0.035642   library hold time
+               0.035642   data required time
+-----------------------------------------------------------------
+               0.035642   data required time
+              -0.105899   data arrival time
+-----------------------------------------------------------------
+               0.070257   slack (MET)
+
+
+VALIDATION_REPORTS_SAVED

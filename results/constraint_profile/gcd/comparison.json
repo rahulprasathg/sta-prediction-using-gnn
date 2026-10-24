@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "endpoints": 53,
+    "cap_slew_violations": 0,
+    "setup_slack_ns": 0.824621,
+    "hold_slack_ns": 0.109392
+  },
+  "benchmark_v1": {
+    "endpoints": 53,
+    "cap_slew_violations": 0,
+    "setup_slack_ns": 0.745226,
+    "hold_slack_ns": 0.091239
+  }
+}

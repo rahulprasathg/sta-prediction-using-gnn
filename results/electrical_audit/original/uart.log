@@ -1,0 +1,31 @@
+OpenSTA 3.1.0 a9a3f30ca9 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+BEGIN_CAP
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+_1387_/ZN                              10.471300   24.558470  -14.087170 (VIOLATED)
+
+_1482_/ZN                              14.495900   26.499416  -12.003517 (VIOLATED)
+
+_1239_/ZN                              25.558500   32.159348   -6.600846 (VIOLATED)
+
+_1380_/ZN                              26.702900   32.351959   -5.649059 (VIOLATED)
+
+_1390_/ZN                              26.054399   31.568701   -5.514301 (VIOLATED)
+
+END_CAP
+BEGIN_SLEW
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_1387_/ZN                               0.198535    0.259484   -0.060949 (VIOLATED)
+_1482_/ZN                               0.198535    0.212782   -0.014247 (VIOLATED)
+
+END_SLEW

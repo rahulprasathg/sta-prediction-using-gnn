@@ -244,3 +244,21 @@ False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
   are complete; final repository review and commit/push remain.
 - Accuracy limitations remain, particularly JPEG and Ethernet MAC.
   GNN training has not started.
+
+## 2026-10-24 — Repaired-candidate validation complete
+
+- Accepted all 13 repaired-design checkpoints under the benchmark_v1 experimental profile. This completes the repaired-candidate validation stage, not all of Step 6.
+- JPEG formal equivalence completed with exit status 0: 216,300 proof points proven, zero unproven. The final induction pass proved the remaining 7,988 points. Proof runtime was 46 minutes 1 second.
+- JPEG preserves all 4,403 labeled endpoint identities without duplicates and has no reported post-repair capacitance/slew violations. Its graph contains 62,324 nodes and 142,895 edges.
+- ETHMAC preserves 10,629 labeled endpoints; its accepted formal proof contains 150,913 proven points. Its graph contains 37,575 nodes and 85,524 edges.
+- Corrected exports restore the original constant-zero outputs JPEG amp[11] and ETHMAC m_wb_adr_o[0:1]. Original exports remain preserved; corrected candidates are the formally validated sources.
+- Final manifest: data/repaired_v1/manifest.json. It records 13 designs, 19,686 labeled endpoints, no withheld designs, source paths and hashes. Final JPEG/ETHMAC graph checks passed endpoint matching, finite slack, edge-reference integrity and combinational acyclicity after cutting register outputs.
+- Evidence: results/electrical_repair/automated_v1/jpeg/equivalence_checkpointed.log, equivalence_checkpointed.exitcode, proof_resources.txt and constant_fixed/validation.json; corresponding ETHMAC evidence is in its constant_fixed/validation.json and equivalence_constant_fixed.log.
+- JPEG required an additional temporary 8 GiB swap file. The proof completed; the temporary swap was subsequently disabled and removed. No persistent boot configuration was changed.
+
+### Validation scope and remaining work
+
+- Formal acceptance uses corresponding-state relations with explicit clock/reset modeling and the documented negative hold-time assumption for asynchronous-reset release coincident with a clock edge. It does not establish equivalence from independently arbitrary initial states.
+- Timing uses the typical Nangate45 corner, ideal clocks, placement-estimated parasitics and documented experimental interface assumptions. Existing reset/cross-clock exclusions remain in force; unspecified minimum I/O budgets prevent a full hold-signoff claim. This is not routed, multi-corner physical signoff.
+- Original datasets and exploratory XGBoost results remain preserved. The repaired graph JSONs are ready; feature tables and XGBoost training/evaluation must still be regenerated from the repaired sources. No repaired-dataset accuracy result is claimed yet.
+- Documentation and generated repair artifacts still require repository review, commit and push. GNN training has not started.

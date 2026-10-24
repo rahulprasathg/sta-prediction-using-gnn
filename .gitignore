@@ -1,1 +1,44 @@
 venv/
+
+# Generated interpreter caches
+__pycache__/
+*.pyc
+
+# Historical misnamed Tcl copy; use prepare_gcd_repair.tcl
+/scripts/prepare_gcd_repair.py
+
+# Losslessly archived result files (see results/repair_archive_manifest.json)
+/results/electrical_repair/automated_v1/ethmac/constant_fixed/endpoint_checks.json
+/results/electrical_repair/automated_v1/ethmac/endpoint_checks.json
+/results/electrical_repair/automated_v1/ethmac/equivalence.log
+/results/electrical_repair/automated_v1/ethmac/equivalence_constant_fixed.log
+/results/electrical_repair/automated_v1/ethmac/original_netlist.v
+/results/electrical_repair/automated_v1/ethmac/post_repair.odb
+/results/electrical_repair/automated_v1/ethmac/post_repair.spef
+/results/electrical_repair/automated_v1/ethmac/pre_repair.odb
+/results/electrical_repair/automated_v1/jpeg/before_induction.il
+/results/electrical_repair/automated_v1/jpeg/constant_fixed/endpoint_checks.json
+/results/electrical_repair/automated_v1/jpeg/endpoint_checks.json
+/results/electrical_repair/automated_v1/jpeg/equivalence.log
+/results/electrical_repair/automated_v1/jpeg/equivalence_checkpointed.log
+/results/electrical_repair/automated_v1/jpeg/equivalence_constant_fixed.log
+/results/electrical_repair/automated_v1/jpeg/interrupted_20261024_043059/equivalence_checkpointed.log
+/results/electrical_repair/automated_v1/jpeg/original_netlist.v
+/results/electrical_repair/automated_v1/jpeg/post_repair.odb
+/results/electrical_repair/automated_v1/jpeg/post_repair.spef
+/results/electrical_repair/automated_v1/jpeg/post_repair.v
+/results/electrical_repair/automated_v1/jpeg/post_repair_constant_fixed.v
+/results/electrical_repair/automated_v1/jpeg/pre_repair.odb
+/results/electrical_repair/automated_v1/jpeg/pre_repair.v
+/results/electrical_repair/benchmark_v1/aes/equivalence.log
+/results/electrical_repair/benchmark_v1/aes/post_repair.odb
+/results/electrical_repair/benchmark_v1/aes/post_repair.spef
+/results/electrical_repair/benchmark_v1/aes/pre_repair.odb
+/results/electrical_repair/benchmark_v1/aes/setup_repair/equivalence.log
+/results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.odb
+/results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.spef
+/results/electrical_repair/benchmark_v1/dynamic_node/endpoint_checks.json
+/results/electrical_repair/benchmark_v1/dynamic_node/equivalence.log
+/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.odb
+/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef
+/results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb
