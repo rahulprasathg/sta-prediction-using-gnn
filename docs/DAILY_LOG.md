@@ -262,3 +262,32 @@ False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
 - Timing uses the typical Nangate45 corner, ideal clocks, placement-estimated parasitics and documented experimental interface assumptions. Existing reset/cross-clock exclusions remain in force; unspecified minimum I/O budgets prevent a full hold-signoff claim. This is not routed, multi-corner physical signoff.
 - Original datasets and exploratory XGBoost results remain preserved. The repaired graph JSONs are ready; feature tables and XGBoost training/evaluation must still be regenerated from the repaired sources. No repaired-dataset accuracy result is claimed yet.
 - Documentation and generated repair artifacts still require repository review, commit and push. GNN training has not started.
+
+## 2026-10-25 — Repaired XGBoost baseline evaluated
+
+- Generated 19,686 repaired endpoint feature rows across 13 designs.
+- Added resized-register and BUF/CLKBUF support; register-boundary,
+  reset/clock exclusion and buffered-clock mapping checks passed.
+- Completed 13 exploratory whole-design holdouts on the local RTX 4050.
+  Preprocessing was fitted only on each fold's training designs.
+- All-design macro MAE: 1.927688 ns.
+  Pooled MAE: 9.952611 ns; pooled RMSE: 12.128882 ns.
+- Excluding GCD/JPEG development cases: macro MAE 1.721509 ns;
+  pooled MAE 11.137126 ns.
+- Significant errors remain: JPEG 5.973361 ns, ETHMAC 15.706713 ns,
+  FIFO 1.792695 ns. These designs show systematic underprediction.
+- All actual and predicted slacks are nonnegative. False alarms: zero.
+  Violation recall is undefined; violation detection is not validated.
+- Median GPU batch inference: 3.272–12.718 ms, including encoding,
+  fresh DMatrix construction and prediction returned to host.
+  Feature extraction and model loading are excluded.
+  No end-to-end speedup over OpenSTA is established.
+- Saved-model prediction checks passed. Evaluation's metric comparison
+  tolerance was adjusted for a small CSV round-trip numerical difference.
+- Plots visually reviewed. Original-v3 versus repaired errors use different
+  targets and do not establish a controlled model improvement.
+- Results: results/xgboost_repaired_v1/.
+  Dataset: data/repaired_v1/endpoints.csv.
+- Step 6 experimental baseline work is complete; documentation/code review
+  and commit/push remain. Accuracy limitations remain open.
+  GNN training has not started.

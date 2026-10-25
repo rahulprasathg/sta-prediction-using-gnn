@@ -1,0 +1,14 @@
+design,endpoints,device,warmups,repeats,median_batch_ms,p10_batch_ms,p90_batch_ms,scope
+gcd,53,cuda:0,5,30,4.558164499940176,3.3607752000534674,8.162246600113576,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+uart,94,cuda:0,5,30,3.607238999961737,3.287927100041088,4.514619900169237,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+spi,35,cuda:0,5,30,3.6005744999556555,3.2585806000724915,4.255469000077028,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+dynamic_node,2588,cuda:0,5,30,5.87025050003831,5.101606600032937,16.33902610003588,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+aes,691,cuda:0,5,30,3.8765250001233653,3.6135613000396916,4.9467669998421115,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+jpeg,4403,cuda:0,5,30,8.977350999998635,8.330830300064918,13.453545100014711,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+ethmac,10629,cuda:0,5,30,12.718444000029194,12.093091399879086,14.530064199880144,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+fifo,1094,cuda:0,5,30,4.86315950001881,4.108407600074315,6.5279013000917985,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+s298,20,cuda:0,5,30,3.533971000024394,3.3119583999905444,4.529188999890721,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+s344,26,cuda:0,5,30,3.695442499974888,3.388778300109152,4.640871300171057,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+s386,13,cuda:0,5,30,3.8141119999863804,3.391528300016944,4.662597499896037,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+s400,27,cuda:0,5,30,4.922745500039127,4.0005493999160535,9.414299600007325,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading
+s510,13,cuda:0,5,30,3.2722534999720665,3.0369549001534324,4.747071099995994,encoding + fresh DMatrix + prediction to host; excludes feature extraction and model loading

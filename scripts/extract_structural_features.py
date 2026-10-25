@@ -7,8 +7,9 @@ import networkx as nx
 from build_endpoint_graph import build_endpoint_graph
 from parse_netlist import OUTPUT_PINS, build_nets, parse_aliases, parse_cells
 
-FLOPS = {"DFF_X1", "DFFR_X1", "DFFS_X1"}
+FLOPS = {f"{family}_X{strength}" for family in ("DFF", "DFFR", "DFFS") for strength in (1, 2)}
 CELL_FAMILIES = [
+    "BUF", "CLKBUF",
     "AND2", "AND3", "AND4",
     "AOI211", "AOI21", "AOI221", "AOI222", "AOI22",
     "DFF", "DFFR", "DFFS",

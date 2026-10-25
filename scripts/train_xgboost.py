@@ -1,6 +1,8 @@
 import argparse
 import json
 import math
+import hashlib
+from time import perf_counter
 from pathlib import Path
 import joblib
 import numpy as np
@@ -38,9 +40,15 @@ def metrics(actual, predicted):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--test-design", required=True)
+    parser.add_argument("--dataset", type=Path, default=ROOT / "data/ml/endpoints_v3.csv")
+    parser.add_argument("--results", type=Path, default=ROOT / "results/xgboost_v3")
     args = parser.parse_args()
 
-    data = pd.read_csv(ROOT / "data" / "ml" / "endpoints_v3.csv")
+    data = pd.read_csv(args.dataset)
+    global NUMERIC, FEATURES
+    optional = {"upstream_2hop_BUF_count", "upstream_2hop_CLKBUF_count"}
+    NUMERIC = [key for key in NUMERIC if key in data.columns or key not in optional]
+    FEATURES = CATEGORICAL + NUMERIC
     required = ["design", "node", "slack_ns"] + FEATURES
     if data[required].isna().any().any():
         raise ValueError("Missing values in dataset")
@@ -86,8 +94,9 @@ def main():
         "n_jobs": 4,
     }
     model = xgb.XGBRegressor(**parameters)
+    fit_start = perf_counter()
     model.fit(X_train, y_train)
-    data = pd.read_csv(ROOT / "data" / "ml" / "endpoints_v2.csv")
+    fit_seconds = perf_counter() - fit_start
 
     booster = model.get_booster()
     configuration = json.loads(booster.save_config())
@@ -101,10 +110,14 @@ def main():
         raise ValueError("Non-finite predictions")
 
     training_mean = float(train["slack_ns"].mean())
+    training_median = float(train["slack_ns"].median())
     mean_predictions = np.full(len(test), training_mean)
 
     report = {
         "test_design": args.test_design,
+        "dataset": str(args.dataset.resolve()),
+        "dataset_sha256": hashlib.sha256(args.dataset.read_bytes()).hexdigest(),
+        "fit_seconds": fit_seconds,
         "train_designs": sorted(train["design"].unique()),
         "train_endpoints": len(train),
         "test_endpoints": len(test),
@@ -115,10 +128,12 @@ def main():
         "xgboost": metrics(y_test, predicted),
         "training_mean_baseline": metrics(y_test, mean_predictions),
         "training_mean_slack_ns": training_mean,
+        "training_median_baseline": metrics(y_test, np.full(len(test), training_median)),
+        "training_median_slack_ns": training_median,
         "weighting": "equal weight per endpoint",
     }
 
-    output = ROOT / "results" / "xgboost_v3" / args.test_design
+    output = args.results / args.test_design
     output.mkdir(parents=True, exist_ok=True)
 
     predictions = test[["design", "node", "slack_ns"]].copy()
@@ -138,4 +153,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    

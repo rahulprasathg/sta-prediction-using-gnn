@@ -1,0 +1,275 @@
+{
+  "status": "validated_feature_table",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "manifest_sha256": "69003ce18425e271b7726cc7b1dbe13030cc3d389c01be73681bd18fdd0d883f",
+  "designs": {
+    "gcd": {
+      "sdc": "/home/rahul/fyp/designs/gcd/constraint.sdc",
+      "sdc_sha256": "09c61f18bee3e4493f73872930db7b7154562725211c1f13991f341ae522bc19",
+      "clocks": {
+        "clk": 2.0
+      },
+      "netlist_sha256": "ccd20ac6e280a2c782722ed295775c296c764f55d44fca08c6056441a20ed7d8",
+      "graph_sha256": "138845143114965a634ba246b8f8e689701d0e157afbd7942dc13d59d69f4f65",
+      "structural_sha256": "269838070812f169ecb520c3387f86d09c992ea4c3948a8c0acc1fd6d3c77d9e",
+      "constraints_sha256": "e2d4189d6701e8007b405b43381140a2d13ec265be4f7238882800f737fca6fc",
+      "endpoints": 53,
+      "slack_min_ns": 0.7452,
+      "slack_max_ns": 1.458,
+      "violations": 0,
+      "feature_seconds": 0.04572990500003016
+    },
+    "uart": {
+      "sdc": "/home/rahul/fyp/designs/uart/constraint.sdc",
+      "sdc_sha256": "895a9910b8bb27a32fe4bbfc0e3270f4965e51d28a998b0108c6b95c28d4a920",
+      "clocks": {
+        "clk": 2.0
+      },
+      "netlist_sha256": "5368e87174fae5339fbddd1b39a4037fb05fc8d88df3adf621685f88304c6eb0",
+      "graph_sha256": "bd345b6c95e653fd72cb4a672c08c935184681d4e7c9443c7689f3fa13846a7f",
+      "structural_sha256": "62061767cb846f1e078e15711a6cd713336b5e555ae8a25c0a807e599a2034e9",
+      "constraints_sha256": "6e303e138478cf38ba118b3ae27d9d102caa4188b3dac366c09a9a50e6c3534a",
+      "endpoints": 94,
+      "slack_min_ns": 0.8637,
+      "slack_max_ns": 1.442,
+      "violations": 0,
+      "feature_seconds": 0.09399343799998405
+    },
+    "spi": {
+      "sdc": "/home/rahul/fyp/designs/spi/constraint.sdc",
+      "sdc_sha256": "19b49ec9dfb2727dbec608a2a01a6f7a6beab4ed42c0c09f4b2bfe299d4a3089",
+      "clocks": {
+        "clk": 2.0
+      },
+      "netlist_sha256": "8f031baf5342a3d159c3b76831ffabbe573cbc5f509cd1b61f3318151fbcec16",
+      "graph_sha256": "f82c6ca71f16a336a4dd92f343931b84050f2e59ec45e034ebeb2b8d7e7db878",
+      "structural_sha256": "0decdbd9d4e8f425d7fd4e5d4b0f57d1507b861c801d59bb0582e13d20424230",
+      "constraints_sha256": "94f0c77971458dec000cbb216feb4332f8a55b56db44e7d32909189037ba87c3",
+      "endpoints": 35,
+      "slack_min_ns": 1.3459999999999999,
+      "slack_max_ns": 1.787,
+      "violations": 0,
+      "feature_seconds": 0.021227367000051345
+    },
+    "dynamic_node": {
+      "sdc": "/home/rahul/fyp/designs/dynamic_node/constraint.sdc",
+      "sdc_sha256": "1447308fcccd37d822d9c9b0470fd94eb73d25f7906457891dce924312f0b5af",
+      "clocks": {
+        "clk": 2.0
+      },
+      "netlist_sha256": "096aec0edb4b2bcb9a4678889d04ed126032740908fafafb8751f7bd07c27f08",
+      "graph_sha256": "b00778f528d0d5a3a737d4ffc7c1c4817a28d4a5673306ab791882468551cca8",
+      "structural_sha256": "cc232153a236920cb1e8e488045be5c802ad99e17dc40bd2c93a65e98bbbaf90",
+      "constraints_sha256": "b2922230d193d3f1b55c1da409c3d33138b0cc4919e2d0fd377e63d2d32763d5",
+      "endpoints": 2588,
+      "slack_min_ns": 0.1877,
+      "slack_max_ns": 1.6,
+      "violations": 0,
+      "feature_seconds": 2.116571877999945
+    },
+    "aes": {
+      "sdc": "/home/rahul/fyp/designs/aes/constraint.sdc",
+      "sdc_sha256": "0bd9b0115a763942b2a0ef2ebfa049310d86a015399bd3b2574c03a3e95e064f",
+      "clocks": {
+        "clk": 1.55
+      },
+      "netlist_sha256": "c937187b169a1350fefcbba6f4428bcc4b55f8358ce36f9de1854b4780ffe366",
+      "graph_sha256": "0af2b690bafa14e0da06785554547d78355cce4f318007cf86c44f0ad0d29ebe",
+      "structural_sha256": "69cfdbb30f81e602563f47b69e89e687330207c3a62fcc7f6b06daecc9ada063",
+      "constraints_sha256": "d83830cc67fc1bdbcfa8f3750aa6c2e83f8e06fc868931e994372545d0d1cc12",
+      "endpoints": 691,
+      "slack_min_ns": 0.1323,
+      "slack_max_ns": 1.2839999999999998,
+      "violations": 0,
+      "feature_seconds": 2.6811440510000466
+    },
+    "jpeg": {
+      "sdc": "/home/rahul/fyp/designs/jpeg/constraint.sdc",
+      "sdc_sha256": "48ee9036515ebe7aa8ac370e20001f01542ef7772b08dcd048d1a01dc8c84a7b",
+      "clocks": {
+        "clk": 10.0
+      },
+      "netlist_sha256": "dae5aab8da8ec26e2f75a350223a2d5f3c638c86920b023f98a3a04fc8a1609a",
+      "graph_sha256": "499320651cacb9dbb360a23b20f3787091c30c65e1d7d4e16d7f6504ee3b0c18",
+      "structural_sha256": "79e1b0275b48cc47cfc4fa3fe59826d9aebce9c84c36f1cfaea19968fd6fa561",
+      "constraints_sha256": "8c26c6c3778a546c162c51633e8bc19826a57f598761c7603e1716d33e38f6e2",
+      "endpoints": 4403,
+      "slack_min_ns": 7.87,
+      "slack_max_ns": 9.819,
+      "violations": 0,
+      "feature_seconds": 18.20876975300007
+    },
+    "ethmac": {
+      "sdc": "/home/rahul/fyp/designs/ethmac/constraint.sdc",
+      "sdc_sha256": "d7db3ff133836379ce1fa13708231596e36d356712fccd28cc5c78c9b1403689",
+      "clocks": {
+        "wb_clk_i": 25.0,
+        "mtx_clk_pad_i": 40.0,
+        "mrx_clk_pad_i": 40.0
+      },
+      "netlist_sha256": "234645adeed119618c31d0b4bc9a931cb11366ed4aafb4f7757189a0ea9fb0d7",
+      "graph_sha256": "7edf8bed2c9b39d8449b2457d97da1887b02cdda13e5834c4e36be535bb495de",
+      "structural_sha256": "af2cd77a513fcbbb5d05222f5ba79814818647cdc6bc72570b7641046576ed47",
+      "constraints_sha256": "52b920ce64618c927afa88660e235a914263359bdbe3abc04167e2b12adc5f2e",
+      "endpoints": 10629,
+      "slack_min_ns": 22.869999999999997,
+      "slack_max_ns": 39.83,
+      "violations": 0,
+      "feature_seconds": 12.19409384100004
+    },
+    "fifo": {
+      "sdc": "/home/rahul/fyp/designs/fifo/constraint.sdc",
+      "sdc_sha256": "02f48917e37bf8b077cabbc633fa9233bd97acbcf2ec1a772cc9ffa0e234953c",
+      "clocks": {
+        "wclk": 4.0,
+        "rclk": 4.0
+      },
+      "netlist_sha256": "3b61f0dee526207041da439073825ded42e00c0e6c8b8d20b67f3fc7bb587f4c",
+      "graph_sha256": "a730bb53e6ec48efc16713866c1d1c817e64b3e178511fce664a2a862d63408b",
+      "structural_sha256": "44cb5d4f834433b18bc90bfa47b2a912c233653b404e18fb05d9d58e7c780fa0",
+      "constraints_sha256": "da4dbcc498bdba7307823f4528ad39af97dbc5227304a214d747fec5b361ce97",
+      "endpoints": 1094,
+      "slack_min_ns": 2.6430000000000002,
+      "slack_max_ns": 3.81,
+      "violations": 0,
+      "feature_seconds": 0.9010685629999671
+    },
+    "s298": {
+      "sdc": "/home/rahul/fyp/designs/s298/constraint.sdc",
+      "sdc_sha256": "65417d17b8dd29ec222cff8cf958b8727a9242ff8bb1d698a02f3ebc953b4f66",
+      "clocks": {
+        "blif_clk_net": 2.0
+      },
+      "netlist_sha256": "59d15a7fe318e5526b30bee27c01f0320149bc53bd672b3b9469d93eb148f854",
+      "graph_sha256": "ec7ee4c0634fa4a95a61e622dde1e773138f71c19e8a0ba10a81b98573c9b1fd",
+      "structural_sha256": "1261f4f736c8ec8d9b1957b6945c377d967f41d13e1f6ec783c9d346f5086032",
+      "constraints_sha256": "73500aa8fd254e8231f7ea68035a878d8aa926def3e0dfe25fcc71683d8a9270",
+      "endpoints": 20,
+      "slack_min_ns": 1.367,
+      "slack_max_ns": 1.5259999999999998,
+      "violations": 0,
+      "feature_seconds": 0.0310717489999206
+    },
+    "s344": {
+      "sdc": "/home/rahul/fyp/designs/s344/constraint.sdc",
+      "sdc_sha256": "7fce4b4efb4e7fc45d16dfb1bd6309fa9ef29a0aae6aef5c97d3bc2015bda299",
+      "clocks": {
+        "blif_clk_net": 2.0
+      },
+      "netlist_sha256": "9e0a7c14f91d109a8fa0f262a7ddaf2766a13c3f19748b5eeabbbeb08eaec5ed",
+      "graph_sha256": "801987c700e2c97dd4b2a8911ae1edb9d386f4daa1abd7fcc369758514a8e9f8",
+      "structural_sha256": "f6c57738c1c489ce53dfef277682bddfe22e808a75458c42a35b940fea020bb1",
+      "constraints_sha256": "85d9fcf0ca8973cc47b4eabbd086db7884ce518e2a7fbd1f90d769dafd2a4122",
+      "endpoints": 26,
+      "slack_min_ns": 1.2819999999999998,
+      "slack_max_ns": 1.464,
+      "violations": 0,
+      "feature_seconds": 0.01705556299998534
+    },
+    "s386": {
+      "sdc": "/home/rahul/fyp/designs/s386/constraint.sdc",
+      "sdc_sha256": "6060426ef858a35fd24bcd8d2b875e197ee1fb3d296e4fb953953cac20a2f791",
+      "clocks": {
+        "blif_clk_net": 2.0
+      },
+      "netlist_sha256": "77a7a03580a9d3c63455b6e8c1c7a690015fbf4207b641e9a01250fdfd265c1c",
+      "graph_sha256": "7da08b0a2113ba9f4665f1faf7a8aa35b9c5028aacff9db626f56e66152d57a0",
+      "structural_sha256": "2d568a0bd2dc4ed1f88302123b2360b8734c375f6d71b8182a2ac772fef5ed0c",
+      "constraints_sha256": "2edd2f6a6438e97f3e122244619505d54ec58d38d3a4009ab30376a7e9962e21",
+      "endpoints": 13,
+      "slack_min_ns": 0.9076000000000001,
+      "slack_max_ns": 1.367,
+      "violations": 0,
+      "feature_seconds": 0.017988184000046203
+    },
+    "s400": {
+      "sdc": "/home/rahul/fyp/designs/s400/constraint.sdc",
+      "sdc_sha256": "69f83c9bdfad0c03e52850acc78131d4c283b741b386b8a55feab533970d9ebc",
+      "clocks": {
+        "blif_clk_net": 2.0
+      },
+      "netlist_sha256": "acb91b9a42ddab51908a0834599880e064b9c2584d5362cbcf575c947ee828dd",
+      "graph_sha256": "c61df61164736becd7b247b889ac468727e8565992754cd482a39a5d1f68f28e",
+      "structural_sha256": "11b1c8f5ef006d074cbfb467be7804245815460b2c05515ede39d2abec6273e8",
+      "constraints_sha256": "2282ac7fe04be015807e5bbd3edde4a9273c69d15133f1959a305b7b2410ef44",
+      "endpoints": 27,
+      "slack_min_ns": 1.307,
+      "slack_max_ns": 1.464,
+      "violations": 0,
+      "feature_seconds": 0.03369730700001128
+    },
+    "s510": {
+      "sdc": "/home/rahul/fyp/designs/s510/constraint.sdc",
+      "sdc_sha256": "9f1e63599440656f4a102d7cfbde1460be3302587f64026db07350b2bb550f1f",
+      "clocks": {
+        "blif_clk_net": 2.0
+      },
+      "netlist_sha256": "2d186c2b311edb8f94fb477c8f43bb209509f51d62f4c801d8fc091a0e0c21cf",
+      "graph_sha256": "8164db2926080bb6caa0d7860fa134c821781cd1d9228ed388fc084dd01d28b1",
+      "structural_sha256": "703ea7b729be6db6a1d76b7a7b06017fdb3d3d578b5a1a5197bbe923968aeaad",
+      "constraints_sha256": "848c8015bb308b098543d0a620a4cc0b1728ac5ce3046e48d462688ceabf119a",
+      "endpoints": 13,
+      "slack_min_ns": 1.129,
+      "slack_max_ns": 1.5759999999999998,
+      "violations": 0,
+      "feature_seconds": 0.03421566899999107
+    }
+  },
+  "rows": 19686,
+  "columns": [
+    "design",
+    "node",
+    "cell_type",
+    "node_kind",
+    "data_input_pin_count",
+    "data_predecessor_count",
+    "data_successor_count",
+    "logic_depth",
+    "is_constant_output",
+    "driver_data_fanout_max",
+    "driver_total_fanout_max",
+    "upstream_2hop_node_count",
+    "upstream_2hop_BUF_count",
+    "upstream_2hop_CLKBUF_count",
+    "upstream_2hop_AND2_count",
+    "upstream_2hop_AND3_count",
+    "upstream_2hop_AND4_count",
+    "upstream_2hop_AOI211_count",
+    "upstream_2hop_AOI21_count",
+    "upstream_2hop_AOI221_count",
+    "upstream_2hop_AOI222_count",
+    "upstream_2hop_AOI22_count",
+    "upstream_2hop_DFF_count",
+    "upstream_2hop_DFFR_count",
+    "upstream_2hop_DFFS_count",
+    "upstream_2hop_INV_count",
+    "upstream_2hop_MUX2_count",
+    "upstream_2hop_NAND2_count",
+    "upstream_2hop_NAND3_count",
+    "upstream_2hop_NAND4_count",
+    "upstream_2hop_NOR2_count",
+    "upstream_2hop_NOR3_count",
+    "upstream_2hop_NOR4_count",
+    "upstream_2hop_OAI211_count",
+    "upstream_2hop_OAI21_count",
+    "upstream_2hop_OAI221_count",
+    "upstream_2hop_OAI222_count",
+    "upstream_2hop_OAI22_count",
+    "upstream_2hop_OAI33_count",
+    "upstream_2hop_OR2_count",
+    "upstream_2hop_OR3_count",
+    "upstream_2hop_OR4_count",
+    "upstream_2hop_XNOR2_count",
+    "upstream_2hop_XOR2_count",
+    "upstream_data_fanout_max",
+    "upstream_total_fanout_max",
+    "endpoint_clock",
+    "clock_period_ns",
+    "configured_input_delay_ns",
+    "endpoint_output_delay_ns",
+    "slack_ns"
+  ],
+  "scope": "Repaired typical-corner ideal-clock placement-RC benchmark; constraints/profile metadata are assumptions, slack is target only.",
+  "profile": "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl",
+  "profile_sha256": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a"
+}

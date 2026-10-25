@@ -1,0 +1,26 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "aggregates": {
+    "all_13_exploratory": {
+      "designs": 13,
+      "endpoints": 19686,
+      "macro_mae_ns": 1.9276879446735398,
+      "pooled_mae_ns": 9.95261065822615,
+      "pooled_rmse_ns": 12.128881973066083,
+      "actual_violations": 0,
+      "violation_recall": null,
+      "false_alarms": 0
+    },
+    "excluding_gcd_jpeg_development": {
+      "designs": 11,
+      "endpoints": 15230,
+      "macro_mae_ns": 1.7215089794190936,
+      "pooled_mae_ns": 11.137126438048588,
+      "pooled_rmse_ns": 13.409541193882696,
+      "actual_violations": 0,
+      "violation_recall": null,
+      "false_alarms": 0
+    }
+  },
+  "interpretation": "Exploratory whole-design holdouts, training-only encoding. Original v3 uses different netlists, constraints and labels; error differences do not isolate model improvement. Null recall means no actual violations, not perfect detection. No end-to-end STA speedup established."
+}

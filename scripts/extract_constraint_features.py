@@ -53,9 +53,9 @@ def configuration(name):
     return {clock: period}, {clock: ["*"]}, delay, delay
 
 
-def extract_constraints(folder):
+def extract_constraints(folder, netlist=None):
     clocks, output_groups, input_delay, output_delay = configuration(folder.name)
-    netlist = folder / "netlist.v"
+    netlist = Path(netlist) if netlist is not None else folder / "netlist.v"
     text = netlist.read_text()
     cells = {cell["name"]: cell for cell in parse_cells(text)}
     graph = build_endpoint_graph(str(netlist))
@@ -63,6 +63,30 @@ def extract_constraints(folder):
     uf = UnionFind()
     for left, right in parse_aliases(text):
         uf.union(left, right)
+
+    # Clock ports can reach CK through inserted non-inverting buffers.
+    buffer_inputs = {}
+    for cell in cells.values():
+        if cell['type'].split('_X')[0] in {'BUF', 'CLKBUF'}:
+            output = cell['pins'].get('Z')
+            source = cell['pins'].get('A')
+            if output is not None and source is not None:
+                net = uf.find(output)
+                if net in buffer_inputs:
+                    raise ValueError(f"Multiple clock-buffer drivers: {net}")
+                buffer_inputs[net] = uf.find(source)
+
+    def clock_origin(net):
+        if net is None:
+            return None
+        net = uf.find(net)
+        visited = set()
+        while net in buffer_inputs:
+            if net in visited:
+                raise ValueError('Clock-buffer cycle')
+            visited.add(net)
+            net = buffer_inputs[net]
+        return net
 
     rows = []
     for node, attributes in sorted(graph.nodes(data=True)):
@@ -79,7 +103,7 @@ def extract_constraints(folder):
             matches = [
                 clock for clock in clocks
                 if clock_net is not None
-                and uf.find(clock_net) == uf.find(clock)
+                and clock_origin(clock_net) == uf.find(clock)
             ]
         else:
             continue
