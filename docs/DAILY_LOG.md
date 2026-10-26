@@ -291,3 +291,14 @@ False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
 - Step 6 experimental baseline work is complete; documentation/code review
   and commit/push remain. Accuracy limitations remain open.
   GNN training has not started.
+
+## 2026-10-26 — Residual baseline and exploratory ablations
+
+- Retained the residual XGBoost baseline; no netlists or STA labels were changed by these experiments.
+- ETHMAC baseline: MAE 0.1313 ns, p95 absolute error 0.8472 ns, maximum absolute error 1.0759 ns.
+- Removing endpoint cell_type gave MAE 0.1339 ns, p95 0.8457 ns, maximum 0.9487 ns; no material overall improvement.
+- Removing the known output-delay offset from the target reduced ETHMAC Wishbone output MAE from 0.6430 to 0.0328 ns and transmit output MAE from 0.6815 to 0.0729 ns.
+- The output-offset experiment worsened overall ETHMAC MAE to 0.1342 ns while improving RMSE from 0.2735 to 0.2692 ns; register performance was mixed.
+- Saved both exploratory variants without selecting models separately for individual held-out designs.
+- Deferred the proposed separate register/output training experiment and chose to proceed toward the GNN comparison.
+- Residual baseline results are exploratory, with remaining tail errors and no violation-detection evidence from the all-positive repaired labels.

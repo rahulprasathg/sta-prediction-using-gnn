@@ -332,3 +332,19 @@ False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
 - Step 6 experimental baseline work is complete; documentation/code review
   and commit/push remain. Accuracy limitations remain open.
   GNN training has not started.
+
+## 2026-10-26 — Residual XGBoost baseline selected
+
+- Selected `results/xgboost_residual_v1/` as the baseline for the forthcoming GNN comparison.
+- Target: clock_period_ns - slack_ns; reconstruct predicted slack using the known endpoint clock period. This residual is not physical path delay.
+- Used whole-design holdouts, training-only preprocessing, and local CUDA training.
+- Repaired dataset SHA-256: `7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c`.
+- JPEG MAE: 0.2201 ns; ETHMAC: 0.1313 ns; FIFO: 0.0825 ns.
+- Remaining limitations include ETHMAC maximum error of 1.0759 ns and systematic output slack overestimation.
+- Preserved endpoint-cell-type removal and output-delay-offset experiments separately. Neither replaces the selected baseline.
+- Separate register/output models were proposed but not validated; that experiment is deferred.
+- Results remain exploratory because inspected holdout results informed development. They are not an untouched final test.
+- Repaired labels contain no timing violations, so violation-detection recall is unassessed.
+- Residual-model inference timing has not yet been benchmarked. No end-to-end STA speedup is established.
+- STA scope remains typical-corner, ideal-clock, placement-RC analysis under documented formal corresponding-state/reset assumptions; this is not physical signoff.
+- Next: prepare the GNN using the same accepted dataset and a documented comparison protocol.
