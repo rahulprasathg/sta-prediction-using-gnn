@@ -1,0 +1,87 @@
+Test=s344; seed=43; training endpoints=19660; GPU=NVIDIA GeForce RTX 4050 Laptop GPU
+Epoch   1/200: training RMSE=1.017025 ns
+Epoch  20/200: training RMSE=0.378634 ns
+Epoch  40/200: training RMSE=0.244472 ns
+Epoch  60/200: training RMSE=0.204849 ns
+Epoch  80/200: training RMSE=0.181721 ns
+Epoch 100/200: training RMSE=0.157660 ns
+Epoch 120/200: training RMSE=0.132862 ns
+Epoch 140/200: training RMSE=0.112272 ns
+Epoch 160/200: training RMSE=0.097400 ns
+Epoch 180/200: training RMSE=0.086394 ns
+Epoch 200/200: training RMSE=0.077620 ns
+{
+  "test_design": "s344",
+  "seed": 43,
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "train_endpoints": 19660,
+  "test_endpoints": 26,
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "target": "clock_period_ns - slack_ns",
+  "prediction_reconstruction": "slack_ns = clock_period_ns - model_output",
+  "architecture": {
+    "input_dim": 108,
+    "constraint_dim": 3,
+    "hidden_dim": 64,
+    "num_layers": 3
+  },
+  "optimizer": {
+    "name": "Adam",
+    "learning_rate": 0.001
+  },
+  "epochs": 200,
+  "updates_per_epoch": 1,
+  "weighting": "equal weight per labeled endpoint",
+  "early_stopping": false,
+  "prediction_clipping": false,
+  "fit_seconds": 22.59271676199978,
+  "fit_timing_scope": "training loop including graph transfers and gradient checks; excludes loading, preprocessing, and evaluation",
+  "peak_training_allocated_gpu_mib": 204.115234375,
+  "training_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "parameter_count": 36161,
+  "gnn": {
+    "mae_ns": 0.08078110894790064,
+    "rmse_ns": 0.09454986449470557,
+    "p95_absolute_error_ns": 0.15117016005516049,
+    "max_absolute_error_ns": 0.17692940902709964,
+    "mean_signed_error_ns": -0.057203410240320045
+  },
+  "xgboost_residual": {
+    "mae_ns": 0.1319901519005115,
+    "rmse_ns": 0.1677147540561348,
+    "p95_absolute_error_ns": 0.35789051210880274,
+    "max_absolute_error_ns": 0.39718993091583243,
+    "mean_signed_error_ns": -0.11445920560910149
+  },
+  "saved_weight_prediction_check": "passed",
+  "versions": {
+    "torch": "2.9.1+cu128",
+    "torch_geometric": "2.8.1",
+    "cuda": "12.8",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1"
+  },
+  "determinism": "seeds fixed; TF32 disabled; deterministic algorithms not enforced",
+  "source_hashes": {
+    "gnn_model.py": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+    "gnn_data.py": "a9056264522576fb270412e6dcc44909dcfabcdbe619843585a579cb333bb600",
+    "train_gnn.py": "bda7a0c139375d583ce15f0ea61542d7a67192c8be360540fc461143a98322b9"
+  },
+  "graph_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+  "protocol_sha256": "2f39a3c4ded408be598996e8c6ec74ba1bb9e3f939c9c8dbd9bf2aed005488e1",
+  "scope": "Exploratory whole-design holdout; violation recall unassessed"
+}
+Saved: /home/rahul/fyp/results/gnn_repaired_v1/seed_43/s344

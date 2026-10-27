@@ -1,0 +1,76 @@
+{
+  "test_design": "aes",
+  "seed": 42,
+  "train_designs": [
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "train_endpoints": 18995,
+  "test_endpoints": 691,
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "target": "clock_period_ns - slack_ns",
+  "prediction_reconstruction": "slack_ns = clock_period_ns - model_output",
+  "architecture": {
+    "input_dim": 106,
+    "constraint_dim": 3,
+    "hidden_dim": 64,
+    "num_layers": 3
+  },
+  "optimizer": {
+    "name": "Adam",
+    "learning_rate": 0.001
+  },
+  "epochs": 200,
+  "updates_per_epoch": 1,
+  "weighting": "equal weight per labeled endpoint",
+  "early_stopping": false,
+  "prediction_clipping": false,
+  "fit_seconds": null,
+  "peak_training_allocated_gpu_mib": null,
+  "training_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "parameter_count": 36033,
+  "gnn": {
+    "mae_ns": 0.12864159652348361,
+    "rmse_ns": 0.1552517316223915,
+    "p95_absolute_error_ns": 0.2771249157428741,
+    "max_absolute_error_ns": 0.5494238618850708,
+    "mean_signed_error_ns": -0.09508634604924665
+  },
+  "xgboost_residual": {
+    "mae_ns": 0.08621119966713978,
+    "rmse_ns": 0.10474618443850753,
+    "p95_absolute_error_ns": 0.20751396665573124,
+    "max_absolute_error_ns": 0.33911046638488773,
+    "mean_signed_error_ns": 0.03131496354860786
+  },
+  "saved_weight_prediction_check": "passed during recovery",
+  "recovery": {
+    "reason": "Original report failed because protocol_sha256 was undefined",
+    "timing_note": "Original fit time and peak training memory unavailable",
+    "configuration_source": "Training script and recorded run command",
+    "protocol_sha256": "2f39a3c4ded408be598996e8c6ec74ba1bb9e3f939c9c8dbd9bf2aed005488e1",
+    "graph_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+    "source_hashes_at_recovery": {
+      "gnn_model.py": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+      "gnn_data.py": "a9056264522576fb270412e6dcc44909dcfabcdbe619843585a579cb333bb600",
+      "train_gnn.py": "bda7a0c139375d583ce15f0ea61542d7a67192c8be360540fc461143a98322b9"
+    },
+    "artifact_hashes": {
+      "model.pt": "53f4b061308bf6c2d6d569687082031b9d32118e120f257d63cfe771c9533d53",
+      "preprocessing.joblib": "a47d89a645e499ec726995ba744388ad429af39401c4833200031e4b3cf04f92",
+      "predictions.csv": "3df7c36aef2e51c23f9b91a60dc1885b86df584b1b7d31e054450cfe95c031db",
+      "training_history.csv": "4195ce064cf20f8fe26b707b6f18e273f98522828edc9cd1545593f9885c8757"
+    }
+  },
+  "scope": "Exploratory whole-design holdout; violation recall unassessed"
+}

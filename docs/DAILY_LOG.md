@@ -302,3 +302,70 @@ False alarms are recorded in results/xgboost_v3/comparison_v2_v3.csv.
 - Saved both exploratory variants without selecting models separately for individual held-out designs.
 - Deferred the proposed separate register/output training experiment and chose to proceed toward the GNN comparison.
 - Residual baseline results are exploratory, with remaining tail errors and no violation-detection evidence from the all-positive repaired labels.
+
+## 2026-10-27 — Repaired GNN comparison completed
+
+### Dataset and protocol
+- Prepared 13 repaired graphs with all 19,686 validated endpoint targets.
+- Verified dataset hashes, endpoint identities, feature consistency,
+  data-edge connectivity and combinational acyclicity after register cuts.
+- Trained directed GraphSAGE with three layers of width 64.
+- Register messages use initial structural embeddings to prevent received
+  input-cone embeddings from propagating through launch registers.
+- GPU tests verified register-boundary behavior and finite gradients.
+- Predicted clock_period_ns - slack_ns and reconstructed endpoint slack.
+- Completed 13 whole-design holdouts for each of seeds 42, 43 and 44:
+  39 runs, each with 200 epochs and equal endpoint weighting.
+- Encoding and scaling were fitted only on training designs.
+- Used the local RTX 4050 with PyTorch 2.9.1+cu128 and PyG 2.8.1.
+- All saved-model prediction checks passed. All 39 prediction files
+  matched the repaired endpoint labels.
+
+### Accuracy
+GNN values below are mean +/- sample standard deviation across three seeds.
+
+| Metric | GNN (ns) | Residual XGBoost (ns) |
+|--------|----------|----------------------|
+| Macro MAE | 0.193831 +/- 0.023491 | 0.134805 |
+| Pooled MAE | 0.375447 +/- 0.143253 | 0.151010 |
+| Pooled RMSE | 0.443860 +/- 0.163484 | 0.255179 |
+
+- Residual XGBoost remains the stronger overall model.
+- GNN achieved lower mean MAE on s344 and s510 only.
+- ETHMAC GNN MAE varied substantially across seeds:
+  mean 0.473048 ns, sample SD 0.267158 ns.
+- The XGBoost comparison reuses the same fixed baseline for every GNN seed;
+  those repeated baseline rows are not independent training runs.
+- No best-seed selection was used.
+- Results remain exploratory because earlier holdout inspection informed
+  development. Repaired labels contain no violations, so violation recall
+  remains unassessed.
+
+### Inference benchmark
+- Benchmarked 13 residual XGBoost models and all 39 GNN models:
+  five warm-ups and 30 measured repetitions per model.
+- Every measured prediction matched its saved result within tolerance.
+- Timings include preprocessing, input packing, device transfers,
+  prediction returned to host and residual-to-slack reconstruction.
+- File reading, model loading, netlist feature extraction and data-edge
+  extraction are excluded.
+- XGBoost was faster on AES, dynamic_node, ETHMAC, FIFO and JPEG.
+  GNN was faster on the other eight designs in this benchmark run.
+- Preprocessing and graph packing contributed substantially to GNN latency.
+- Measurements used a fixed execution order in one benchmark session;
+  small timing differences should not be treated as universal speed rankings.
+- No model-only latency or end-to-end OpenSTA speedup is established.
+
+### Artifacts and limitations
+- Inputs: data/gnn_repaired_v1/.
+- Models and predictions: results/gnn_repaired_v1/seed_{42,43,44}/.
+- Accuracy and timing tables: results/gnn_repaired_v1/comparison/.
+- Protocol: docs/GNN_COMPARISON_PROTOCOL.md.
+- Seed-42 GCD and AES reports were recovered after report-writing errors.
+  Saved predictions were reproduced from their checkpoints; original
+  training time and peak training memory remain unavailable.
+- Seeds were fixed, but deterministic CUDA algorithms were not enforced.
+- Existing typical-corner, ideal-clock, placement-RC and formal
+  corresponding-state/reset assumptions remain unchanged.
+- pip check passed. Final artifact review, environment snapshot,
+  commit and push remain pending.
