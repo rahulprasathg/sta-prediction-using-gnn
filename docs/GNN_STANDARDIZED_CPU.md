@@ -1,6 +1,6 @@
-# Training-only target standardization: CPU experiment
+﻿# Training-only target standardization: CPU experiment
 
-Status: 39-run evaluation in progress (13 designs x seeds 42, 43, 44).
+Status: all 39 runs completed. See GNN_CPU_PROGRESS.md for final results.
 No candidate replaces the original baseline until all folds are reviewed.
 
 The fixed change is to standardize `clock_period_ns - slack_ns` using the
