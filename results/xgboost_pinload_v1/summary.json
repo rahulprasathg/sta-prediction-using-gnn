@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "endpoints": 19686,
+    "within_100ps_pct": 64.6855633445088,
+    "mae_ns": 0.12245912568360144,
+    "rmse_ns": 0.22836801200465182,
+    "macro_mae_ns": 0.12528823699359218
+  },
+  "pinload": {
+    "endpoints": 19686,
+    "within_100ps_pct": 59.20959057198009,
+    "mae_ns": 0.14675447817980183,
+    "rmse_ns": 0.24502269090952664,
+    "macro_mae_ns": 0.13582989873196316
+  },
+  "paired_hits": {
+    "gained": 1126,
+    "lost": 2204
+  },
+  "audit": "all 26 checkpoints replayed; all endpoint labels aligned; CUDA verified; single fixed ablation"
+}
