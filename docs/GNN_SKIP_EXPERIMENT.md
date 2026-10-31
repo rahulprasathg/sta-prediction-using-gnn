@@ -1,6 +1,6 @@
 # Endpoint feature skip experiment
 
-Status: full 39-run CPU evaluation started; no overall improvement claim yet.
+Status: all 39 runs complete. See GNN_SKIP_RESULTS.md for final comparisons.
 
 Hypothesis: concatenate the original projected endpoint embedding with its
 final GraphSAGE embedding and constraint features at the prediction head,
