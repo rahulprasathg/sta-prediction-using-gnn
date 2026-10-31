@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "rationale": "Reduce seed variability by averaging all seeds; fixed equal weights before evaluation.",
+  "scope": "Exploratory previously inspected holdouts; ensemble of three GNNs, not a single model."
+}

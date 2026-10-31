@@ -1,0 +1,9 @@
+{
+  "previous_accuracy_percent": 29.00707778793728,
+  "new_accuracy_percent": 20.029462562226964,
+  "accuracy_percentage_point_change": -8.977615225710316,
+  "accuracy_relative_percent_change": -30.949740236997247,
+  "previous_mae_ns": 0.2219950027225547,
+  "new_mae_ns": 0.21080865227085177,
+  "mae_reduction_percent": 5.039010029285851
+}
