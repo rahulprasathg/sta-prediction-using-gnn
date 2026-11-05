@@ -1,0 +1,20 @@
+{
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "excluded": [
+    "jpeg",
+    "s344"
+  ],
+  "reused_baseline_sha256": "0a06d43f577ece2154939de07e100622e16bd50728c16912d1d801b6355966ec"
+}

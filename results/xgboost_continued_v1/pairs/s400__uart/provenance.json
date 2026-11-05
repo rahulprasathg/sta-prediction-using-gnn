@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/s400__uart/model.ubj",
+  "source_sha256": "81f97de6d3b17da1db7a866f3e74d6bf9208039ae3eec654334e0f2bd45f6e20",
+  "excluded": [
+    "s400",
+    "uart"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s510",
+    "spi"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

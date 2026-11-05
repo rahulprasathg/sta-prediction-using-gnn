@@ -1,0 +1,20 @@
+[
+  {
+    "design": "s298",
+    "model": "baseline",
+    "endpoints": 20,
+    "within_100ps_pct": 60.0,
+    "mae_ns": 0.10108409922122949,
+    "rmse_ns": 0.1529191445153571,
+    "fit_and_replay_seconds": 0.7490393460000178
+  },
+  {
+    "design": "s298",
+    "model": "pinload",
+    "endpoints": 20,
+    "within_100ps_pct": 55.00000000000001,
+    "mae_ns": 0.12553299295902245,
+    "rmse_ns": 0.1817389578823583,
+    "fit_and_replay_seconds": 0.8513007829999992
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "aes_previous": {
+    "endpoints": 691,
+    "within_100ps_pct": 40.08683068017366,
+    "mae_ns": 0.1329449224360255,
+    "rmse_ns": 0.15171066859470964
+  },
+  "aes_candidate": {
+    "endpoints": 691,
+    "within_100ps_pct": 60.202604920405214,
+    "mae_ns": 0.07340645452642924,
+    "rmse_ns": 0.09564553276996486
+  },
+  "aes_previous_hits": 277,
+  "aes_candidate_hits": 416,
+  "net_correct_endpoints": 139,
+  "overall_previous": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.00629889261404,
+    "mae_ns": 0.12227449383154824,
+    "rmse_ns": 0.22810391678712205
+  },
+  "overall_candidate": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.71238443563954,
+    "mae_ns": 0.12018462888562062,
+    "rmse_ns": 0.22703438705685947
+  },
+  "overall_retained": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.71238443563954,
+    "mae_ns": 0.12018462888562062,
+    "rmse_ns": 0.22703438705685947
+  },
+  "selected": true,
+  "all_other_design_predictions_unchanged": true,
+  "evaluation": "AES excluded from training; unchanged 19,686-endpoint comparison.",
+  "scope": "Exploratory per-design model selection after inspecting held-out test results. Not a learned selector or validated unseen-circuit accuracy. Each model excludes its evaluated design from fitting. Original single-model baseline is reported separately."
+}

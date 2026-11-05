@@ -1,0 +1,93 @@
+{
+  "aes": {
+    "mapped_sinks": 29977,
+    "cell_arcs": 98654,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/constraint.sdc",
+    "sdc_sha256": "0bd9b0115a763942b2a0ef2ebfa049310d86a015399bd3b2574c03a3e95e064f"
+  },
+  "dynamic_node": {
+    "mapped_sinks": 25429,
+    "cell_arcs": 107272,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/constraint.sdc",
+    "sdc_sha256": "1447308fcccd37d822d9c9b0470fd94eb73d25f7906457891dce924312f0b5af"
+  },
+  "ethmac": {
+    "mapped_sinks": 85619,
+    "cell_arcs": 323344,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/constraint.sdc",
+    "sdc_sha256": "d7db3ff133836379ce1fa13708231596e36d356712fccd28cc5c78c9b1403689"
+  },
+  "fifo": {
+    "mapped_sinks": 8888,
+    "cell_arcs": 32612,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/constraint.sdc",
+    "sdc_sha256": "02f48917e37bf8b077cabbc633fa9233bd97acbcf2ec1a772cc9ffa0e234953c"
+  },
+  "gcd": {
+    "mapped_sinks": 605,
+    "cell_arcs": 2188,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/designs/gcd/constraint.sdc",
+    "sdc_sha256": "09c61f18bee3e4493f73872930db7b7154562725211c1f13991f341ae522bc19"
+  },
+  "jpeg": {
+    "mapped_sinks": 142915,
+    "cell_arcs": 449750,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/constraint.sdc",
+    "sdc_sha256": "48ee9036515ebe7aa8ac370e20001f01542ef7772b08dcd048d1a01dc8c84a7b"
+  },
+  "s298": {
+    "mapped_sinks": 207,
+    "cell_arcs": 526,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/constraint.sdc",
+    "sdc_sha256": "65417d17b8dd29ec222cff8cf958b8727a9242ff8bb1d698a02f3ebc953b4f66"
+  },
+  "s344": {
+    "mapped_sinks": 232,
+    "cell_arcs": 604,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/constraint.sdc",
+    "sdc_sha256": "7fce4b4efb4e7fc45d16dfb1bd6309fa9ef29a0aae6aef5c97d3bc2015bda299"
+  },
+  "s386": {
+    "mapped_sinks": 266,
+    "cell_arcs": 808,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/constraint.sdc",
+    "sdc_sha256": "6060426ef858a35fd24bcd8d2b875e197ee1fb3d296e4fb953953cac20a2f791"
+  },
+  "s400": {
+    "mapped_sinks": 286,
+    "cell_arcs": 756,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/constraint.sdc",
+    "sdc_sha256": "69f83c9bdfad0c03e52850acc78131d4c283b741b386b8a55feab533970d9ebc"
+  },
+  "s510": {
+    "mapped_sinks": 421,
+    "cell_arcs": 1422,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/constraint.sdc",
+    "sdc_sha256": "9f1e63599440656f4a102d7cfbde1460be3302587f64026db07350b2bb550f1f"
+  },
+  "spi": {
+    "mapped_sinks": 223,
+    "cell_arcs": 662,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/constraint.sdc",
+    "sdc_sha256": "19b49ec9dfb2727dbec608a2a01a6f7a6beab4ed42c0c09f4b2bfe299d4a3089"
+  },
+  "uart": {
+    "mapped_sinks": 1129,
+    "cell_arcs": 3844,
+    "unreachable_endpoints": 0,
+    "sdc": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/constraint.sdc",
+    "sdc_sha256": "895a9910b8bb27a32fe4bbfc0e3270f4965e51d28a998b0108c6b95c28d4a920"
+  }
+}

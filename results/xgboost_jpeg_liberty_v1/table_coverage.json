@@ -1,0 +1,54 @@
+{
+  "aes": {
+    "cells": 11474,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "dynamic_node": {
+    "cells": 10579,
+    "cells_outside_at_least_one_table_load_range": 2
+  },
+  "ethmac": {
+    "cells": 37460,
+    "cells_outside_at_least_one_table_load_range": 1
+  },
+  "fifo": {
+    "cells": 3838,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "gcd": {
+    "cells": 250,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "jpeg": {
+    "cells": 62297,
+    "cells_outside_at_least_one_table_load_range": 3
+  },
+  "s298": {
+    "cells": 93,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "s344": {
+    "cells": 106,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "s386": {
+    "cells": 105,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "s400": {
+    "cells": 129,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "s510": {
+    "cells": 162,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "spi": {
+    "cells": 105,
+    "cells_outside_at_least_one_table_load_range": 0
+  },
+  "uart": {
+    "cells": 503,
+    "cells_outside_at_least_one_table_load_range": 0
+  }
+}

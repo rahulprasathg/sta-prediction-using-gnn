@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "n": 19592,
+    "within_100ps_pct": 61.673131890567575,
+    "mae_ns": 0.13778744412529895,
+    "macro_within_100ps_pct": 39.91824440825976
+  },
+  "physical": {
+    "n": 19592,
+    "within_100ps_pct": 65.74622294814209,
+    "mae_ns": 0.13403947740642586,
+    "macro_within_100ps_pct": 49.69028813182704
+  },
+  "gate_passed": true,
+  "validation_fold_deltas_pp": [
+    1.62366548042705,
+    5.042741182386322,
+    1.957446808510646
+  ],
+  "full_evaluation_started": false,
+  "checks": "preprocessing isolation, train sample count, split disjointness, CUDA and six checkpoint replays passed"
+}

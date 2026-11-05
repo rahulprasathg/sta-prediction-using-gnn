@@ -1,0 +1,12 @@
+{
+  "chosen_bins": 1,
+  "validation_counts": {
+    "1": 12415,
+    "4": 10886
+  },
+  "jpeg_before_hits": 2481,
+  "jpeg_after_hits": 2481,
+  "jpeg_after_pct": 56.3479445832387,
+  "overall_candidate_pct": 69.69927867520065,
+  "accepted": false
+}

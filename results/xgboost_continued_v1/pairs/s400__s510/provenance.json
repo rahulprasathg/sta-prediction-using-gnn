@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/s400__s510/model.ubj",
+  "source_sha256": "188d36df9d2df669624d5ae5c3b7cf98d2fb5775c4fef6542ca2c667329ea55b",
+  "excluded": [
+    "s400",
+    "s510"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

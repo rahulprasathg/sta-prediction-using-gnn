@@ -1,0 +1,20 @@
+[
+  {
+    "design": "uart",
+    "model": "baseline",
+    "endpoints": 94,
+    "within_100ps_pct": 91.48936170212765,
+    "mae_ns": 0.06357270876093114,
+    "rmse_ns": 0.07507361786719417,
+    "fit_and_replay_seconds": 0.6993911769999954
+  },
+  {
+    "design": "uart",
+    "model": "pinload",
+    "endpoints": 94,
+    "within_100ps_pct": 53.191489361702125,
+    "mae_ns": 0.08675201821834483,
+    "rmse_ns": 0.10523011775548276,
+    "fit_and_replay_seconds": 0.6986501499999918
+  }
+]

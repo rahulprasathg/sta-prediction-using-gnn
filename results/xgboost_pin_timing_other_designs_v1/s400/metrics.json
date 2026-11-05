@@ -1,0 +1,26 @@
+{
+  "design": "s400",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 27,
+  "candidate_hits": 27,
+  "retained_hits": 27,
+  "endpoints": 27,
+  "before_pct": 100.0,
+  "candidate_pct": 100.0,
+  "retained_pct": 100.0,
+  "accepted": false,
+  "checkpoint_replay": "passed"
+}

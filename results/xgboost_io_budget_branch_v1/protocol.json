@@ -1,0 +1,34 @@
+{
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_jobs": 4,
+    "random_state": 42,
+    "objective": "reg:squarederror"
+  },
+  "features_sha256": "5d1669b5e3530b97e1d1cae84aeb77125164808c6186aa44a3001dde85ba8f5d",
+  "source_sha256": "e7c3c24a6eb1dc0c40fea3491eeabe4de8d5c5a42a9f2cd0ea04dc520113399b",
+  "base_hashes": {
+    "aes": "354bf2c4a36a11c9d2e97196e9d97cb436279ee96e3d2e2471308b98d4d351aa",
+    "dynamic_node": "2967f9ea7fcdfdf491f7117888abd526f976a3b616d9a13932387452fbe65db3",
+    "ethmac": "8b8c9d6c733d3d44b157f134a08941878fa9e2d82d5985a56f854b81a7585708",
+    "fifo": "4974f564c09e9f14200abe26d464a239073c3fba5fd899675f847c8019de2456",
+    "gcd": "77220d2a58370ff17e5148a088847ba71dc51d5d4dd75c1b207ee1cacadd2b58",
+    "jpeg": "012fe2d7d259ccaba87ae2c11c464fe7103aaf1bcacf6a2fde7240328a28a09a",
+    "s298": "4ea3549094a4374abfef56ad2ddfff9ce1718250d60f18042ae57e3427590bd9",
+    "s344": "f18f9e1da2d5cfc0bae90b0adabcf825fe09cca964dfbdac452b1050ecfd3a55",
+    "s386": "f3321f12dc864d8a37870bbb82824d563cacf19b1d26fc08d8b20e475e0ed276",
+    "s400": "90344dce09735987c63d8d4cff99ad9790023391d9cd09bb274ce4102ccb9817",
+    "s510": "a60cb50d361607c5c80811b7948be8d2d62669f1415a0b3ad159cf95ea113fd7",
+    "spi": "03f272881abc8fdeae05d8ac1c46c2864adc353d66a9669029d2956fb2e293f7",
+    "uart": "84b114c58f08dada0fa18104c7320bbe0e02be274d934b3eed492211cab5ba4b"
+  },
+  "branch": "Only endpoints with clock-compatible input reachability OR a nonzero output budget. Others retain frozen baseline exactly.",
+  "target": "clock_period - slack - output_delay - input_reachable*configured_input_delay",
+  "mixed_paths": "Budget centering is an algebraic reference. Remaining target may be negative; do not interpret as true physical delay or clip it. No STA launch type is an input.",
+  "settings": "One fixed 13-fold comparison; no tuning or early stopping. Original training-only preprocessing; branch uses eligible training endpoints with equal weight.",
+  "scope": "Exploratory previously inspected designs, not new-circuit evidence. No labels/report columns in reachability inputs."
+}

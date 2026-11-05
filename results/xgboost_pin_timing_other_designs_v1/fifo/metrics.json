@@ -1,0 +1,26 @@
+{
+  "design": "fifo",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 700,
+  "candidate_hits": 1094,
+  "retained_hits": 1094,
+  "endpoints": 1094,
+  "before_pct": 63.98537477148081,
+  "candidate_pct": 100.0,
+  "retained_pct": 100.0,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

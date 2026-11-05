@@ -1,0 +1,157 @@
+{
+  "test_design": "jpeg",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_jobs": 4,
+    "random_state": 42,
+    "objective": "reg:squarederror"
+  },
+  "feature_names": [
+    "liberty_path_delay_ns",
+    "liberty_rc_path_delay_ns",
+    "liberty_cone_max_cell_delay_ns",
+    "liberty_driver_delay_ns"
+  ],
+  "fixed_slew_ns": 0.02,
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "sources": {
+    "sources": {
+      "aes": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.spef",
+        "spef_sha256": "bb4e6410c7f5d0a2cd34faa7cab621b1d730a350610c8768f26b41133402803a",
+        "netlist_sha256": "c937187b169a1350fefcbba6f4428bcc4b55f8358ce36f9de1854b4780ffe366"
+      },
+      "dynamic_node": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef",
+        "spef_sha256": "13646136a8c7ed6b2922c6ebc40ad3fbd7982a4a1520d80774fd28a99f14605e",
+        "netlist_sha256": "096aec0edb4b2bcb9a4678889d04ed126032740908fafafb8751f7bd07c27f08"
+      },
+      "ethmac": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/post_repair.spef",
+        "spef_sha256": "804ec81cf353d37e8fd2b957ee7225423e703636d6e3ac0f9744360626fbb2ac",
+        "netlist_sha256": "234645adeed119618c31d0b4bc9a931cb11366ed4aafb4f7757189a0ea9fb0d7"
+      },
+      "fifo": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/post_repair.spef",
+        "spef_sha256": "d218d308dc373a3db877b7f4525ceb597ea426e236f066237d8a22355c6d7116",
+        "netlist_sha256": "3b61f0dee526207041da439073825ded42e00c0e6c8b8d20b67f3fc7bb587f4c"
+      },
+      "gcd": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/gcd/post_repair.spef",
+        "spef_sha256": "ce75f7ef1f626086a3d25fa839f33be65052d37299dec2718998b7050f099d62",
+        "netlist_sha256": "ccd20ac6e280a2c782722ed295775c296c764f55d44fca08c6056441a20ed7d8"
+      },
+      "jpeg": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/post_repair.spef",
+        "spef_sha256": "d7f8858a2dbfeccd4de9e27b3c799dc8ff9d665da8a0411543e25670af902032",
+        "netlist_sha256": "dae5aab8da8ec26e2f75a350223a2d5f3c638c86920b023f98a3a04fc8a1609a"
+      },
+      "s298": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/post_repair.spef",
+        "spef_sha256": "4deba7eadaaf9d7dad245c22549a2dea66cf3b01c5f87f85992066519392af92",
+        "netlist_sha256": "59d15a7fe318e5526b30bee27c01f0320149bc53bd672b3b9469d93eb148f854"
+      },
+      "s344": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/post_repair.spef",
+        "spef_sha256": "a2129a95135f79b5327b25a4a2e14e17155db7debb9e5700aa240e1a5c9fee9a",
+        "netlist_sha256": "9e0a7c14f91d109a8fa0f262a7ddaf2766a13c3f19748b5eeabbbeb08eaec5ed"
+      },
+      "s386": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/post_repair.spef",
+        "spef_sha256": "4921ee24ef2f1286f1220553f896ce9fb8cdd00c7843d3a8812d3a7baa205368",
+        "netlist_sha256": "77a7a03580a9d3c63455b6e8c1c7a690015fbf4207b641e9a01250fdfd265c1c"
+      },
+      "s400": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/post_repair.spef",
+        "spef_sha256": "a866201a65943086e6339e2c3afb320fd01d53f11574a8473e9f7074970f1dbd",
+        "netlist_sha256": "acb91b9a42ddab51908a0834599880e064b9c2584d5362cbcf575c947ee828dd"
+      },
+      "s510": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/post_repair.spef",
+        "spef_sha256": "82b8917beac311ad5c93d5cc061b8f0fe0d47cdda1f860a06faef841a62d27e0",
+        "netlist_sha256": "2d186c2b311edb8f94fb477c8f43bb209509f51d62f4c801d8fc091a0e0c21cf"
+      },
+      "spi": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/post_repair.spef",
+        "spef_sha256": "73af084064bc9ed54cf2abbc8a6553f9be769b81c7e35049659a99d63f6cacce",
+        "netlist_sha256": "8f031baf5342a3d159c3b76831ffabbe573cbc5f509cd1b61f3318151fbcec16"
+      },
+      "uart": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/post_repair.spef",
+        "spef_sha256": "03b6ea06c1629abe9fb5fd27e675e2265aa721745c05d916560739b57ca14e98",
+        "netlist_sha256": "5368e87174fae5339fbddd1b39a4037fb05fc8d88df3adf621685f88304c6eb0"
+      }
+    },
+    "liberty_sha256": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+    "extractor_sha256": "15ff53fda0d1c4b5e6d86fa1a6352c2a852be3b729d3c61fe6f550a923abe313",
+    "feature_names": [
+      "driver_total_load_ff",
+      "driver_wire_cap_ff",
+      "driver_wire_resistance_kohm",
+      "path_total_load_per_drive_sum",
+      "path_log_total_load_per_drive_sum",
+      "path_wire_rc_sum_ns",
+      "cone_wire_cap_max_ff",
+      "cone_wire_rc_max_ns"
+    ],
+    "limitation": "Requires repaired placement SPEF. Net RC sum is a proxy, not exact path delay. No STA reports or timing labels used as features."
+  },
+  "frozen_controls": {
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/preprocessing.joblib": "d6d66cef10e4b13b2c34b138cb9f5cbfc6fbf9212f1610d2038c988230b430bd",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/predictions.csv": "b499f70c7862339b4cb5b79a6c4ae2912010410c54b4314a7a218bc0e13dbf15",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/model.ubj": "362140cd14bc4471166e2cd60d9743fa01724dfa42476db1e36ea4d4a41bbb26",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/metrics.json": "bce641cd67492f2626a31b289641837054973ebce4a5ee9b34c5a682915dfdb7",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/gcd/preprocessing.joblib": "d6d66cef10e4b13b2c34b138cb9f5cbfc6fbf9212f1610d2038c988230b430bd",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/gcd/predictions.csv": "64bc75063cd38b3966b4f7652f83516b44cbc7b5d1026df9a99c6f578dbf9632",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/gcd/pinload.ubj": "9e6587c6a553f5bc986ad5c94be151aa0cc2d7293f6bc5dee421fa5bd89905a4",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/gcd/baseline.ubj": "77220d2a58370ff17e5148a088847ba71dc51d5d4dd75c1b207ee1cacadd2b58",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/gcd/metrics.json": "8f400c3de9053d3528ac7ade4865a8e180b5b3531739e6809c105db41b55bd22",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/preprocessing.joblib": "bae5a85f7ea31c6ca8bae6ff0efe5c382a70d0195c6f46906e298b73a0220e03",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/predictions.csv": "98f96c30e2a33761d2b71b7576d114a402f6d28634dfe772c0342cfb53d5798a",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/model.ubj": "adc5bb4754132c650a740602892f55e9ae4d9862be0adaecdee2502ea97b9017",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/metrics.json": "c3ec86ab618e7d5054b95d7803e8af5212032274abd9889d7b55826f7af51b22",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/fifo/preprocessing.joblib": "bae5a85f7ea31c6ca8bae6ff0efe5c382a70d0195c6f46906e298b73a0220e03",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/fifo/predictions.csv": "063b256c10fc1997393e1b67611a773d94a4ddf0623a0e801643d9dd1ee8721b",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/fifo/pinload.ubj": "43b9245d56a129374c9205a42eae0f9f3ceba9c18d4f0a818dfae9032a507c39",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/fifo/baseline.ubj": "4974f564c09e9f14200abe26d464a239073c3fba5fd899675f847c8019de2456",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/fifo/metrics.json": "061ed5eded6e5d514063c4c47bfe916b311e729b832020e5379f5dc650fd39aa",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/jpeg/preprocessing.joblib": "a0895076700abc67a50031f2c2f27b3b1d68be977246bc31d7baa8efa4f93ae6",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/jpeg/predictions.csv": "134694793c89d048af72fc1b4dd4d3f0a4d28d9b0042a0a38e7dc66a8f5ab5a8",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/jpeg/model.ubj": "26e7951d9faa858f1a45af40457698c109c9ca10445d9bee8f1a425e6f8c1ea8",
+    "/home/rahul/fyp/results/xgboost_physical_full_v1/jpeg/metrics.json": "b9f06f89f0386d4bc17bc8e1327b5fc673fa55ed23d99127b0d13836ea29b230",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/preprocessing.joblib": "a0895076700abc67a50031f2c2f27b3b1d68be977246bc31d7baa8efa4f93ae6",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/predictions.csv": "4ad1208d6c614cb66f31b745265ee83a8c6dff9970c8e37c06e65cb668d276c0",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/pinload.ubj": "19e95066352e205fd964a8ed5bbbbe4998abc5654e6a1cc5bfa337451a002cdb",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/baseline.ubj": "012fe2d7d259ccaba87ae2c11c464fe7103aaf1bcacf6a2fde7240328a28a09a",
+    "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/metrics.json": "370d24234d00a35b2774ca22435d8098798050bb5e83645d4dfab46747287ba8"
+  },
+  "source_hashes": {
+    "jpeg_liberty_candidate.py": "3e6f411e0ad29fa33befd27682141d1f372d714b81124921404187243120d075",
+    "xgboost_pinload_experiment.py": "7eb90fa09e18c6eaf31a0cd58a382dc41764d05070190b0039fa40d66299ed34",
+    "xgboost_physical_features.py": "15ff53fda0d1c4b5e6d86fa1a6352c2a852be3b729d3c61fe6f550a923abe313",
+    "xgboost_oof_correction.py": "6647702def3273bc98a51fd555d39bdd27b82a94a699790c3362dfeb970e85d8",
+    "gnn_data.py": "8b4f909ed36a78da67eb720c8b819a9e1bfc39cca7306eaf0fe901a54a347a82"
+  },
+  "selection": "One prespecified candidate; no hyperparameter search, early stopping, or JPEG label fitting. No model promotion.",
+  "limitations": "Exploratory repeatedly inspected JPEG holdout. Fixed slew, max over cell arcs/outputs, clipped LUT loads, lumped RC, no polarity or clock-domain propagation; features are proxies, not STA. No timing reports or labels used in feature extraction.",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "xgboost_version": "3.4.1"
+}

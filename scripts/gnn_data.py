@@ -62,11 +62,12 @@ def load_graphs():
     return graphs
 
 
-def fit_preprocessing(graphs, train_designs):
+def fit_preprocessing(graphs, train_designs, expected_design_count=12):
     train_designs = sorted(train_designs)
+    require(1 <= expected_design_count <= 12, "Invalid training-design count")
     require(
-        len(train_designs) == len(set(train_designs)) == 12,
-        "Expected 12 distinct training designs",
+        len(train_designs) == len(set(train_designs)) == expected_design_count,
+        f"Expected {expected_design_count} distinct training designs",
     )
     require(set(train_designs) <= set(graphs), "Unknown training design")
     training = [graphs[name] for name in train_designs]

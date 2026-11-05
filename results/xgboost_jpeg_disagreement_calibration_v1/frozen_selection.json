@@ -1,0 +1,101 @@
+{
+  "edges": [],
+  "offsets": [
+    0.05769403076171897
+  ],
+  "bins": 1,
+  "weight": 0.75,
+  "validation_counts": {
+    "1": 12415,
+    "4": 10886
+  },
+  "validation_by_design": [
+    {
+      "design": "aes",
+      "endpoints": 691,
+      "1": 653,
+      "4": 650
+    },
+    {
+      "design": "dynamic_node",
+      "endpoints": 2588,
+      "1": 1964,
+      "4": 1868
+    },
+    {
+      "design": "ethmac",
+      "endpoints": 10629,
+      "1": 9259,
+      "4": 7828
+    },
+    {
+      "design": "fifo",
+      "endpoints": 1094,
+      "1": 323,
+      "4": 326
+    },
+    {
+      "design": "gcd",
+      "endpoints": 53,
+      "1": 48,
+      "4": 48
+    },
+    {
+      "design": "s298",
+      "endpoints": 20,
+      "1": 19,
+      "4": 19
+    },
+    {
+      "design": "s344",
+      "endpoints": 26,
+      "1": 26,
+      "4": 26
+    },
+    {
+      "design": "s386",
+      "endpoints": 13,
+      "1": 6,
+      "4": 6
+    },
+    {
+      "design": "s400",
+      "endpoints": 27,
+      "1": 25,
+      "4": 24
+    },
+    {
+      "design": "s510",
+      "endpoints": 13,
+      "1": 10,
+      "4": 10
+    },
+    {
+      "design": "spi",
+      "endpoints": 35,
+      "1": 34,
+      "4": 34
+    },
+    {
+      "design": "uart",
+      "endpoints": 94,
+      "1": 48,
+      "4": 47
+    }
+  ],
+  "selection_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "scope": "Exploratory; no JPEG labels used for calibration fit or selection."
+}

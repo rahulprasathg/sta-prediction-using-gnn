@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/s298__s510/model.ubj",
+  "source_sha256": "b04b9cb39954a177ea56b2cf493d736f4c213cabba0833a45d87f3e2f3800278",
+  "excluded": [
+    "s298",
+    "s510"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s344",
+    "s386",
+    "s400",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

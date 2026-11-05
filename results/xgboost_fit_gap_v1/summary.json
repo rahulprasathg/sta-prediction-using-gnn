@@ -1,0 +1,202 @@
+{
+  "folds": [
+    {
+      "heldout_design": "aes",
+      "train": {
+        "endpoints": 18995,
+        "within_100ps_pct": 94.67754672282179,
+        "mae_ns": 0.03249273958127861,
+        "rmse_ns": 0.05273051551913213
+      },
+      "holdout": {
+        "endpoints": 691,
+        "within_100ps_pct": 35.89001447178003,
+        "mae_ns": 0.11702731760290012,
+        "rmse_ns": 0.13617717502094911
+      }
+    },
+    {
+      "heldout_design": "dynamic_node",
+      "train": {
+        "endpoints": 17098,
+        "within_100ps_pct": 95.9644402854135,
+        "mae_ns": 0.02824606835265127,
+        "rmse_ns": 0.04865885761994077
+      },
+      "holdout": {
+        "endpoints": 2588,
+        "within_100ps_pct": 46.05873261205564,
+        "mae_ns": 0.11138509629351279,
+        "rmse_ns": 0.13843063178798629
+      }
+    },
+    {
+      "heldout_design": "ethmac",
+      "train": {
+        "endpoints": 9057,
+        "within_100ps_pct": 96.33432703985866,
+        "mae_ns": 0.029443954591339395,
+        "rmse_ns": 0.04083239529462221
+      },
+      "holdout": {
+        "endpoints": 10629,
+        "within_100ps_pct": 81.73863957098504,
+        "mae_ns": 0.12181958849358973,
+        "rmse_ns": 0.27621590330775353
+      }
+    },
+    {
+      "heldout_design": "fifo",
+      "train": {
+        "endpoints": 18592,
+        "within_100ps_pct": 94.02969018932875,
+        "mae_ns": 0.032805957068166976,
+        "rmse_ns": 0.05540692922663232
+      },
+      "holdout": {
+        "endpoints": 1094,
+        "within_100ps_pct": 49.90859232175503,
+        "mae_ns": 0.07988428910297275,
+        "rmse_ns": 0.09726162910271263
+      }
+    },
+    {
+      "heldout_design": "gcd",
+      "train": {
+        "endpoints": 19633,
+        "within_100ps_pct": 94.79957214893292,
+        "mae_ns": 0.032012792220077115,
+        "rmse_ns": 0.05164940662446023
+      },
+      "holdout": {
+        "endpoints": 53,
+        "within_100ps_pct": 13.20754716981132,
+        "mae_ns": 0.2443391079056938,
+        "rmse_ns": 0.2742923535542531
+      }
+    },
+    {
+      "heldout_design": "jpeg",
+      "train": {
+        "endpoints": 15283,
+        "within_100ps_pct": 96.04135313747301,
+        "mae_ns": 0.028674820522184726,
+        "rmse_ns": 0.04943813475616543
+      },
+      "holdout": {
+        "endpoints": 4403,
+        "within_100ps_pct": 42.99341358164887,
+        "mae_ns": 0.14186060310855877,
+        "rmse_ns": 0.1751619816713504
+      }
+    },
+    {
+      "heldout_design": "s298",
+      "train": {
+        "endpoints": 19666,
+        "within_100ps_pct": 94.5693074341503,
+        "mae_ns": 0.0319340205915072,
+        "rmse_ns": 0.05199348934956111
+      },
+      "holdout": {
+        "endpoints": 20,
+        "within_100ps_pct": 60.0,
+        "mae_ns": 0.10108409922122949,
+        "rmse_ns": 0.1529191445153571
+      }
+    },
+    {
+      "heldout_design": "s344",
+      "train": {
+        "endpoints": 19660,
+        "within_100ps_pct": 94.59816887080366,
+        "mae_ns": 0.032263484566277256,
+        "rmse_ns": 0.0526938065850378
+      },
+      "holdout": {
+        "endpoints": 26,
+        "within_100ps_pct": 50.0,
+        "mae_ns": 0.14428587447679958,
+        "rmse_ns": 0.19130084815899373
+      }
+    },
+    {
+      "heldout_design": "s386",
+      "train": {
+        "endpoints": 19673,
+        "within_100ps_pct": 94.54582422609667,
+        "mae_ns": 0.032514854910292205,
+        "rmse_ns": 0.05294967133779753
+      },
+      "holdout": {
+        "endpoints": 13,
+        "within_100ps_pct": 46.15384615384615,
+        "mae_ns": 0.16006775593390837,
+        "rmse_ns": 0.19679759444564748
+      }
+    },
+    {
+      "heldout_design": "s400",
+      "train": {
+        "endpoints": 19659,
+        "within_100ps_pct": 94.43003204639096,
+        "mae_ns": 0.032438354953928154,
+        "rmse_ns": 0.05258758083373772
+      },
+      "holdout": {
+        "endpoints": 27,
+        "within_100ps_pct": 59.25925925925925,
+        "mae_ns": 0.09186263660148335,
+        "rmse_ns": 0.11641199871742146
+      }
+    },
+    {
+      "heldout_design": "s510",
+      "train": {
+        "endpoints": 19673,
+        "within_100ps_pct": 94.31200121994611,
+        "mae_ns": 0.032644859480737906,
+        "rmse_ns": 0.05363348741856673
+      },
+      "holdout": {
+        "endpoints": 13,
+        "within_100ps_pct": 38.46153846153847,
+        "mae_ns": 0.14958343300452598,
+        "rmse_ns": 0.20073174736779958
+      }
+    },
+    {
+      "heldout_design": "spi",
+      "train": {
+        "endpoints": 19651,
+        "within_100ps_pct": 94.52954048140045,
+        "mae_ns": 0.032810130565591546,
+        "rmse_ns": 0.05299578800873114
+      },
+      "holdout": {
+        "endpoints": 35,
+        "within_100ps_pct": 62.857142857142854,
+        "mae_ns": 0.1019745704105922,
+        "rmse_ns": 0.12455263333292603
+      }
+    },
+    {
+      "heldout_design": "uart",
+      "train": {
+        "endpoints": 19592,
+        "within_100ps_pct": 94.78868926092282,
+        "mae_ns": 0.03149853535833633,
+        "rmse_ns": 0.05138232353675885
+      },
+      "holdout": {
+        "endpoints": 94,
+        "within_100ps_pct": 91.48936170212765,
+        "mae_ns": 0.06357270876093114,
+        "rmse_ns": 0.07507361786719417
+      }
+    }
+  ],
+  "mean_training_accuracy_pct": 94.89388408181074,
+  "mean_training_mae_ns": 0.03152158252018221,
+  "note": "Training rows repeat across fitted models; these are model-averaged training metrics, not unseen accuracy. Original models unchanged; no training performed."
+}

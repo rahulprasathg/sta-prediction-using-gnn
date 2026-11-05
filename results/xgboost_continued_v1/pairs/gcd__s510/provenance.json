@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/gcd__s510/model.ubj",
+  "source_sha256": "b8acb1b3b316030a45111af45468ce40b72edf7930f33c261eba9a1554b0b8f4",
+  "excluded": [
+    "gcd",
+    "s510"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

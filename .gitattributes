@@ -4,3 +4,13 @@ technology/** -text -whitespace
 data/repaired_v1/** -text
 # Accept CRLF while retaining source whitespace checks.
 scripts/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact artifact bytes used by recorded SHA-256 provenance.
+/results/** -text -whitespace
+/data/** -text
+/archive/xgboost_workbench/** -text -whitespace
+# Maintained portable source and documentation use LF.
+/scripts/pin_timing/** text eol=lf
+/README.md text eol=lf
+/docs/** text eol=lf
+/requirements-pin-timing-lock.txt text eol=lf

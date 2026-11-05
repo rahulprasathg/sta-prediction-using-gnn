@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "endpoints": 26,
+    "within_100ps_pct": 50.0,
+    "mae_ns": 0.14428587447679958,
+    "rmse_ns": 0.19130084815899373
+  },
+  "corrected": {
+    "endpoints": 26,
+    "within_100ps_pct": 50.0,
+    "mae_ns": 0.16663512662740856,
+    "rmse_ns": 0.2169546703592346
+  }
+}

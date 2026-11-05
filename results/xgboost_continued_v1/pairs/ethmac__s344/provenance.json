@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/ethmac__s344/model.ubj",
+  "source_sha256": "3aa8dd6ebe0c40a4817a53b74311ea062ffd5193f942e81dd8bfd8dcf6d45a6a",
+  "excluded": [
+    "ethmac",
+    "s344"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

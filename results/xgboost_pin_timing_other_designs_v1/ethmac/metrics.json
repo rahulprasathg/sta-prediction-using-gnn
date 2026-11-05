@@ -1,0 +1,26 @@
+{
+  "design": "ethmac",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 8688,
+  "candidate_hits": 10499,
+  "retained_hits": 10499,
+  "endpoints": 10629,
+  "before_pct": 81.73863957098504,
+  "candidate_pct": 98.77693103772697,
+  "retained_pct": 98.77693103772697,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

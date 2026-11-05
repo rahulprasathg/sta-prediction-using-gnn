@@ -1,0 +1,16 @@
+{
+  "previous_configuration": "/home/rahul/fyp/results/xgboost_protected_designs_v5",
+  "correct": 14105,
+  "endpoints": 19686,
+  "within_100ps_pct": 71.64990348470995,
+  "mae_ns": 0.10743113693202247,
+  "rmse_ns": 0.21715727871477575,
+  "jpeg_correct": 2865,
+  "jpeg_endpoints": 4403,
+  "jpeg_within_100ps_pct": 65.06927095162389,
+  "net_gain": 384,
+  "other_design_predictions_unchanged": true,
+  "checkpoint_replay": "passed during fixed refit",
+  "saved_prediction_reload": "passed",
+  "scope": "Exploratory per-design configuration after repeated design evaluation; model fit excludes JPEG. Existing blend and scalar offset unchanged."
+}

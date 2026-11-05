@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "endpoints": 19686,
+    "within_100ps_pct": 64.6855633445088,
+    "mae_ns": 0.1224591256836015,
+    "rmse_ns": 0.2283680120046519
+  },
+  "physical": {
+    "endpoints": 19686,
+    "within_100ps_pct": 61.98313522300112,
+    "mae_ns": 0.13996568121831393,
+    "rmse_ns": 0.23003655165073628
+  },
+  "accuracy_gain_pp": -2.7024281215076726,
+  "ninety_percent_achieved": false,
+  "checks": "All 13 GPU checkpoints replayed; label and endpoint alignment passed. Original controls unchanged."
+}

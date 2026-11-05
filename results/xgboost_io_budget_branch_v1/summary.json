@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "endpoints": 19686,
+    "within_100ps_pct": 64.6855633445088,
+    "mae_ns": 0.1224591256836015,
+    "rmse_ns": 0.2283680120046519
+  },
+  "budget_branch": {
+    "endpoints": 19686,
+    "within_100ps_pct": 55.93823021436554,
+    "mae_ns": 0.14894067463504232,
+    "rmse_ns": 0.22835426818783217
+  },
+  "gain_pp": -8.747333130143254,
+  "paired_hits": {
+    "gained": 1208,
+    "lost": 2930
+  },
+  "unchanged_endpoints": 9876,
+  "original_checkpoints_unchanged": true
+}

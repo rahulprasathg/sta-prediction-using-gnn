@@ -1,0 +1,21 @@
+{
+  "previous": {
+    "endpoints": 19686,
+    "within_100ps_pct": 65.98597988418166,
+    "mae_ns": 0.12229988379601033,
+    "rmse_ns": 0.22811250083500015
+  },
+  "selected_configuration": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.00629889261404,
+    "mae_ns": 0.12227449383154824,
+    "rmse_ns": 0.22810391678712205
+  },
+  "accepted_designs": [
+    "s510"
+  ],
+  "scope": "Exploratory per-design model selection after inspecting held-out test results. Not a learned selector or validated unseen-circuit accuracy. Each model excludes its evaluated design from fitting. Original single-model baseline is reported separately.",
+  "protected_files_unchanged": true,
+  "other_design_predictions_unchanged": true,
+  "elapsed_seconds": 17.470489467000007
+}

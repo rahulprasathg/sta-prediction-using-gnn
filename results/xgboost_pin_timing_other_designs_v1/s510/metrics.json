@@ -1,0 +1,26 @@
+{
+  "design": "s510",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 11,
+  "candidate_hits": 13,
+  "retained_hits": 13,
+  "endpoints": 13,
+  "before_pct": 84.61538461538461,
+  "candidate_pct": 100.0,
+  "retained_pct": 100.0,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

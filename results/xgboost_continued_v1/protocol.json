@@ -1,0 +1,95 @@
+{
+  "base_hashes": {
+    "aes": {
+      "baseline.ubj": "354bf2c4a36a11c9d2e97196e9d97cb436279ee96e3d2e2471308b98d4d351aa",
+      "preprocessing.joblib": "a47d89a645e499ec726995ba744388ad429af39401c4833200031e4b3cf04f92",
+      "predictions.csv": "f5bb2dc44f5b5a5c9650ab4fdeaa89da9f1c149e758b39ff42ac41c295c234c9"
+    },
+    "dynamic_node": {
+      "baseline.ubj": "2967f9ea7fcdfdf491f7117888abd526f976a3b616d9a13932387452fbe65db3",
+      "preprocessing.joblib": "ef00c991b4a66af57c8a4a2ec212f3196909d35d908af4f09f9ece071c06357c",
+      "predictions.csv": "9b1f3259d29532027f34e49265249170e0048f9ea721a9a8d24aebe52d268bab"
+    },
+    "ethmac": {
+      "baseline.ubj": "8b8c9d6c733d3d44b157f134a08941878fa9e2d82d5985a56f854b81a7585708",
+      "preprocessing.joblib": "e823dd50848c91a9ffddfdef66f7625ee93c14fb47e82aef7683194fe7906c33",
+      "predictions.csv": "77e54f5928d036186e00fab018abf7db588b921f9d2836a44876dac0bde77999"
+    },
+    "fifo": {
+      "baseline.ubj": "4974f564c09e9f14200abe26d464a239073c3fba5fd899675f847c8019de2456",
+      "preprocessing.joblib": "bae5a85f7ea31c6ca8bae6ff0efe5c382a70d0195c6f46906e298b73a0220e03",
+      "predictions.csv": "063b256c10fc1997393e1b67611a773d94a4ddf0623a0e801643d9dd1ee8721b"
+    },
+    "gcd": {
+      "baseline.ubj": "77220d2a58370ff17e5148a088847ba71dc51d5d4dd75c1b207ee1cacadd2b58",
+      "preprocessing.joblib": "d6d66cef10e4b13b2c34b138cb9f5cbfc6fbf9212f1610d2038c988230b430bd",
+      "predictions.csv": "64bc75063cd38b3966b4f7652f83516b44cbc7b5d1026df9a99c6f578dbf9632"
+    },
+    "jpeg": {
+      "baseline.ubj": "012fe2d7d259ccaba87ae2c11c464fe7103aaf1bcacf6a2fde7240328a28a09a",
+      "preprocessing.joblib": "a0895076700abc67a50031f2c2f27b3b1d68be977246bc31d7baa8efa4f93ae6",
+      "predictions.csv": "4ad1208d6c614cb66f31b745265ee83a8c6dff9970c8e37c06e65cb668d276c0"
+    },
+    "s298": {
+      "baseline.ubj": "4ea3549094a4374abfef56ad2ddfff9ce1718250d60f18042ae57e3427590bd9",
+      "preprocessing.joblib": "2ca834d75989d172b7ae543e650208240694131bebd801e8ca0e928e979d7f78",
+      "predictions.csv": "a9e56a303e858d04cd59fe45fba242a4ef9b064324811a886e8ce6b4e42e4279"
+    },
+    "s344": {
+      "baseline.ubj": "f18f9e1da2d5cfc0bae90b0adabcf825fe09cca964dfbdac452b1050ecfd3a55",
+      "preprocessing.joblib": "e45232ef5f97fa72e45ca450399f926f2436e9116d61ff4291c368cc0960a41f",
+      "predictions.csv": "d8bd3a26b201456597e9db7e5f53c9511c4c0085f8ea4a1e79049c6f5cbfb9e6"
+    },
+    "s386": {
+      "baseline.ubj": "f3321f12dc864d8a37870bbb82824d563cacf19b1d26fc08d8b20e475e0ed276",
+      "preprocessing.joblib": "6188a821404c89c932ae515850f011c1cc17226e405300928913b4b4df770f34",
+      "predictions.csv": "ee641a1546733e58e631ab312abde386d3a20f3fd4a97ae2bde7e7ffa94fcde4"
+    },
+    "s400": {
+      "baseline.ubj": "90344dce09735987c63d8d4cff99ad9790023391d9cd09bb274ce4102ccb9817",
+      "preprocessing.joblib": "c9e6e537ab6503072b0e211b265d0d62ee88e6246f510856729014587451469b",
+      "predictions.csv": "344470ee8e1f7b5d29e07432db68ab4cc989ad6838552512af89da9fca2f75ac"
+    },
+    "s510": {
+      "baseline.ubj": "a60cb50d361607c5c80811b7948be8d2d62669f1415a0b3ad159cf95ea113fd7",
+      "preprocessing.joblib": "a9352e58d9c23af12e7adc595b543096f5dc2e6238be8f525479b0ae3dcc7f3d",
+      "predictions.csv": "d42c447cb4c2eaf0dc8788500846c653240d6300dae7bf86b5143bb60b142e01"
+    },
+    "spi": {
+      "baseline.ubj": "03f272881abc8fdeae05d8ac1c46c2864adc353d66a9669029d2956fb2e293f7",
+      "preprocessing.joblib": "136cf5193b1e8054daafdab6556c1c327e197c6d1dbd5b33a09c9c47145c0daa",
+      "predictions.csv": "42ac2ce6f74f560d662c5cf76903fca9b90cba218569b0baab3d7a7431fcf265"
+    },
+    "uart": {
+      "baseline.ubj": "84b114c58f08dada0fa18104c7320bbe0e02be274d934b3eed492211cab5ba4b",
+      "preprocessing.joblib": "796d9ddcd9335580fe22ca8a0017d077bbe3e74e619e272051200012868a830d",
+      "predictions.csv": "2b0af496933e6c1b32bc10dbab862f7ed0354a6726b7d7f7d4859a3c870ed10b"
+    }
+  },
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.01,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_jobs": 4,
+    "random_state": 42,
+    "objective": "reg:squarederror"
+  },
+  "additional_trees": [
+    0,
+    25,
+    50,
+    100
+  ],
+  "original_trees": 300,
+  "operation": "XGBRegressor.fit(xgb_model=existing_checkpoint); assert original300 tree dumps and prefix predictions unchanged.",
+  "rule": "Select highest pooled inner within100ps among additions with >=0.5pp gain, no macro tolerance decrease, and MAE<=1.02x original; otherwise add0. Ties prefer fewer trees.",
+  "split": "For outerA, validationB uses saved model trained without A or B; continuation also excludes both. Freeze all13 selections before outer evaluation.",
+  "scope": "Exploratory previously inspected whole-design holdouts; no new-circuit claim. Same dataset, features, target and per-endpoint weighting; no separate correction.",
+  "source_sha256": "ff729ed9be006fb5a45cd42c36e3165354ef21f94a70107c039d92814252ae37",
+  "versions": {
+    "xgboost": "3.4.1",
+    "numpy": "2.5.3"
+  }
+}

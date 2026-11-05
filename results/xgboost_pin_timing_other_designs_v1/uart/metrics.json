@@ -1,0 +1,26 @@
+{
+  "design": "uart",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi"
+  ],
+  "before_hits": 86,
+  "candidate_hits": 94,
+  "retained_hits": 94,
+  "endpoints": 94,
+  "before_pct": 91.48936170212765,
+  "candidate_pct": 100.0,
+  "retained_pct": 100.0,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

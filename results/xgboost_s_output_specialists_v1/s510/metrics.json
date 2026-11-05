@@ -1,0 +1,36 @@
+{
+  "design": "s510",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "spi",
+    "uart"
+  ],
+  "training_output_endpoints": 706,
+  "previous": {
+    "endpoints": 13,
+    "within_100ps_pct": 53.84615384615385,
+    "mae_ns": 0.0835984725585351,
+    "rmse_ns": 0.0962274776789214
+  },
+  "candidate": {
+    "endpoints": 13,
+    "within_100ps_pct": 84.61538461538461,
+    "mae_ns": 0.04515025406617385,
+    "rmse_ns": 0.057701131301067875
+  },
+  "old_hits": 7,
+  "new_hits": 11,
+  "output_hits": 6,
+  "unchanged_register_predictions": true,
+  "checkpoint_replay": "passed",
+  "selected": true
+}

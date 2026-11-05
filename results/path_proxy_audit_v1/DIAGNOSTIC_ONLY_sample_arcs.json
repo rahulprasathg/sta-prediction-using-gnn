@@ -1,0 +1,1674 @@
+[
+  {
+    "node": "_189732_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap476/A",
+        "actual_delay_ns": 0.001999999999999993
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap476/A",
+        "target": "max_cap476/Z",
+        "actual_delay_ns": 0.0996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap476/Z",
+        "target": "max_cap423/A",
+        "actual_delay_ns": 0.027399999999999976
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap423/A",
+        "target": "max_cap423/Z",
+        "actual_delay_ns": 0.11330000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap423/Z",
+        "target": "_132303_/A",
+        "actual_delay_ns": 0.028299999999999995
+      },
+      {
+        "kind": "cell",
+        "source": "_132303_/A",
+        "target": "_132303_/ZN",
+        "actual_delay_ns": 0.08880000000000005
+      },
+      {
+        "kind": "wire",
+        "source": "_132303_/ZN",
+        "target": "max_cap416/A",
+        "actual_delay_ns": 0.0045999999999999635
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap416/A",
+        "target": "max_cap416/Z",
+        "actual_delay_ns": 0.060400000000000016
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap416/Z",
+        "target": "max_cap392/A",
+        "actual_delay_ns": 0.025899999999999982
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap392/A",
+        "target": "max_cap392/Z",
+        "actual_delay_ns": 0.05680000000000005
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap392/Z",
+        "target": "max_cap388/A",
+        "actual_delay_ns": 0.03549999999999993
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap388/A",
+        "target": "max_cap388/Z",
+        "actual_delay_ns": 0.05519999999999998
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap388/Z",
+        "target": "max_cap386/A",
+        "actual_delay_ns": 0.04539999999999997
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap386/A",
+        "target": "max_cap386/Z",
+        "actual_delay_ns": 0.07040000000000009
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap386/Z",
+        "target": "_133089_/A",
+        "actual_delay_ns": 0.015000000000000051
+      },
+      {
+        "kind": "cell",
+        "source": "_133089_/A",
+        "target": "_133089_/ZN",
+        "actual_delay_ns": 0.16299999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "_133089_/ZN",
+        "target": "wire46/A",
+        "actual_delay_ns": 0.001999999999999993
+      },
+      {
+        "kind": "cell",
+        "source": "wire46/A",
+        "target": "wire46/Z",
+        "actual_delay_ns": 0.04499999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "wire46/Z",
+        "target": "_133090_/A2",
+        "actual_delay_ns": 0.003000000000000093
+      },
+      {
+        "kind": "cell",
+        "source": "_133090_/A2",
+        "target": "_133090_/ZN",
+        "actual_delay_ns": 0.02700000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "_133090_/ZN",
+        "target": "_189732_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap476",
+        "cell_delay_proxy_ns": 0.10899593792965885,
+        "wire_delay_proxy_ns": 0.1353071444391339,
+        "pin_load_ff": 119.89873504638672,
+        "wire_cap_ff": 26.8421,
+        "resistance_kohm": 0.9220824209999998
+      },
+      {
+        "node": "max_cap423",
+        "cell_delay_proxy_ns": 0.12831101725580898,
+        "wire_delay_proxy_ns": 0.2229614722285237,
+        "pin_load_ff": 142.56944274902344,
+        "wire_cap_ff": 36.2887,
+        "resistance_kohm": 1.2465827320000002
+      },
+      {
+        "node": "_132303_",
+        "cell_delay_proxy_ns": 0.1372018491665455,
+        "wire_delay_proxy_ns": 0.10926446711938256,
+        "pin_load_ff": 70.94319915771484,
+        "wire_cap_ff": 31.1553,
+        "resistance_kohm": 1.0701868100000003
+      },
+      {
+        "node": "max_cap416",
+        "cell_delay_proxy_ns": 0.09038792816308241,
+        "wire_delay_proxy_ns": 0.17723796082242746,
+        "pin_load_ff": 71.25682067871094,
+        "wire_cap_ff": 44.5542,
+        "resistance_kohm": 1.5304066899999988
+      },
+      {
+        "node": "max_cap392",
+        "cell_delay_proxy_ns": 0.0930699139745508,
+        "wire_delay_proxy_ns": 0.13825215629060625,
+        "pin_load_ff": 86.79405212402344,
+        "wire_cap_ff": 33.4668,
+        "resistance_kohm": 1.1496023340000003
+      },
+      {
+        "node": "max_cap388",
+        "cell_delay_proxy_ns": 0.08929531083586653,
+        "wire_delay_proxy_ns": 0.13706518115025473,
+        "pin_load_ff": 78.99549865722656,
+        "wire_cap_ff": 35.0027,
+        "resistance_kohm": 1.2023451490000006
+      },
+      {
+        "node": "max_cap386",
+        "cell_delay_proxy_ns": 0.09382183419466146,
+        "wire_delay_proxy_ns": 0.14403716864605245,
+        "pin_load_ff": 87.00018310546875,
+        "wire_cap_ff": 34.509,
+        "resistance_kohm": 1.1854015060000005
+      },
+      {
+        "node": "_133089_",
+        "cell_delay_proxy_ns": 0.16564281664142882,
+        "wire_delay_proxy_ns": 0.004430710189136575,
+        "pin_load_ff": 1.779209017753601,
+        "wire_cap_ff": 10.5028,
+        "resistance_kohm": 0.3607479999999999
+      },
+      {
+        "node": "wire46",
+        "cell_delay_proxy_ns": 0.039058124104417294,
+        "wire_delay_proxy_ns": 0.005513126589191942,
+        "pin_load_ff": 0.9419389963150024,
+        "wire_cap_ff": 12.207,
+        "resistance_kohm": 0.4192829999999999
+      },
+      {
+        "node": "_133090_",
+        "cell_delay_proxy_ns": 0.05273386999809979,
+        "wire_delay_proxy_ns": 4.813370347276843e-06,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.11178,
+        "resistance_kohm": 0.0038443300000000004
+      }
+    ]
+  },
+  {
+    "node": "_189733_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap474/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap474/A",
+        "target": "max_cap474/Z",
+        "actual_delay_ns": 0.09830000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap474/Z",
+        "target": "max_cap473/A",
+        "actual_delay_ns": 0.010099999999999996
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap473/A",
+        "target": "max_cap473/Z",
+        "actual_delay_ns": 0.10789999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap473/Z",
+        "target": "max_cap472/A",
+        "actual_delay_ns": 0.00660000000000006
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap472/A",
+        "target": "max_cap472/Z",
+        "actual_delay_ns": 0.11549999999999996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap472/Z",
+        "target": "wire471/A",
+        "actual_delay_ns": 0.02419999999999998
+      },
+      {
+        "kind": "cell",
+        "source": "wire471/A",
+        "target": "wire471/Z",
+        "actual_delay_ns": 0.0974
+      },
+      {
+        "kind": "wire",
+        "source": "wire471/Z",
+        "target": "max_cap470/A",
+        "actual_delay_ns": 0.04910000000000007
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap470/A",
+        "target": "max_cap470/Z",
+        "actual_delay_ns": 0.08179999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap470/Z",
+        "target": "max_cap469/A",
+        "actual_delay_ns": 0.005600000000000063
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap469/A",
+        "target": "max_cap469/Z",
+        "actual_delay_ns": 0.09739999999999989
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap469/Z",
+        "target": "_133113_/A1",
+        "actual_delay_ns": 0.018000000000000144
+      },
+      {
+        "kind": "cell",
+        "source": "_133113_/A1",
+        "target": "_133113_/ZN",
+        "actual_delay_ns": 0.10999999999999982
+      },
+      {
+        "kind": "wire",
+        "source": "_133113_/ZN",
+        "target": "_133114_/A",
+        "actual_delay_ns": 0.009000000000000072
+      },
+      {
+        "kind": "cell",
+        "source": "_133114_/A",
+        "target": "_133114_/ZN",
+        "actual_delay_ns": 0.042000000000000065
+      },
+      {
+        "kind": "wire",
+        "source": "_133114_/ZN",
+        "target": "_189733_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap474",
+        "cell_delay_proxy_ns": 0.10406660145644271,
+        "wire_delay_proxy_ns": 0.12234040704816393,
+        "pin_load_ff": 112.83858489990234,
+        "wire_cap_ff": 25.7057,
+        "resistance_kohm": 0.8830418889999998
+      },
+      {
+        "node": "max_cap473",
+        "cell_delay_proxy_ns": 0.12335719622298297,
+        "wire_delay_proxy_ns": 0.25401474487471,
+        "pin_load_ff": 127.28047943115234,
+        "wire_cap_ff": 43.3404,
+        "resistance_kohm": 1.4887670589999984
+      },
+      {
+        "node": "max_cap472",
+        "cell_delay_proxy_ns": 0.12303442800349138,
+        "wire_delay_proxy_ns": 0.1996229398626818,
+        "pin_load_ff": 135.91787719726562,
+        "wire_cap_ff": 34.1663,
+        "resistance_kohm": 1.1736714323000002
+      },
+      {
+        "node": "wire471",
+        "cell_delay_proxy_ns": 0.12829215878369996,
+        "wire_delay_proxy_ns": 0.2564856192334171,
+        "pin_load_ff": 137.0736846923828,
+        "wire_cap_ff": 41.7531,
+        "resistance_kohm": 1.4342684720000012
+      },
+      {
+        "node": "max_cap470",
+        "cell_delay_proxy_ns": 0.0832990359086274,
+        "wire_delay_proxy_ns": 0.0774343942096481,
+        "pin_load_ff": 82.38524627685547,
+        "wire_cap_ff": 21.6642,
+        "resistance_kohm": 0.744207652999999
+      },
+      {
+        "node": "max_cap469",
+        "cell_delay_proxy_ns": 0.13019761829112547,
+        "wire_delay_proxy_ns": 0.28086676753667816,
+        "pin_load_ff": 137.0688018798828,
+        "wire_cap_ff": 44.9264,
+        "resistance_kohm": 1.5432646829999987
+      },
+      {
+        "node": "_133113_",
+        "cell_delay_proxy_ns": 0.0887768002006331,
+        "wire_delay_proxy_ns": 0.017856903705405394,
+        "pin_load_ff": 1.6707160472869873,
+        "wire_cap_ff": 21.981,
+        "resistance_kohm": 0.754994
+      },
+      {
+        "node": "_133114_",
+        "cell_delay_proxy_ns": 0.03386713402548629,
+        "wire_delay_proxy_ns": 9.118006750322838e-06,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.198188,
+        "resistance_kohm": 0.006812220000000001
+      }
+    ]
+  },
+  {
+    "node": "_189734_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap474/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap474/A",
+        "target": "max_cap474/Z",
+        "actual_delay_ns": 0.09830000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap474/Z",
+        "target": "max_cap473/A",
+        "actual_delay_ns": 0.010099999999999996
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap473/A",
+        "target": "max_cap473/Z",
+        "actual_delay_ns": 0.10789999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap473/Z",
+        "target": "max_cap472/A",
+        "actual_delay_ns": 0.00660000000000006
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap472/A",
+        "target": "max_cap472/Z",
+        "actual_delay_ns": 0.11549999999999996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap472/Z",
+        "target": "wire471/A",
+        "actual_delay_ns": 0.02419999999999998
+      },
+      {
+        "kind": "cell",
+        "source": "wire471/A",
+        "target": "wire471/Z",
+        "actual_delay_ns": 0.0974
+      },
+      {
+        "kind": "wire",
+        "source": "wire471/Z",
+        "target": "max_cap470/A",
+        "actual_delay_ns": 0.04910000000000007
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap470/A",
+        "target": "max_cap470/Z",
+        "actual_delay_ns": 0.08179999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap470/Z",
+        "target": "max_cap469/A",
+        "actual_delay_ns": 0.005600000000000063
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap469/A",
+        "target": "max_cap469/Z",
+        "actual_delay_ns": 0.09739999999999989
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap469/Z",
+        "target": "_133131_/A",
+        "actual_delay_ns": 0.018000000000000144
+      },
+      {
+        "kind": "cell",
+        "source": "_133131_/A",
+        "target": "_133131_/ZN",
+        "actual_delay_ns": 0.060999999999999895
+      },
+      {
+        "kind": "wire",
+        "source": "_133131_/ZN",
+        "target": "wire45/A",
+        "actual_delay_ns": 0.0
+      },
+      {
+        "kind": "cell",
+        "source": "wire45/A",
+        "target": "wire45/Z",
+        "actual_delay_ns": 0.05800000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "wire45/Z",
+        "target": "_133132_/A",
+        "actual_delay_ns": 0.009000000000000072
+      },
+      {
+        "kind": "cell",
+        "source": "_133132_/A",
+        "target": "_133132_/ZN",
+        "actual_delay_ns": 0.02599999999999991
+      },
+      {
+        "kind": "wire",
+        "source": "_133132_/ZN",
+        "target": "_189734_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap474",
+        "cell_delay_proxy_ns": 0.10406660145644271,
+        "wire_delay_proxy_ns": 0.12234040704816393,
+        "pin_load_ff": 112.83858489990234,
+        "wire_cap_ff": 25.7057,
+        "resistance_kohm": 0.8830418889999998
+      },
+      {
+        "node": "max_cap473",
+        "cell_delay_proxy_ns": 0.12335719622298297,
+        "wire_delay_proxy_ns": 0.25401474487471,
+        "pin_load_ff": 127.28047943115234,
+        "wire_cap_ff": 43.3404,
+        "resistance_kohm": 1.4887670589999984
+      },
+      {
+        "node": "max_cap472",
+        "cell_delay_proxy_ns": 0.12303442800349138,
+        "wire_delay_proxy_ns": 0.1996229398626818,
+        "pin_load_ff": 135.91787719726562,
+        "wire_cap_ff": 34.1663,
+        "resistance_kohm": 1.1736714323000002
+      },
+      {
+        "node": "wire471",
+        "cell_delay_proxy_ns": 0.12829215878369996,
+        "wire_delay_proxy_ns": 0.2564856192334171,
+        "pin_load_ff": 137.0736846923828,
+        "wire_cap_ff": 41.7531,
+        "resistance_kohm": 1.4342684720000012
+      },
+      {
+        "node": "max_cap470",
+        "cell_delay_proxy_ns": 0.0832990359086274,
+        "wire_delay_proxy_ns": 0.0774343942096481,
+        "pin_load_ff": 82.38524627685547,
+        "wire_cap_ff": 21.6642,
+        "resistance_kohm": 0.744207652999999
+      },
+      {
+        "node": "max_cap469",
+        "cell_delay_proxy_ns": 0.13019761829112547,
+        "wire_delay_proxy_ns": 0.28086676753667816,
+        "pin_load_ff": 137.0688018798828,
+        "wire_cap_ff": 44.9264,
+        "resistance_kohm": 1.5432646829999987
+      },
+      {
+        "node": "_133131_",
+        "cell_delay_proxy_ns": 0.060057194881638576,
+        "wire_delay_proxy_ns": 0.000906695314356508,
+        "pin_load_ff": 1.4211620092391968,
+        "wire_cap_ff": 4.47612,
+        "resistance_kohm": 0.153748
+      },
+      {
+        "node": "wire45",
+        "cell_delay_proxy_ns": 0.05623524734595433,
+        "wire_delay_proxy_ns": 0.01900255883523014,
+        "pin_load_ff": 1.6707160472869873,
+        "wire_cap_ff": 22.7006,
+        "resistance_kohm": 0.77971
+      },
+      {
+        "node": "_133132_",
+        "cell_delay_proxy_ns": 0.0336136502087634,
+        "wire_delay_proxy_ns": 6.661504318833403e-06,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.150149,
+        "resistance_kohm": 0.0051622000000000005
+      }
+    ]
+  },
+  {
+    "node": "_189735_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap474/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap474/A",
+        "target": "max_cap474/Z",
+        "actual_delay_ns": 0.09830000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap474/Z",
+        "target": "max_cap473/A",
+        "actual_delay_ns": 0.010099999999999996
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap473/A",
+        "target": "max_cap473/Z",
+        "actual_delay_ns": 0.10789999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap473/Z",
+        "target": "max_cap472/A",
+        "actual_delay_ns": 0.00660000000000006
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap472/A",
+        "target": "max_cap472/Z",
+        "actual_delay_ns": 0.11549999999999996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap472/Z",
+        "target": "wire471/A",
+        "actual_delay_ns": 0.02419999999999998
+      },
+      {
+        "kind": "cell",
+        "source": "wire471/A",
+        "target": "wire471/Z",
+        "actual_delay_ns": 0.0974
+      },
+      {
+        "kind": "wire",
+        "source": "wire471/Z",
+        "target": "max_cap461/A",
+        "actual_delay_ns": 0.05430000000000001
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap461/A",
+        "target": "max_cap461/Z",
+        "actual_delay_ns": 0.09649999999999992
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap461/Z",
+        "target": "_133137_/A1",
+        "actual_delay_ns": 0.0026000000000001773
+      },
+      {
+        "kind": "cell",
+        "source": "_133137_/A1",
+        "target": "_133137_/ZN",
+        "actual_delay_ns": 0.11549999999999985
+      },
+      {
+        "kind": "wire",
+        "source": "_133137_/ZN",
+        "target": "_133140_/B1",
+        "actual_delay_ns": 0.007000000000000079
+      },
+      {
+        "kind": "cell",
+        "source": "_133140_/B1",
+        "target": "_133140_/ZN",
+        "actual_delay_ns": 0.12299999999999989
+      },
+      {
+        "kind": "wire",
+        "source": "_133140_/ZN",
+        "target": "_189735_/D",
+        "actual_delay_ns": 0.004000000000000193
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap474",
+        "cell_delay_proxy_ns": 0.10406660145644271,
+        "wire_delay_proxy_ns": 0.12234040704816393,
+        "pin_load_ff": 112.83858489990234,
+        "wire_cap_ff": 25.7057,
+        "resistance_kohm": 0.8830418889999998
+      },
+      {
+        "node": "max_cap473",
+        "cell_delay_proxy_ns": 0.12335719622298297,
+        "wire_delay_proxy_ns": 0.25401474487471,
+        "pin_load_ff": 127.28047943115234,
+        "wire_cap_ff": 43.3404,
+        "resistance_kohm": 1.4887670589999984
+      },
+      {
+        "node": "max_cap472",
+        "cell_delay_proxy_ns": 0.12303442800349138,
+        "wire_delay_proxy_ns": 0.1996229398626818,
+        "pin_load_ff": 135.91787719726562,
+        "wire_cap_ff": 34.1663,
+        "resistance_kohm": 1.1736714323000002
+      },
+      {
+        "node": "wire471",
+        "cell_delay_proxy_ns": 0.12829215878369996,
+        "wire_delay_proxy_ns": 0.2564856192334171,
+        "pin_load_ff": 137.0736846923828,
+        "wire_cap_ff": 41.7531,
+        "resistance_kohm": 1.4342684720000012
+      },
+      {
+        "node": "max_cap461",
+        "cell_delay_proxy_ns": 0.11969584410859148,
+        "wire_delay_proxy_ns": 0.22424146897158237,
+        "pin_load_ff": 124.85724639892578,
+        "wire_cap_ff": 39.6755,
+        "resistance_kohm": 1.3628987170000004
+      },
+      {
+        "node": "_133137_",
+        "cell_delay_proxy_ns": 0.11100377038115189,
+        "wire_delay_proxy_ns": 0.043337362268758166,
+        "pin_load_ff": 5.878218173980713,
+        "wire_cap_ff": 32.7031,
+        "resistance_kohm": 1.1232732399999992
+      },
+      {
+        "node": "_133140_",
+        "cell_delay_proxy_ns": 0.10576545950937132,
+        "wire_delay_proxy_ns": 0.007513928029743292,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 14.2314,
+        "resistance_kohm": 0.4888159999999999
+      }
+    ]
+  },
+  {
+    "node": "_189736_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.003899999999999981
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1284
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap476/A",
+        "actual_delay_ns": 0.001900000000000014
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap476/A",
+        "target": "max_cap476/Z",
+        "actual_delay_ns": 0.08370000000000004
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap476/Z",
+        "target": "max_cap423/A",
+        "actual_delay_ns": 0.025299999999999954
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap423/A",
+        "target": "max_cap423/Z",
+        "actual_delay_ns": 0.07139999999999998
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap423/Z",
+        "target": "_132303_/A",
+        "actual_delay_ns": 0.02710000000000004
+      },
+      {
+        "kind": "cell",
+        "source": "_132303_/A",
+        "target": "_132303_/ZN",
+        "actual_delay_ns": 0.13790000000000002
+      },
+      {
+        "kind": "wire",
+        "source": "_132303_/ZN",
+        "target": "max_cap416/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap416/A",
+        "target": "max_cap416/Z",
+        "actual_delay_ns": 0.07260000000000004
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap416/Z",
+        "target": "max_cap392/A",
+        "actual_delay_ns": 0.02679999999999995
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap392/A",
+        "target": "max_cap392/Z",
+        "actual_delay_ns": 0.07709999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap392/Z",
+        "target": "max_cap388/A",
+        "actual_delay_ns": 0.0364
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap388/A",
+        "target": "max_cap388/Z",
+        "actual_delay_ns": 0.06519999999999994
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap388/Z",
+        "target": "max_cap386/A",
+        "actual_delay_ns": 0.049600000000000116
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap386/A",
+        "target": "max_cap386/Z",
+        "actual_delay_ns": 0.0879999999999999
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap386/Z",
+        "target": "max_cap385/A",
+        "actual_delay_ns": 0.009000000000000072
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap385/A",
+        "target": "max_cap385/Z",
+        "actual_delay_ns": 0.07599999999999994
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap385/Z",
+        "target": "max_cap381/A",
+        "actual_delay_ns": 0.023000000000000024
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap381/A",
+        "target": "max_cap381/Z",
+        "actual_delay_ns": 0.07799999999999994
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap381/Z",
+        "target": "_133141_/A1",
+        "actual_delay_ns": 0.012000000000000165
+      },
+      {
+        "kind": "cell",
+        "source": "_133141_/A1",
+        "target": "_133141_/ZN",
+        "actual_delay_ns": 0.042999999999999955
+      },
+      {
+        "kind": "wire",
+        "source": "_133141_/ZN",
+        "target": "_133148_/A1",
+        "actual_delay_ns": 0.0
+      },
+      {
+        "kind": "cell",
+        "source": "_133148_/A1",
+        "target": "_133148_/ZN",
+        "actual_delay_ns": 0.021999999999999922
+      },
+      {
+        "kind": "wire",
+        "source": "_133148_/ZN",
+        "target": "_189736_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap476",
+        "cell_delay_proxy_ns": 0.10899593792965885,
+        "wire_delay_proxy_ns": 0.1353071444391339,
+        "pin_load_ff": 119.89873504638672,
+        "wire_cap_ff": 26.8421,
+        "resistance_kohm": 0.9220824209999998
+      },
+      {
+        "node": "max_cap423",
+        "cell_delay_proxy_ns": 0.12831101725580898,
+        "wire_delay_proxy_ns": 0.2229614722285237,
+        "pin_load_ff": 142.56944274902344,
+        "wire_cap_ff": 36.2887,
+        "resistance_kohm": 1.2465827320000002
+      },
+      {
+        "node": "_132303_",
+        "cell_delay_proxy_ns": 0.1372018491665455,
+        "wire_delay_proxy_ns": 0.10926446711938256,
+        "pin_load_ff": 70.94319915771484,
+        "wire_cap_ff": 31.1553,
+        "resistance_kohm": 1.0701868100000003
+      },
+      {
+        "node": "max_cap416",
+        "cell_delay_proxy_ns": 0.09038792816308241,
+        "wire_delay_proxy_ns": 0.17723796082242746,
+        "pin_load_ff": 71.25682067871094,
+        "wire_cap_ff": 44.5542,
+        "resistance_kohm": 1.5304066899999988
+      },
+      {
+        "node": "max_cap392",
+        "cell_delay_proxy_ns": 0.0930699139745508,
+        "wire_delay_proxy_ns": 0.13825215629060625,
+        "pin_load_ff": 86.79405212402344,
+        "wire_cap_ff": 33.4668,
+        "resistance_kohm": 1.1496023340000003
+      },
+      {
+        "node": "max_cap388",
+        "cell_delay_proxy_ns": 0.08929531083586653,
+        "wire_delay_proxy_ns": 0.13706518115025473,
+        "pin_load_ff": 78.99549865722656,
+        "wire_cap_ff": 35.0027,
+        "resistance_kohm": 1.2023451490000006
+      },
+      {
+        "node": "max_cap386",
+        "cell_delay_proxy_ns": 0.09382183419466146,
+        "wire_delay_proxy_ns": 0.14403716864605245,
+        "pin_load_ff": 87.00018310546875,
+        "wire_cap_ff": 34.509,
+        "resistance_kohm": 1.1854015060000005
+      },
+      {
+        "node": "max_cap385",
+        "cell_delay_proxy_ns": 0.08716017391807894,
+        "wire_delay_proxy_ns": 0.11972654725607962,
+        "pin_load_ff": 78.90047454833984,
+        "wire_cap_ff": 31.5552,
+        "resistance_kohm": 1.0839329689999988
+      },
+      {
+        "node": "max_cap381",
+        "cell_delay_proxy_ns": 0.09379768714700448,
+        "wire_delay_proxy_ns": 0.1282637268253845,
+        "pin_load_ff": 90.72943115234375,
+        "wire_cap_ff": 30.7396,
+        "resistance_kohm": 1.0559376789999997
+      },
+      {
+        "node": "_133141_",
+        "cell_delay_proxy_ns": 0.03508289409697249,
+        "wire_delay_proxy_ns": 6.1844612491423475e-06,
+        "pin_load_ff": 0.9468140006065369,
+        "wire_cap_ff": 0.16221,
+        "resistance_kohm": 0.005576490000000001
+      },
+      {
+        "node": "_133148_",
+        "cell_delay_proxy_ns": 0.05316226633135299,
+        "wire_delay_proxy_ns": 1.2479678513084023e-05,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.259433,
+        "resistance_kohm": 0.008915819999999998
+      }
+    ]
+  },
+  {
+    "node": "_189737_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap474/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap474/A",
+        "target": "max_cap474/Z",
+        "actual_delay_ns": 0.09830000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap474/Z",
+        "target": "max_cap473/A",
+        "actual_delay_ns": 0.010099999999999996
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap473/A",
+        "target": "max_cap473/Z",
+        "actual_delay_ns": 0.10789999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap473/Z",
+        "target": "max_cap472/A",
+        "actual_delay_ns": 0.00660000000000006
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap472/A",
+        "target": "max_cap472/Z",
+        "actual_delay_ns": 0.11549999999999996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap472/Z",
+        "target": "wire471/A",
+        "actual_delay_ns": 0.02419999999999998
+      },
+      {
+        "kind": "cell",
+        "source": "wire471/A",
+        "target": "wire471/Z",
+        "actual_delay_ns": 0.0974
+      },
+      {
+        "kind": "wire",
+        "source": "wire471/Z",
+        "target": "max_cap470/A",
+        "actual_delay_ns": 0.04910000000000007
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap470/A",
+        "target": "max_cap470/Z",
+        "actual_delay_ns": 0.08179999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap470/Z",
+        "target": "max_cap469/A",
+        "actual_delay_ns": 0.005600000000000063
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap469/A",
+        "target": "max_cap469/Z",
+        "actual_delay_ns": 0.09739999999999989
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap469/Z",
+        "target": "_133172_/A1",
+        "actual_delay_ns": 0.013000000000000058
+      },
+      {
+        "kind": "cell",
+        "source": "_133172_/A1",
+        "target": "_133172_/ZN",
+        "actual_delay_ns": 0.060999999999999895
+      },
+      {
+        "kind": "wire",
+        "source": "_133172_/ZN",
+        "target": "_189737_/D",
+        "actual_delay_ns": 0.001999999999999993
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap474",
+        "cell_delay_proxy_ns": 0.10406660145644271,
+        "wire_delay_proxy_ns": 0.12234040704816393,
+        "pin_load_ff": 112.83858489990234,
+        "wire_cap_ff": 25.7057,
+        "resistance_kohm": 0.8830418889999998
+      },
+      {
+        "node": "max_cap473",
+        "cell_delay_proxy_ns": 0.12335719622298297,
+        "wire_delay_proxy_ns": 0.25401474487471,
+        "pin_load_ff": 127.28047943115234,
+        "wire_cap_ff": 43.3404,
+        "resistance_kohm": 1.4887670589999984
+      },
+      {
+        "node": "max_cap472",
+        "cell_delay_proxy_ns": 0.12303442800349138,
+        "wire_delay_proxy_ns": 0.1996229398626818,
+        "pin_load_ff": 135.91787719726562,
+        "wire_cap_ff": 34.1663,
+        "resistance_kohm": 1.1736714323000002
+      },
+      {
+        "node": "wire471",
+        "cell_delay_proxy_ns": 0.12829215878369996,
+        "wire_delay_proxy_ns": 0.2564856192334171,
+        "pin_load_ff": 137.0736846923828,
+        "wire_cap_ff": 41.7531,
+        "resistance_kohm": 1.4342684720000012
+      },
+      {
+        "node": "max_cap470",
+        "cell_delay_proxy_ns": 0.0832990359086274,
+        "wire_delay_proxy_ns": 0.0774343942096481,
+        "pin_load_ff": 82.38524627685547,
+        "wire_cap_ff": 21.6642,
+        "resistance_kohm": 0.744207652999999
+      },
+      {
+        "node": "max_cap469",
+        "cell_delay_proxy_ns": 0.13019761829112547,
+        "wire_delay_proxy_ns": 0.28086676753667816,
+        "pin_load_ff": 137.0688018798828,
+        "wire_cap_ff": 44.9264,
+        "resistance_kohm": 1.5432646829999987
+      },
+      {
+        "node": "_133172_",
+        "cell_delay_proxy_ns": 0.09469382236402585,
+        "wire_delay_proxy_ns": 0.0037188792732687206,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 9.8508,
+        "resistance_kohm": 0.33835399999999993
+      }
+    ]
+  },
+  {
+    "node": "_189738_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.005199999999999992
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1262
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap474/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap474/A",
+        "target": "max_cap474/Z",
+        "actual_delay_ns": 0.09830000000000001
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap474/Z",
+        "target": "max_cap473/A",
+        "actual_delay_ns": 0.010099999999999996
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap473/A",
+        "target": "max_cap473/Z",
+        "actual_delay_ns": 0.10789999999999995
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap473/Z",
+        "target": "max_cap472/A",
+        "actual_delay_ns": 0.00660000000000006
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap472/A",
+        "target": "max_cap472/Z",
+        "actual_delay_ns": 0.11549999999999996
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap472/Z",
+        "target": "wire471/A",
+        "actual_delay_ns": 0.02419999999999998
+      },
+      {
+        "kind": "cell",
+        "source": "wire471/A",
+        "target": "wire471/Z",
+        "actual_delay_ns": 0.0974
+      },
+      {
+        "kind": "wire",
+        "source": "wire471/Z",
+        "target": "max_cap470/A",
+        "actual_delay_ns": 0.04910000000000007
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap470/A",
+        "target": "max_cap470/Z",
+        "actual_delay_ns": 0.08179999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap470/Z",
+        "target": "max_cap469/A",
+        "actual_delay_ns": 0.005600000000000063
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap469/A",
+        "target": "max_cap469/Z",
+        "actual_delay_ns": 0.09739999999999989
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap469/Z",
+        "target": "_133186_/A",
+        "actual_delay_ns": 0.015000000000000051
+      },
+      {
+        "kind": "cell",
+        "source": "_133186_/A",
+        "target": "_133186_/ZN",
+        "actual_delay_ns": 0.05299999999999992
+      },
+      {
+        "kind": "wire",
+        "source": "_133186_/ZN",
+        "target": "_133187_/B2",
+        "actual_delay_ns": 0.0
+      },
+      {
+        "kind": "cell",
+        "source": "_133187_/B2",
+        "target": "_133187_/ZN",
+        "actual_delay_ns": 0.051000000000000136
+      },
+      {
+        "kind": "wire",
+        "source": "_133187_/ZN",
+        "target": "_133188_/A",
+        "actual_delay_ns": 0.0
+      },
+      {
+        "kind": "cell",
+        "source": "_133188_/A",
+        "target": "_133188_/ZN",
+        "actual_delay_ns": 0.007999999999999972
+      },
+      {
+        "kind": "wire",
+        "source": "_133188_/ZN",
+        "target": "_189738_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap474",
+        "cell_delay_proxy_ns": 0.10406660145644271,
+        "wire_delay_proxy_ns": 0.12234040704816393,
+        "pin_load_ff": 112.83858489990234,
+        "wire_cap_ff": 25.7057,
+        "resistance_kohm": 0.8830418889999998
+      },
+      {
+        "node": "max_cap473",
+        "cell_delay_proxy_ns": 0.12335719622298297,
+        "wire_delay_proxy_ns": 0.25401474487471,
+        "pin_load_ff": 127.28047943115234,
+        "wire_cap_ff": 43.3404,
+        "resistance_kohm": 1.4887670589999984
+      },
+      {
+        "node": "max_cap472",
+        "cell_delay_proxy_ns": 0.12303442800349138,
+        "wire_delay_proxy_ns": 0.1996229398626818,
+        "pin_load_ff": 135.91787719726562,
+        "wire_cap_ff": 34.1663,
+        "resistance_kohm": 1.1736714323000002
+      },
+      {
+        "node": "wire471",
+        "cell_delay_proxy_ns": 0.12829215878369996,
+        "wire_delay_proxy_ns": 0.2564856192334171,
+        "pin_load_ff": 137.0736846923828,
+        "wire_cap_ff": 41.7531,
+        "resistance_kohm": 1.4342684720000012
+      },
+      {
+        "node": "max_cap470",
+        "cell_delay_proxy_ns": 0.0832990359086274,
+        "wire_delay_proxy_ns": 0.0774343942096481,
+        "pin_load_ff": 82.38524627685547,
+        "wire_cap_ff": 21.6642,
+        "resistance_kohm": 0.744207652999999
+      },
+      {
+        "node": "max_cap469",
+        "cell_delay_proxy_ns": 0.13019761829112547,
+        "wire_delay_proxy_ns": 0.28086676753667816,
+        "pin_load_ff": 137.0688018798828,
+        "wire_cap_ff": 44.9264,
+        "resistance_kohm": 1.5432646829999987
+      },
+      {
+        "node": "_133186_",
+        "cell_delay_proxy_ns": 0.05918304630461093,
+        "wire_delay_proxy_ns": 7.932063474375032e-05,
+        "pin_load_ff": 1.615610957145691,
+        "wire_cap_ff": 0.913109,
+        "resistance_kohm": 0.031367900000000004
+      },
+      {
+        "node": "_133187_",
+        "cell_delay_proxy_ns": 0.04776918910649345,
+        "wire_delay_proxy_ns": 8.647034618951757e-06,
+        "pin_load_ff": 1.7002300024032593,
+        "wire_cap_ff": 0.136891,
+        "resistance_kohm": 0.00470684
+      },
+      {
+        "node": "_133188_",
+        "cell_delay_proxy_ns": 0.016036489020317804,
+        "wire_delay_proxy_ns": 9.790366642424543e-06,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.210821,
+        "resistance_kohm": 0.007246160000000001
+      }
+    ]
+  },
+  {
+    "node": "_189739_",
+    "diagnostic_only": true,
+    "arcs": [
+      {
+        "kind": "wire",
+        "source": "ena",
+        "target": "input10/A",
+        "actual_delay_ns": 0.003899999999999981
+      },
+      {
+        "kind": "cell",
+        "source": "input10/A",
+        "target": "input10/Z",
+        "actual_delay_ns": 0.1284
+      },
+      {
+        "kind": "wire",
+        "source": "input10/Z",
+        "target": "max_cap476/A",
+        "actual_delay_ns": 0.001900000000000014
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap476/A",
+        "target": "max_cap476/Z",
+        "actual_delay_ns": 0.08370000000000004
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap476/Z",
+        "target": "max_cap423/A",
+        "actual_delay_ns": 0.025299999999999954
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap423/A",
+        "target": "max_cap423/Z",
+        "actual_delay_ns": 0.07139999999999998
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap423/Z",
+        "target": "_132303_/A",
+        "actual_delay_ns": 0.02710000000000004
+      },
+      {
+        "kind": "cell",
+        "source": "_132303_/A",
+        "target": "_132303_/ZN",
+        "actual_delay_ns": 0.13790000000000002
+      },
+      {
+        "kind": "wire",
+        "source": "_132303_/ZN",
+        "target": "max_cap416/A",
+        "actual_delay_ns": 0.004699999999999994
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap416/A",
+        "target": "max_cap416/Z",
+        "actual_delay_ns": 0.07260000000000004
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap416/Z",
+        "target": "max_cap392/A",
+        "actual_delay_ns": 0.02679999999999995
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap392/A",
+        "target": "max_cap392/Z",
+        "actual_delay_ns": 0.07709999999999997
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap392/Z",
+        "target": "max_cap388/A",
+        "actual_delay_ns": 0.0364
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap388/A",
+        "target": "max_cap388/Z",
+        "actual_delay_ns": 0.06519999999999994
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap388/Z",
+        "target": "max_cap386/A",
+        "actual_delay_ns": 0.049600000000000116
+      },
+      {
+        "kind": "cell",
+        "source": "max_cap386/A",
+        "target": "max_cap386/Z",
+        "actual_delay_ns": 0.0879999999999999
+      },
+      {
+        "kind": "wire",
+        "source": "max_cap386/Z",
+        "target": "_133189_/A1",
+        "actual_delay_ns": 0.005999999999999979
+      },
+      {
+        "kind": "cell",
+        "source": "_133189_/A1",
+        "target": "_133189_/ZN",
+        "actual_delay_ns": 0.02000000000000014
+      },
+      {
+        "kind": "wire",
+        "source": "_133189_/ZN",
+        "target": "_133199_/A",
+        "actual_delay_ns": 0.0
+      },
+      {
+        "kind": "cell",
+        "source": "_133199_/A",
+        "target": "_133199_/ZN",
+        "actual_delay_ns": 0.023999999999999917
+      },
+      {
+        "kind": "wire",
+        "source": "_133199_/ZN",
+        "target": "_189739_/D",
+        "actual_delay_ns": 0.0
+      }
+    ],
+    "source_costs": [
+      {
+        "node": "input10",
+        "cell_delay_proxy_ns": 0.15809722584135225,
+        "wire_delay_proxy_ns": 0.1405796903323418,
+        "pin_load_ff": 111.63152313232422,
+        "wire_cap_ff": 29.0831,
+        "resistance_kohm": 0.9990410890000002
+      },
+      {
+        "node": "max_cap476",
+        "cell_delay_proxy_ns": 0.10899593792965885,
+        "wire_delay_proxy_ns": 0.1353071444391339,
+        "pin_load_ff": 119.89873504638672,
+        "wire_cap_ff": 26.8421,
+        "resistance_kohm": 0.9220824209999998
+      },
+      {
+        "node": "max_cap423",
+        "cell_delay_proxy_ns": 0.12831101725580898,
+        "wire_delay_proxy_ns": 0.2229614722285237,
+        "pin_load_ff": 142.56944274902344,
+        "wire_cap_ff": 36.2887,
+        "resistance_kohm": 1.2465827320000002
+      },
+      {
+        "node": "_132303_",
+        "cell_delay_proxy_ns": 0.1372018491665455,
+        "wire_delay_proxy_ns": 0.10926446711938256,
+        "pin_load_ff": 70.94319915771484,
+        "wire_cap_ff": 31.1553,
+        "resistance_kohm": 1.0701868100000003
+      },
+      {
+        "node": "max_cap416",
+        "cell_delay_proxy_ns": 0.09038792816308241,
+        "wire_delay_proxy_ns": 0.17723796082242746,
+        "pin_load_ff": 71.25682067871094,
+        "wire_cap_ff": 44.5542,
+        "resistance_kohm": 1.5304066899999988
+      },
+      {
+        "node": "max_cap392",
+        "cell_delay_proxy_ns": 0.0930699139745508,
+        "wire_delay_proxy_ns": 0.13825215629060625,
+        "pin_load_ff": 86.79405212402344,
+        "wire_cap_ff": 33.4668,
+        "resistance_kohm": 1.1496023340000003
+      },
+      {
+        "node": "max_cap388",
+        "cell_delay_proxy_ns": 0.08929531083586653,
+        "wire_delay_proxy_ns": 0.13706518115025473,
+        "pin_load_ff": 78.99549865722656,
+        "wire_cap_ff": 35.0027,
+        "resistance_kohm": 1.2023451490000006
+      },
+      {
+        "node": "max_cap386",
+        "cell_delay_proxy_ns": 0.09382183419466146,
+        "wire_delay_proxy_ns": 0.14403716864605245,
+        "pin_load_ff": 87.00018310546875,
+        "wire_cap_ff": 34.509,
+        "resistance_kohm": 1.1854015060000005
+      },
+      {
+        "node": "_133189_",
+        "cell_delay_proxy_ns": 0.022798827078548942,
+        "wire_delay_proxy_ns": 2.049402913088412e-05,
+        "pin_load_ff": 1.6707160472869873,
+        "wire_cap_ff": 0.302273,
+        "resistance_kohm": 0.010387299999999999
+      },
+      {
+        "node": "_133199_",
+        "cell_delay_proxy_ns": 0.03365836433401392,
+        "wire_delay_proxy_ns": 7.083336404046995e-06,
+        "pin_load_ff": 1.1402900218963623,
+        "wire_cap_ff": 0.158623,
+        "resistance_kohm": 0.0054532800000000005
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "jpeg": {
+    "old_median_absolute_wire_error_ns": 0.9614068901139784,
+    "corrected_median_absolute_wire_error_ns": 0.11703459108481118,
+    "exact_sink_median_absolute_error_ns": 0.005123459799866939,
+    "passed": true
+  },
+  "other_12": {
+    "old_median_absolute_wire_error_ns": 0.1834616058643632,
+    "corrected_median_absolute_wire_error_ns": 0.022247386227685725,
+    "exact_sink_median_absolute_error_ns": 0.0035704656421052527,
+    "passed": true
+  }
+}

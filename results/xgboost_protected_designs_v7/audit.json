@@ -1,0 +1,26 @@
+{
+  "audit": {
+    "jpeg": {
+      "correct": 3317,
+      "endpoints": 4403,
+      "within_100ps_pct": 75.33499886441064,
+      "model_excludes_design": true,
+      "preprocessing_excludes_design": true,
+      "checkpoint_replay": "passed",
+      "dataset_label_alignment": "passed"
+    },
+    "dynamic_node": {
+      "correct": 2588,
+      "endpoints": 2588,
+      "within_100ps_pct": 100.0,
+      "model_excludes_design": true,
+      "preprocessing_excludes_design": true,
+      "checkpoint_replay": "passed",
+      "dataset_label_alignment": "passed"
+    }
+  },
+  "other_predictions_identical": true,
+  "source_hashes_verified": true,
+  "dataset_hash_verified": true,
+  "prediction_reload_verified": true
+}

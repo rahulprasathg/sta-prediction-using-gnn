@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "endpoints": 20,
+    "within_100ps_pct": 60.0,
+    "mae_ns": 0.10108409922122955,
+    "rmse_ns": 0.15291914451535712
+  },
+  "physical": {
+    "endpoints": 20,
+    "within_100ps_pct": 60.0,
+    "mae_ns": 0.07523056039810179,
+    "rmse_ns": 0.0965102816210904
+  },
+  "candidate": {
+    "endpoints": 20,
+    "within_100ps_pct": 100.0,
+    "mae_ns": 0.024102260160446143,
+    "rmse_ns": 0.02970636517966
+  },
+  "best_existing_hits": 12,
+  "candidate_hits": 20,
+  "selected_for_exploratory_configuration": true
+}

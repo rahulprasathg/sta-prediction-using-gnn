@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "endpoints": 26,
+    "within_100ps_pct": 50.0,
+    "mae_ns": 0.14428587447679958,
+    "rmse_ns": 0.19130084815899373
+  },
+  "budget_branch": {
+    "endpoints": 26,
+    "within_100ps_pct": 50.0,
+    "mae_ns": 0.11559618779329145,
+    "rmse_ns": 0.14512108432906434
+  }
+}

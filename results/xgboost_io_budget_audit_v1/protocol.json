@@ -1,0 +1,5 @@
+{
+  "source_sha256": "82efae5285bc3219b64e2366d8cc619c39d1ec357222a0547e416d8a0a4739d8",
+  "scope": "Feature extraction independent of labels/STA reports. Separate diagnostic join only. No training. Budget from accepted configuration; input clock associations/false paths from SDC; registers terminate upstream reachability.",
+  "feature_rows": 19686
+}

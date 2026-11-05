@@ -1,0 +1,18 @@
+{
+  "physical_baseline": {
+    "endpoints": 19686,
+    "within_100ps_pct": 61.98313522300112,
+    "mae_ns": 0.1399656812183139,
+    "rmse_ns": 0.23003655165073625
+  },
+  "selected_configuration": {
+    "endpoints": 19686,
+    "within_100ps_pct": 64.06075383521285,
+    "mae_ns": 0.128272636836774,
+    "rmse_ns": 0.21814178521973138
+  },
+  "reference_original_accuracy_pct": 64.6855633445088,
+  "gain_over_physical_pp": 2.0776186122117295,
+  "protected_gcd_fifo_unchanged": true,
+  "scope": "Retrospective selection by named test design. Not a learned router, deployable unseen-circuit selector, or unbiased generalization estimate. No retraining. Original checkpoints preserved."
+}

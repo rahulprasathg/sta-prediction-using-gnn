@@ -1,0 +1,13 @@
+{
+  "evaluation_mode": "training_set",
+  "selection_mode": "physical_aes_only",
+  "original_model": "/home/rahul/fyp/results/xgboost_all_design_training_v1/original.ubj",
+  "physical_model": "/home/rahul/fyp/results/xgboost_all_design_training_v1/physical.ubj",
+  "preprocessing": "/home/rahul/fyp/results/xgboost_all_design_training_v1/preprocessing.joblib",
+  "sha256": {
+    "original.ubj": "64b257a46c95ab63323d7bd72ab42d6f9d66f142ac113fc9d5cd24e7ca184ecd",
+    "physical.ubj": "d3ceda8bbb726415de1beaad0572970668aaa88360e0d9663ae140dd09668da0",
+    "preprocessing.joblib": "95e4e083f245ca681195a47a0fa15ac51ed63608f8d6bf655a85150b176e04f4",
+    "predictions.csv": "c62e64a70b70e0812787c2fc00cbe30a49b15e0954d2c12f193ffda12c5b03f2"
+  }
+}

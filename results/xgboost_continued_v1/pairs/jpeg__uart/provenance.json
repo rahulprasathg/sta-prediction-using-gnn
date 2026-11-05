@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/jpeg__uart/model.ubj",
+  "source_sha256": "f2deced880a731df025d35208cd0ce00da98ca67ca4c1f969a44cdfedb931340",
+  "excluded": [
+    "jpeg",
+    "uart"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

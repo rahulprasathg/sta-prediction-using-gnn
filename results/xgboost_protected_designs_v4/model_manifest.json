@@ -1,0 +1,442 @@
+{
+  "designs": {
+    "aes": {
+      "model": "/home/rahul/fyp/results/xgboost_aes_launch_v1/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_aes_launch_v1/preprocessing.joblib",
+      "feature_recipe": "launch",
+      "prediction_column": "candidate",
+      "training_designs": [
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "6a523546f08b7a0f8ae708a15c6f4a52ba720a9929549a51401a23e8e267f5b2",
+        "preprocessing.joblib": "a47d89a645e499ec726995ba744388ad429af39401c4833200031e4b3cf04f92",
+        "predictions.csv": "ae19e09b34028cc6c720992eefb20446061e0bedd7692b10196b59538df0162d"
+      }
+    },
+    "dynamic_node": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/dynamic_node/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/dynamic_node/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "baseline.ubj": "2967f9ea7fcdfdf491f7117888abd526f976a3b616d9a13932387452fbe65db3",
+        "preprocessing.joblib": "ef00c991b4a66af57c8a4a2ec212f3196909d35d908af4f09f9ece071c06357c",
+        "predictions.csv": "9b1f3259d29532027f34e49265249170e0048f9ea721a9a8d24aebe52d268bab"
+      }
+    },
+    "ethmac": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/ethmac/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/ethmac/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "baseline.ubj": "8b8c9d6c733d3d44b157f134a08941878fa9e2d82d5985a56f854b81a7585708",
+        "preprocessing.joblib": "e823dd50848c91a9ffddfdef66f7625ee93c14fb47e82aef7683194fe7906c33",
+        "predictions.csv": "77e54f5928d036186e00fab018abf7db588b921f9d2836a44876dac0bde77999"
+      }
+    },
+    "fifo": {
+      "model": "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_physical_full_v1/fifo/preprocessing.joblib",
+      "feature_recipe": "physical",
+      "prediction_column": "physical",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "adc5bb4754132c650a740602892f55e9ae4d9862be0adaecdee2502ea97b9017",
+        "preprocessing.joblib": "bae5a85f7ea31c6ca8bae6ff0efe5c382a70d0195c6f46906e298b73a0220e03",
+        "predictions.csv": "98f96c30e2a33761d2b71b7576d114a402f6d28634dfe772c0342cfb53d5798a"
+      }
+    },
+    "gcd": {
+      "model": "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_physical_full_v1/gcd/preprocessing.joblib",
+      "feature_recipe": "physical",
+      "prediction_column": "physical",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "362140cd14bc4471166e2cd60d9743fa01724dfa42476db1e36ea4d4a41bbb26",
+        "preprocessing.joblib": "d6d66cef10e4b13b2c34b138cb9f5cbfc6fbf9212f1610d2038c988230b430bd",
+        "predictions.csv": "b499f70c7862339b4cb5b79a6c4ae2912010410c54b4314a7a218bc0e13dbf15"
+      }
+    },
+    "jpeg": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/jpeg/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "baseline.ubj": "012fe2d7d259ccaba87ae2c11c464fe7103aaf1bcacf6a2fde7240328a28a09a",
+        "preprocessing.joblib": "a0895076700abc67a50031f2c2f27b3b1d68be977246bc31d7baa8efa4f93ae6",
+        "predictions.csv": "4ad1208d6c614cb66f31b745265ee83a8c6dff9970c8e37c06e65cb668d276c0"
+      }
+    },
+    "s298": {
+      "model": "/home/rahul/fyp/results/xgboost_s_design_launch_v1/s298/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_s_design_launch_v1/s298/preprocessing.joblib",
+      "feature_recipe": "launch",
+      "prediction_column": "candidate",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "2d789a84c70bb7fb05432870f786a887bf1982a4c3923bdbefff845d1648fa36",
+        "preprocessing.joblib": "2ca834d75989d172b7ae543e650208240694131bebd801e8ca0e928e979d7f78",
+        "predictions.csv": "4a7485030e9e1dafcfe14d9b7049e17d113d957a3d76f34d8f26a9c30ef6110d"
+      }
+    },
+    "s344": {
+      "model": "/home/rahul/fyp/results/xgboost_physical_full_v1/s344/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_physical_full_v1/s344/preprocessing.joblib",
+      "feature_recipe": "physical",
+      "prediction_column": "physical",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s386",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "2176f8396142f2930aafce9f9dae8c4a1407763399d4a42c9ef48ddfac5766f8",
+        "preprocessing.joblib": "e45232ef5f97fa72e45ca450399f926f2436e9116d61ff4291c368cc0960a41f",
+        "predictions.csv": "2954b208c2dc66659fc8c89d43d7da46571439b4ad0d4ad6a3d26903c3067f4c"
+      }
+    },
+    "s386": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/s386/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/s386/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s400",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "baseline.ubj": "f3321f12dc864d8a37870bbb82824d563cacf19b1d26fc08d8b20e475e0ed276",
+        "preprocessing.joblib": "6188a821404c89c932ae515850f011c1cc17226e405300928913b4b4df770f34",
+        "predictions.csv": "ee641a1546733e58e631ab312abde386d3a20f3fd4a97ae2bde7e7ffa94fcde4"
+      }
+    },
+    "s400": {
+      "model": "/home/rahul/fyp/results/xgboost_s_design_launch_v1/s400/model.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_s_design_launch_v1/s400/preprocessing.joblib",
+      "feature_recipe": "launch",
+      "prediction_column": "candidate",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s510",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "model.ubj": "59c0ec836a2f8820130966092fbac580fe88f99666f969fba2202e0023cc7996",
+        "preprocessing.joblib": "c9e6e537ab6503072b0e211b265d0d62ee88e6246f510856729014587451469b",
+        "predictions.csv": "41fa42bb02520882d341fcbf33b52d6fcd451b2d08cc736b1c4231f46a8391fd"
+      }
+    },
+    "s510": {
+      "feature_recipe": "output_specialist_with_retained_register_model",
+      "routing": "node_kind == output",
+      "register_model": {
+        "model": "/home/rahul/fyp/results/xgboost_s510_launch_v1/model.ubj",
+        "preprocessing": "/home/rahul/fyp/results/xgboost_s510_launch_v1/preprocessing.joblib",
+        "feature_recipe": "launch",
+        "prediction_column": "candidate",
+        "training_designs": [
+          "aes",
+          "dynamic_node",
+          "ethmac",
+          "fifo",
+          "gcd",
+          "jpeg",
+          "s298",
+          "s344",
+          "s386",
+          "s400",
+          "spi",
+          "uart"
+        ],
+        "sha256": {
+          "model.ubj": "3a0ac8b06d4878bc3a20be35e99cd25bde112249a612929f3177f1e350449e34",
+          "preprocessing.joblib": "a9352e58d9c23af12e7adc595b543096f5dc2e6238be8f525479b0ae3dcc7f3d",
+          "predictions.csv": "404b8316a152a77599a770db09d9349e6f318b8fbd5a87fb0d0f6e52dc926282"
+        }
+      },
+      "output_model": "/home/rahul/fyp/results/xgboost_s_output_specialists_v1/s510/output_model.ubj",
+      "output_preprocessing": "/home/rahul/fyp/results/xgboost_s_output_specialists_v1/s510/preprocessing.joblib",
+      "output_feature_recipe": "launch",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "spi",
+        "uart"
+      ],
+      "sha256": {
+        "output_model.ubj": "9c4f5b0d296155827ccfba8417ce436aaaa2da2850e05556334960be9cd38291",
+        "preprocessing.joblib": "0505819ea00082321030fbfe07b28ab1527711f3d6c4fd8b67e0b3ce7723beca",
+        "predictions.csv": "7b8d7662143a5296da9bc1804ff10142d6eb057b49ee0f34fee07e6beb7c24d9"
+      }
+    },
+    "spi": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/spi/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/spi/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "uart"
+      ],
+      "sha256": {
+        "baseline.ubj": "03f272881abc8fdeae05d8ac1c46c2864adc353d66a9669029d2956fb2e293f7",
+        "preprocessing.joblib": "136cf5193b1e8054daafdab6556c1c327e197c6d1dbd5b33a09c9c47145c0daa",
+        "predictions.csv": "42ac2ce6f74f560d662c5cf76903fca9b90cba218569b0baab3d7a7431fcf265"
+      }
+    },
+    "uart": {
+      "model": "/home/rahul/fyp/results/xgboost_pinload_v1/uart/baseline.ubj",
+      "preprocessing": "/home/rahul/fyp/results/xgboost_pinload_v1/uart/preprocessing.joblib",
+      "feature_recipe": "original",
+      "prediction_column": "baseline",
+      "training_designs": [
+        "aes",
+        "dynamic_node",
+        "ethmac",
+        "fifo",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s386",
+        "s400",
+        "s510",
+        "spi"
+      ],
+      "sha256": {
+        "baseline.ubj": "84b114c58f08dada0fa18104c7320bbe0e02be274d934b3eed492211cab5ba4b",
+        "preprocessing.joblib": "796d9ddcd9335580fe22ca8a0017d077bbe3e74e619e272051200012868a830d",
+        "predictions.csv": "2b0af496933e6c1b32bc10dbab862f7ed0354a6726b7d7f7d4859a3c870ed10b"
+      }
+    }
+  },
+  "scope": "Exploratory per-design model selection after inspecting held-out test results. Not a learned selector or validated unseen-circuit accuracy. Each model excludes its evaluated design from fitting. Original single-model baseline is reported separately.",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "launch_features_file": "/home/rahul/fyp/results/xgboost_jpeg_launch_v1/features.csv",
+  "launch_features_sha256": "2381d5e9b872809bd82e181b23b2f0ce63e6a05b6cd998ae632499824961da30",
+  "physical_sources": {
+    "sources": {
+      "aes": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/aes/setup_repair/post_repair.spef",
+        "spef_sha256": "bb4e6410c7f5d0a2cd34faa7cab621b1d730a350610c8768f26b41133402803a",
+        "netlist_sha256": "c937187b169a1350fefcbba6f4428bcc4b55f8358ce36f9de1854b4780ffe366"
+      },
+      "dynamic_node": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef",
+        "spef_sha256": "13646136a8c7ed6b2922c6ebc40ad3fbd7982a4a1520d80774fd28a99f14605e",
+        "netlist_sha256": "096aec0edb4b2bcb9a4678889d04ed126032740908fafafb8751f7bd07c27f08"
+      },
+      "ethmac": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/ethmac/post_repair.spef",
+        "spef_sha256": "804ec81cf353d37e8fd2b957ee7225423e703636d6e3ac0f9744360626fbb2ac",
+        "netlist_sha256": "234645adeed119618c31d0b4bc9a931cb11366ed4aafb4f7757189a0ea9fb0d7"
+      },
+      "fifo": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/fifo/post_repair.spef",
+        "spef_sha256": "d218d308dc373a3db877b7f4525ceb597ea426e236f066237d8a22355c6d7116",
+        "netlist_sha256": "3b61f0dee526207041da439073825ded42e00c0e6c8b8d20b67f3fc7bb587f4c"
+      },
+      "gcd": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/gcd/post_repair.spef",
+        "spef_sha256": "ce75f7ef1f626086a3d25fa839f33be65052d37299dec2718998b7050f099d62",
+        "netlist_sha256": "ccd20ac6e280a2c782722ed295775c296c764f55d44fca08c6056441a20ed7d8"
+      },
+      "jpeg": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/jpeg/post_repair.spef",
+        "spef_sha256": "d7f8858a2dbfeccd4de9e27b3c799dc8ff9d665da8a0411543e25670af902032",
+        "netlist_sha256": "dae5aab8da8ec26e2f75a350223a2d5f3c638c86920b023f98a3a04fc8a1609a"
+      },
+      "s298": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s298/post_repair.spef",
+        "spef_sha256": "4deba7eadaaf9d7dad245c22549a2dea66cf3b01c5f87f85992066519392af92",
+        "netlist_sha256": "59d15a7fe318e5526b30bee27c01f0320149bc53bd672b3b9469d93eb148f854"
+      },
+      "s344": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s344/post_repair.spef",
+        "spef_sha256": "a2129a95135f79b5327b25a4a2e14e17155db7debb9e5700aa240e1a5c9fee9a",
+        "netlist_sha256": "9e0a7c14f91d109a8fa0f262a7ddaf2766a13c3f19748b5eeabbbeb08eaec5ed"
+      },
+      "s386": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s386/post_repair.spef",
+        "spef_sha256": "4921ee24ef2f1286f1220553f896ce9fb8cdd00c7843d3a8812d3a7baa205368",
+        "netlist_sha256": "77a7a03580a9d3c63455b6e8c1c7a690015fbf4207b641e9a01250fdfd265c1c"
+      },
+      "s400": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s400/post_repair.spef",
+        "spef_sha256": "a866201a65943086e6339e2c3afb320fd01d53f11574a8473e9f7074970f1dbd",
+        "netlist_sha256": "acb91b9a42ddab51908a0834599880e064b9c2584d5362cbcf575c947ee828dd"
+      },
+      "s510": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/s510/post_repair.spef",
+        "spef_sha256": "82b8917beac311ad5c93d5cc061b8f0fe0d47cdda1f860a06faef841a62d27e0",
+        "netlist_sha256": "2d186c2b311edb8f94fb477c8f43bb209509f51d62f4c801d8fc091a0e0c21cf"
+      },
+      "spi": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/automated_v1/spi/post_repair.spef",
+        "spef_sha256": "73af084064bc9ed54cf2abbc8a6553f9be769b81c7e35049659a99d63f6cacce",
+        "netlist_sha256": "8f031baf5342a3d159c3b76831ffabbe573cbc5f509cd1b61f3318151fbcec16"
+      },
+      "uart": {
+        "spef": "/home/rahul/fyp/results/electrical_repair/benchmark_v1/uart/post_repair.spef",
+        "spef_sha256": "03b6ea06c1629abe9fb5fd27e675e2265aa721745c05d916560739b57ca14e98",
+        "netlist_sha256": "5368e87174fae5339fbddd1b39a4037fb05fc8d88df3adf621685f88304c6eb0"
+      }
+    },
+    "liberty_sha256": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+    "extractor_sha256": "15ff53fda0d1c4b5e6d86fa1a6352c2a852be3b729d3c61fe6f550a923abe313",
+    "feature_names": [
+      "driver_total_load_ff",
+      "driver_wire_cap_ff",
+      "driver_wire_resistance_kohm",
+      "path_total_load_per_drive_sum",
+      "path_log_total_load_per_drive_sum",
+      "path_wire_rc_sum_ns",
+      "cone_wire_cap_max_ff",
+      "cone_wire_rc_max_ns"
+    ],
+    "limitation": "Requires repaired placement SPEF. Net RC sum is a proxy, not exact path delay. No STA reports or timing labels used as features."
+  },
+  "source_sha256": "24a2042c0da08556aef875c405695166e44eeb740d210b9b80604c0c598e2cbc"
+}

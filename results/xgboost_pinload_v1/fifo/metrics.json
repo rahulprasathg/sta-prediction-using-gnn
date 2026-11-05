@@ -1,0 +1,20 @@
+[
+  {
+    "design": "fifo",
+    "model": "baseline",
+    "endpoints": 1094,
+    "within_100ps_pct": 49.90859232175503,
+    "mae_ns": 0.07988428910297275,
+    "rmse_ns": 0.09726162910271263,
+    "fit_and_replay_seconds": 0.6700719319999848
+  },
+  {
+    "design": "fifo",
+    "model": "pinload",
+    "endpoints": 1094,
+    "within_100ps_pct": 28.610603290676416,
+    "mae_ns": 0.11146625421557184,
+    "rmse_ns": 0.12854911033944968,
+    "fit_and_replay_seconds": 0.7185696839999878
+  }
+]

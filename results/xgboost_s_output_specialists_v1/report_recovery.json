@@ -1,0 +1,9 @@
+{
+  "reason": "Duplicate endpoints keyword in final table only",
+  "retraining": false,
+  "executed_sha256": "c4084c2f015c0ba2b9cb9b9a661858b8d8abb7cea369a768ff428f46a4d4b429",
+  "corrected_sha256": "119842d8f57df05d7d908a8a0dcddd9daa158056251e80a36722ec86f3089b61",
+  "finalizer_sha256": "b7ccfc5032341ffd6dcd4799b4bdefa3e009f7a9d922e8e3bc9f016fcf65e919",
+  "checkpoint_replay": "passed",
+  "protected_artifacts_unchanged": true
+}

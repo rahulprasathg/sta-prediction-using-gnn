@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/s510__spi/model.ubj",
+  "source_sha256": "995bc2ff2d55d1dd9feea288b44410aa3aa39dcd5c34a536054ad98608e81320",
+  "excluded": [
+    "s510",
+    "spi"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

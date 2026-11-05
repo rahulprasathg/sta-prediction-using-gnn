@@ -1,0 +1,6 @@
+{
+  "endpoints": 19592,
+  "exact_feature_collision_unavoidable_misses": 0,
+  "in_sample_oracle_ceiling_pct": 100.0,
+  "note": "Only identical raw-feature conflicts; not a generalization forecast or achievable accuracy estimate."
+}

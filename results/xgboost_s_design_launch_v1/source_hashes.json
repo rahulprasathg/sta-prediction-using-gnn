@@ -1,0 +1,8 @@
+{
+  "xgboost_physical_features.py": "15ff53fda0d1c4b5e6d86fa1a6352c2a852be3b729d3c61fe6f550a923abe313",
+  "xgboost_oof_correction.py": "6647702def3273bc98a51fd555d39bdd27b82a94a699790c3362dfeb970e85d8",
+  "xgboost_pinload_experiment.py": "7eb90fa09e18c6eaf31a0cd58a382dc41764d05070190b0039fa40d66299ed34",
+  "jpeg_liberty_candidate.py": "3e6f411e0ad29fa33befd27682141d1f372d714b81124921404187243120d075",
+  "s_design_launch_batch.py": "24a2042c0da08556aef875c405695166e44eeb740d210b9b80604c0c598e2cbc",
+  "jpeg_launch_candidate.py": "ce39e2d4dd39d986d528a1b0ea75e36de048d7a2d4064cc6de0f5c43cd5e421f"
+}

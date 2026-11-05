@@ -1,0 +1,38 @@
+{
+  "selection": {
+    "weight": 0.75,
+    "offset_ns": 0.05769403076171897,
+    "validation_hits": 12488,
+    "validation_endpoints": 15283,
+    "selection_designs": [
+      "aes",
+      "dynamic_node",
+      "ethmac",
+      "fifo",
+      "gcd",
+      "s298",
+      "s344",
+      "s386",
+      "s400",
+      "s510",
+      "spi",
+      "uart"
+    ],
+    "method": "scalar densest residual interval, ties smallest absolute offset",
+    "jpeg_labels_used_for_fit": false
+  },
+  "jpeg_before_hits": 1893,
+  "jpeg_after_hits": 2481,
+  "jpeg_total": 4403,
+  "jpeg_before_pct": 42.99341358164887,
+  "jpeg_after_pct": 56.3479445832387,
+  "overall_before_hits": 13133,
+  "overall_candidate_hits": 13721,
+  "total": 19686,
+  "accepted": true,
+  "overall_before_pct": 66.71238443563954,
+  "overall_after_pct": 69.69927867520065,
+  "other_design_predictions_unchanged": true,
+  "scope": "Exploratory per-design configuration; repeated JPEG evaluation informed development. Calibration fitted exclusively on non-JPEG inner holdouts.",
+  "retained_configuration": "/home/rahul/fyp/results/xgboost_protected_designs_v5"
+}

@@ -1,0 +1,46 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "outer_excluded": "uart",
+  "validation_designs": [
+    [
+      "gcd",
+      "jpeg",
+      "s400",
+      "s510"
+    ],
+    [
+      "aes",
+      "dynamic_node",
+      "ethmac",
+      "s386"
+    ],
+    [
+      "fifo",
+      "s298",
+      "s344",
+      "spi"
+    ]
+  ],
+  "common": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_jobs": 4,
+    "random_state": 42
+  },
+  "candidates": {
+    "baseline": {
+      "objective": "reg:squarederror"
+    },
+    "physical": {
+      "objective": "reg:squarederror"
+    }
+  },
+  "budget_fits": 6,
+  "rationale": "Add independently extracted SPEF RC features; user authorized physical inputs.",
+  "gate": "Pooled and macro within-100ps improvement >=1 percentage point, improvement on >=2/3 validation folds, pooled MAE <=1.05*control. No full evaluation on failure.",
+  "source_sha256": "625c958f83bbb7c99f246a3c00379582bbb77b9f8d669d0911c56bfaac350bf3",
+  "scope": "Exploratory validation on previously inspected designs; no outer UART evaluation or new-circuit claim."
+}

@@ -1,0 +1,33 @@
+{
+  "correct": 15953,
+  "endpoints": 19686,
+  "within_100ps_pct": 81.03728538047343,
+  "previous_correct": 14105,
+  "previous_pct": 71.64990348470995,
+  "net_gain": 1848,
+  "mae_ns": 0.09238568357440312,
+  "rmse_ns": 0.2090566904302437,
+  "improved_designs": {
+    "jpeg": {
+      "correct": 3317,
+      "endpoints": 4403,
+      "within_100ps_pct": 75.33499886441064,
+      "model_excludes_design": true,
+      "preprocessing_excludes_design": true,
+      "checkpoint_replay": "passed",
+      "dataset_label_alignment": "passed"
+    },
+    "dynamic_node": {
+      "correct": 2588,
+      "endpoints": 2588,
+      "within_100ps_pct": 100.0,
+      "model_excludes_design": true,
+      "preprocessing_excludes_design": true,
+      "checkpoint_replay": "passed",
+      "dataset_label_alignment": "passed"
+    }
+  },
+  "other_11_design_predictions_unchanged": true,
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "scope": "Measured exploratory per-design benchmark on the existing 13 circuits; repeated evaluation informed model development. Each updated model excludes its evaluated circuit from fitting and preprocessing. Physical circuit data required. Not an independent unseen-circuit confirmation."
+}

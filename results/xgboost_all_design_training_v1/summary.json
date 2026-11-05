@@ -1,0 +1,29 @@
+{
+  "original": {
+    "endpoints": 19686,
+    "within_100ps_pct": 94.5545057401199,
+    "mae_ns": 0.032248900333623765,
+    "rmse_ns": 0.0520925565930486
+  },
+  "physical": {
+    "endpoints": 19686,
+    "within_100ps_pct": 97.29249212638423,
+    "mae_ns": 0.024871594212702706,
+    "rmse_ns": 0.039276099333409184
+  },
+  "selected": {
+    "endpoints": 19686,
+    "within_100ps_pct": 94.60530326120086,
+    "mae_ns": 0.03203479892409437,
+    "rmse_ns": 0.05189274469797592
+  },
+  "evaluation_mode": "training_set",
+  "selection_mode": "physical_aes_only",
+  "aes_gain_hits": 10,
+  "other_designs_that_lost_with_physical": [
+    "uart"
+  ],
+  "protected_artifacts_unchanged": true,
+  "checkpoint_replay": "both passed",
+  "elapsed_seconds": 16.761588669999995
+}

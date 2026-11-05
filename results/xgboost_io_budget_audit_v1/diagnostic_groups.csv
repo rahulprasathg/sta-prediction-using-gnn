@@ -1,0 +1,12 @@
+design,input_only,register_only,mixed,diagnostic_launch,n,misses,median_error_ns
+dynamic_node,False,False,True,input,1612,545,-0.0064028489589690995
+dynamic_node,False,False,True,register,500,480,-0.137277606010437
+dynamic_node,False,True,False,register,475,371,0.1418256044387817
+dynamic_node,True,False,False,input,1,0,-0.0705567712783812
+ethmac,False,False,True,input,980,980,0.9025386667251604
+ethmac,False,False,True,register,77,77,0.3948999500274617
+ethmac,False,True,False,register,9566,878,0.00648579597473105
+ethmac,True,False,False,input,6,6,0.6768306303024296
+jpeg,False,False,True,input,3120,1722,-0.002828352451325
+jpeg,False,False,True,register,1256,769,-0.052871643543242294
+jpeg,False,True,False,register,27,19,-0.1076110615730279

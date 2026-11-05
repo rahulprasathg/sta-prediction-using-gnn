@@ -1,0 +1,20 @@
+{
+  "excluded": [
+    "s510",
+    "spi"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "uart"
+  ],
+  "saved_prediction_check": "passed on fitted samples"
+}

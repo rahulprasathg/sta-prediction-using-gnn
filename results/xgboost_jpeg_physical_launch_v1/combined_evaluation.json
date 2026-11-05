@@ -1,0 +1,39 @@
+{
+  "jpeg_previous": {
+    "endpoints": 4403,
+    "within_100ps_pct": 42.99341358164887,
+    "mae_ns": 0.14186060310855872,
+    "rmse_ns": 0.17516198167135033
+  },
+  "jpeg_candidate": {
+    "endpoints": 4403,
+    "within_100ps_pct": 8.494208494208493,
+    "mae_ns": 0.3642359586034935,
+    "rmse_ns": 0.40728957853547915
+  },
+  "jpeg_previous_hits": 1893,
+  "jpeg_candidate_hits": 374,
+  "net_correct_endpoints": -1519,
+  "overall_previous": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.71238443563954,
+    "mae_ns": 0.12018462888562062,
+    "rmse_ns": 0.22703438705685947
+  },
+  "overall_candidate": {
+    "endpoints": 19686,
+    "within_100ps_pct": 58.99624098344,
+    "mae_ns": 0.16992143119407324,
+    "rmse_ns": 0.2859796055905047
+  },
+  "overall_retained": {
+    "endpoints": 19686,
+    "within_100ps_pct": 66.71238443563954,
+    "mae_ns": 0.12018462888562062,
+    "rmse_ns": 0.22703438705685947
+  },
+  "selected": false,
+  "all_other_design_predictions_unchanged": true,
+  "evaluation": "JPEG excluded from training; unchanged 19,686-endpoint comparison.",
+  "scope": "Exploratory per-design model selection after inspecting held-out test results. Not a learned selector or validated unseen-circuit accuracy. Each model excludes its evaluated design from fitting. Original single-model baseline is reported separately."
+}

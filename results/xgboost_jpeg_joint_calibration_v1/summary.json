@@ -1,0 +1,90 @@
+{
+  "selection": {
+    "weight": 0.75,
+    "offset_ns": 0.05769403076171897,
+    "validation_sequential_hits": 12415,
+    "validation_joint_hits": 12080,
+    "validation_rows": [
+      {
+        "design": "aes",
+        "sequential": 653,
+        "joint": 653
+      },
+      {
+        "design": "dynamic_node",
+        "sequential": 1964,
+        "joint": 1752
+      },
+      {
+        "design": "ethmac",
+        "sequential": 9259,
+        "joint": 9136
+      },
+      {
+        "design": "fifo",
+        "sequential": 323,
+        "joint": 323
+      },
+      {
+        "design": "gcd",
+        "sequential": 48,
+        "joint": 48
+      },
+      {
+        "design": "s298",
+        "sequential": 19,
+        "joint": 19
+      },
+      {
+        "design": "s344",
+        "sequential": 26,
+        "joint": 26
+      },
+      {
+        "design": "s386",
+        "sequential": 6,
+        "joint": 6
+      },
+      {
+        "design": "s400",
+        "sequential": 25,
+        "joint": 25
+      },
+      {
+        "design": "s510",
+        "sequential": 10,
+        "joint": 10
+      },
+      {
+        "design": "spi",
+        "sequential": 34,
+        "joint": 34
+      },
+      {
+        "design": "uart",
+        "sequential": 48,
+        "joint": 48
+      }
+    ],
+    "selection_designs": [
+      "aes",
+      "dynamic_node",
+      "ethmac",
+      "fifo",
+      "gcd",
+      "s298",
+      "s344",
+      "s386",
+      "s400",
+      "s510",
+      "spi",
+      "uart"
+    ],
+    "jpeg_labels_used_for_fit": false
+  },
+  "jpeg_before_hits": 2481,
+  "jpeg_after_hits": 2481,
+  "jpeg_after_pct": 56.3479445832387,
+  "overall_candidate_pct": 69.69927867520065,
+  "accepted": false
+}

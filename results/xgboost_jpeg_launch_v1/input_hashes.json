@@ -1,0 +1,54 @@
+{
+  "aes": {
+    "sdc": "0bd9b0115a763942b2a0ef2ebfa049310d86a015399bd3b2574c03a3e95e064f",
+    "constraints": "d83830cc67fc1bdbcfa8f3750aa6c2e83f8e06fc868931e994372545d0d1cc12"
+  },
+  "dynamic_node": {
+    "sdc": "1447308fcccd37d822d9c9b0470fd94eb73d25f7906457891dce924312f0b5af",
+    "constraints": "b2922230d193d3f1b55c1da409c3d33138b0cc4919e2d0fd377e63d2d32763d5"
+  },
+  "ethmac": {
+    "sdc": "d7db3ff133836379ce1fa13708231596e36d356712fccd28cc5c78c9b1403689",
+    "constraints": "52b920ce64618c927afa88660e235a914263359bdbe3abc04167e2b12adc5f2e"
+  },
+  "fifo": {
+    "sdc": "02f48917e37bf8b077cabbc633fa9233bd97acbcf2ec1a772cc9ffa0e234953c",
+    "constraints": "da4dbcc498bdba7307823f4528ad39af97dbc5227304a214d747fec5b361ce97"
+  },
+  "gcd": {
+    "sdc": "09c61f18bee3e4493f73872930db7b7154562725211c1f13991f341ae522bc19",
+    "constraints": "e2d4189d6701e8007b405b43381140a2d13ec265be4f7238882800f737fca6fc"
+  },
+  "jpeg": {
+    "sdc": "48ee9036515ebe7aa8ac370e20001f01542ef7772b08dcd048d1a01dc8c84a7b",
+    "constraints": "8c26c6c3778a546c162c51633e8bc19826a57f598761c7603e1716d33e38f6e2"
+  },
+  "s298": {
+    "sdc": "65417d17b8dd29ec222cff8cf958b8727a9242ff8bb1d698a02f3ebc953b4f66",
+    "constraints": "73500aa8fd254e8231f7ea68035a878d8aa926def3e0dfe25fcc71683d8a9270"
+  },
+  "s344": {
+    "sdc": "7fce4b4efb4e7fc45d16dfb1bd6309fa9ef29a0aae6aef5c97d3bc2015bda299",
+    "constraints": "85d9fcf0ca8973cc47b4eabbd086db7884ce518e2a7fbd1f90d769dafd2a4122"
+  },
+  "s386": {
+    "sdc": "6060426ef858a35fd24bcd8d2b875e197ee1fb3d296e4fb953953cac20a2f791",
+    "constraints": "2edd2f6a6438e97f3e122244619505d54ec58d38d3a4009ab30376a7e9962e21"
+  },
+  "s400": {
+    "sdc": "69f83c9bdfad0c03e52850acc78131d4c283b741b386b8a55feab533970d9ebc",
+    "constraints": "2282ac7fe04be015807e5bbd3edde4a9273c69d15133f1959a305b7b2410ef44"
+  },
+  "s510": {
+    "sdc": "9f1e63599440656f4a102d7cfbde1460be3302587f64026db07350b2bb550f1f",
+    "constraints": "848c8015bb308b098543d0a620a4cc0b1728ac5ce3046e48d462688ceabf119a"
+  },
+  "spi": {
+    "sdc": "19b49ec9dfb2727dbec608a2a01a6f7a6beab4ed42c0c09f4b2bfe299d4a3089",
+    "constraints": "94f0c77971458dec000cbb216feb4332f8a55b56db44e7d32909189037ba87c3"
+  },
+  "uart": {
+    "sdc": "895a9910b8bb27a32fe4bbfc0e3270f4965e51d28a998b0108c6b95c28d4a920",
+    "constraints": "6e303e138478cf38ba118b3ae27d9d102caa4188b3dac366c09a9a50e6c3534a"
+  }
+}

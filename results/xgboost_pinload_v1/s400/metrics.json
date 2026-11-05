@@ -1,0 +1,20 @@
+[
+  {
+    "design": "s400",
+    "model": "baseline",
+    "endpoints": 27,
+    "within_100ps_pct": 59.25925925925925,
+    "mae_ns": 0.09186263660148335,
+    "rmse_ns": 0.11641199871742146,
+    "fit_and_replay_seconds": 0.8397419080000077
+  },
+  {
+    "design": "s400",
+    "model": "pinload",
+    "endpoints": 27,
+    "within_100ps_pct": 59.25925925925925,
+    "mae_ns": 0.08428286006715557,
+    "rmse_ns": 0.09966760000264124,
+    "fit_and_replay_seconds": 0.6967405050000366
+  }
+]

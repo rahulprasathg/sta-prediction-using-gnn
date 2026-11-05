@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/fifo__s298/model.ubj",
+  "source_sha256": "5a218ed875594e8f6caf5beef92392e45e8799f1d213ae92551b41ad0cb34014",
+  "excluded": [
+    "fifo",
+    "s298"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "gcd",
+    "jpeg",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

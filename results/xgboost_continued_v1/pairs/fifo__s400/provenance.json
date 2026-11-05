@@ -1,0 +1,23 @@
+{
+  "source": "/home/rahul/fyp/results/xgboost_oof_correction_v1/pairs/fifo__s400/model.ubj",
+  "source_sha256": "f3316874c215ae4e998b4bd3ba81be37360082c281f8bdc6d67afda22866b43a",
+  "excluded": [
+    "fifo",
+    "s400"
+  ],
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "original300_trees_unchanged": true,
+  "replay": "passed"
+}

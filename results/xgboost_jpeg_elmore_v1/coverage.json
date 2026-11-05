@@ -1,0 +1,67 @@
+{
+  "aes": {
+    "nets": 11812,
+    "driver_count": 11812,
+    "sink_count": 29977
+  },
+  "dynamic_node": {
+    "nets": 11016,
+    "driver_count": 11016,
+    "sink_count": 25429
+  },
+  "ethmac": {
+    "nets": 37710,
+    "driver_count": 37710,
+    "sink_count": 85619
+  },
+  "fifo": {
+    "nets": 3880,
+    "driver_count": 3880,
+    "sink_count": 8888
+  },
+  "gcd": {
+    "nets": 286,
+    "driver_count": 286,
+    "sink_count": 605
+  },
+  "jpeg": {
+    "nets": 62457,
+    "driver_count": 62457,
+    "sink_count": 142915
+  },
+  "s298": {
+    "nets": 101,
+    "driver_count": 101,
+    "sink_count": 207
+  },
+  "s344": {
+    "nets": 125,
+    "driver_count": 125,
+    "sink_count": 232
+  },
+  "s386": {
+    "nets": 117,
+    "driver_count": 117,
+    "sink_count": 266
+  },
+  "s400": {
+    "nets": 140,
+    "driver_count": 140,
+    "sink_count": 286
+  },
+  "s510": {
+    "nets": 188,
+    "driver_count": 188,
+    "sink_count": 421
+  },
+  "spi": {
+    "nets": 119,
+    "driver_count": 119,
+    "sink_count": 223
+  },
+  "uart": {
+    "nets": 536,
+    "driver_count": 536,
+    "sink_count": 1129
+  }
+}

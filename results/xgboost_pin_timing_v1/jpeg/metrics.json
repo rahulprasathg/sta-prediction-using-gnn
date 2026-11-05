@@ -1,0 +1,24 @@
+{
+  "design": "jpeg",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 2865,
+  "after_hits": 3317,
+  "endpoints": 4403,
+  "before_pct": 65.06927095162389,
+  "after_pct": 75.33499886441064,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

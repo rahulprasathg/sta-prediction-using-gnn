@@ -1,0 +1,37 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "liberty_sha256": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "random_state": 42,
+    "n_jobs": 4,
+    "objective": "reg:squarederror"
+  },
+  "features": [
+    "endpoint_data_cap_ff",
+    "endpoint_drive_strength",
+    "endpoint_pin_load_ff",
+    "driver_pin_load_max_ff",
+    "path_pin_load_sum_ff",
+    "path_load_per_drive_sum",
+    "path_log_load_per_drive_sum",
+    "cone_pin_load_max_ff"
+  ],
+  "profile_output_pin_load_ff": 3.898636,
+  "comparison": "paired GPU baseline and augmented model; all 13 outer designs; one fixed ablation; no hyperparameter selection or early stopping",
+  "limitations": "Pin-only loads omit wire capacitance. Multiple cell output loads reduced by max. No actual slew or STA timing used. Exploratory previously inspected holdouts.",
+  "source_hashes": {
+    "xgboost_pinload_experiment.py": "7eb90fa09e18c6eaf31a0cd58a382dc41764d05070190b0039fa40d66299ed34",
+    "gnn_data.py": "8b4f909ed36a78da67eb720c8b819a9e1bfc39cca7306eaf0fe901a54a347a82",
+    "parse_netlist.py": "e90ca5627436303d2e1b948184edf9117a8f08446dddc2b6231be0dd6a3cc1dc"
+  },
+  "versions": {
+    "xgboost": "3.4.1",
+    "numpy": "2.5.3"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

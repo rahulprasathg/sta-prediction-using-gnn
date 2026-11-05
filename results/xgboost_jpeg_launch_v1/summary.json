@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "endpoints": 4403,
+    "within_100ps_pct": 42.99341358164887,
+    "mae_ns": 0.14186060310855872,
+    "rmse_ns": 0.17516198167135033
+  },
+  "physical": {
+    "endpoints": 4403,
+    "within_100ps_pct": 36.3615716556893,
+    "mae_ns": 0.17822618911890664,
+    "rmse_ns": 0.2218542057624679
+  },
+  "candidate": {
+    "endpoints": 4403,
+    "within_100ps_pct": 14.240290710878947,
+    "mae_ns": 0.367264193539183,
+    "rmse_ns": 0.41566018439098956
+  },
+  "gained": 354,
+  "lost": 1620,
+  "gcd_fifo_and_original_checkpoints_unchanged": true,
+  "saved_checkpoint_replay": "passed",
+  "elapsed_seconds": 20.559946045,
+  "promoted": false
+}

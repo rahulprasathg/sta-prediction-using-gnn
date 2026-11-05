@@ -1,0 +1,26 @@
+{
+  "design": "s386",
+  "train_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "before_hits": 6,
+  "candidate_hits": 13,
+  "retained_hits": 13,
+  "endpoints": 13,
+  "before_pct": 46.15384615384615,
+  "candidate_pct": 100.0,
+  "retained_pct": 100.0,
+  "accepted": true,
+  "checkpoint_replay": "passed"
+}

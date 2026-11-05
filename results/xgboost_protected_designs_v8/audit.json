@@ -1,0 +1,11 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "all_endpoint_keys_and_labels_verified": true,
+  "all_11_checkpoint_replays_passed": true,
+  "all_11_test_designs_excluded_from_training": true,
+  "unchanged_predictions_verified": true,
+  "protected_hashes_verified": true,
+  "prediction_reload_verified": true,
+  "independent_new_process_replay": "passed for all 11",
+  "uniform_recipe_accuracy_matches_retained": true
+}

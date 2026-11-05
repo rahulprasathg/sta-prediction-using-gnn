@@ -1,0 +1,20 @@
+[
+  {
+    "design": "ethmac",
+    "model": "baseline",
+    "endpoints": 10629,
+    "within_100ps_pct": 81.73863957098504,
+    "mae_ns": 0.12181958849358973,
+    "rmse_ns": 0.27621590330775353,
+    "fit_and_replay_seconds": 0.5914025060000085
+  },
+  {
+    "design": "ethmac",
+    "model": "pinload",
+    "endpoints": 10629,
+    "within_100ps_pct": 78.66215071972904,
+    "mae_ns": 0.1300729711554398,
+    "rmse_ns": 0.2718024739780471,
+    "fit_and_replay_seconds": 0.5596077909999622
+  }
+]

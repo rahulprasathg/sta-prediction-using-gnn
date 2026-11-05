@@ -1,0 +1,22 @@
+{
+  "weight": 0.75,
+  "offset_ns": 0.05769403076171897,
+  "validation_hits": 12488,
+  "validation_endpoints": 15283,
+  "selection_designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "method": "scalar densest residual interval, ties smallest absolute offset",
+  "jpeg_labels_used_for_fit": false
+}

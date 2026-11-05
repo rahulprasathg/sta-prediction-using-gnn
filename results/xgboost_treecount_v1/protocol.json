@@ -1,0 +1,14 @@
+{
+  "counts": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "rule": "Maximize pooled inner within100ps; require >=1pp gain over300 and inner MAE<=1.05 times300. Otherwise retain300. Tie chooses fewer trees.",
+  "validation": "For outer A, each inner B model excludes BOTH A and B. Selection uses only the other12 designs. No outer labels in selection.",
+  "scope": "Exploratory previously inspected circuits; no retraining, no new features or data.",
+  "source_sha256": "95d8e128b90812063844030d1a2efb797010be031a0aed2c33f8bb633802fa13"
+}
