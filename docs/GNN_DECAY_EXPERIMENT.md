@@ -1,3 +1,5 @@
+> Completed all39 runs. Independent replay and hash verification passed. Pooled within100ps53.5812% (SD1.2714), +0.9059percentage points versus output-offset. See GNN_DECAY_RESULTS.md for final results; the launch notes below are historical.
+
 # Fixed late learning-rate decay
 
 Balanced loss completed all 39 runs; 39 models replayed, 156 artifact hashes and training source hashes verified, labels and endpoint identities aligned. Pooled within100ps mean 52.4569%, sample SD10.3731, versus output-offset52.6753%, SD1.6754: -0.2184 percentage points/-0.4147% relative. Macro accuracy improves39.8554% to45.6158%; pooled MAE/RMSE improve to0.181112/0.287941ns. This is a tradeoff, not a primary-accuracy promotion. Keep both; output-offset remains primary-metric leader. Full metrics in results/gnn_balanced_comparison.json.
