@@ -1,3 +1,5 @@
+> Completed39runs; independently verified39model replays and156artifact hashes. Pooled accuracy53.1952%, a0.3861percentage-point regression versus original decay. Not promoted. See results/gnn_late_decay_comparison.json. Launch notes below are historical.
+
 # Delayed decay: fixed 39-run protocol
 
 Single change from verified decay GNN: Adam learning rate remains0.001 for epochs1–150, then cosine-decays to0.0001 at epoch200 (previously decay began after100). The epoch directly determines learning rate, including after recovery. Same standalone output-offset path GraphSAGE, endpoint-weighted standardized MSE, initialization, train-only preprocessing, seeds42/43/44,13whole-design holdouts,200epochs,4CPUthreads. Output results/gnn_late_decay_v1. No training budget increase or held-out checkpoint selection.
