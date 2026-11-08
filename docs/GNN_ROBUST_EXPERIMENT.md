@@ -1,6 +1,6 @@
 # Standalone robust-loss GNN
 
-Status: implemented and smoke-tested; full evaluation queued after the path-GNN MSE sweep finishes. No accuracy improvement is claimed.
+Status: completed all 39 runs. Mean pooled within-100ps accuracy is 46.5762%, a decrease of 3.9944 percentage points relative to path GNN. This candidate is not promoted. See GNN_CYCLE_RESULTS.md and results/gnn_cycle_comparison.json for all metrics, variability and per-design regressions.
 
 The current path-GNN uses squared error. This candidate changes only its training objective to Huber loss with a fixed physical transition of 0.1 ns (100 ps). Its central curvature matches the preceding standardized MSE, while gradients for larger errors are bounded. This can reduce outlier dominance but does not directly maximize within-100ps accuracy and may worsen RMSE or generalization.
 

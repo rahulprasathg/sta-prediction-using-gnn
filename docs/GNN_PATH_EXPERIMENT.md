@@ -1,5 +1,5 @@
 # Standalone path-augmented GNN
-Status: running; no improvement claim yet.
+Status: completed all 39 runs. Mean pooled within-100ps accuracy is 50.5706% (sample SD 6.1161 points). All saved models replayed and artifact hashes verified. See GNN_CYCLE_RESULTS.md and results/gnn_cycle_comparison.json for the full comparison and per-design regressions.
 
 Adds two label-independent register-bounded longest-path load proxies to the neural prediction head's constraint inputs. Features are standardized using only the 12 training designs. The model remains entirely neural: no tree predictions, blending, or teacher labels.
 
