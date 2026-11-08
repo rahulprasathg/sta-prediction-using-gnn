@@ -1,3 +1,5 @@
+> Completed39runs and independently verified. Primary pooled accuracy58.1039%, +4.5227percentage points versus decay. See GNN_L1_RESULTS.md for final metrics and tradeoffs. Preparation notes below are historical.
+
 # Fixed absolute-error loss ablation
 
 Delayed decay completed39runs and failed to improve the primary metric:53.1952%(SD1.5102) versus best decay53.5812%(SD1.2714), -0.3861percentage points. All39models replayed and156artifact/source hashes checked. Macro accuracy40.1500% versus41.1972%. Retain original decay. Full comparison:results/gnn_late_decay_comparison.json.
