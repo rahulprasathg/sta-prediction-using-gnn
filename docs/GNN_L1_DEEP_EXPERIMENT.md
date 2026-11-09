@@ -1,3 +1,5 @@
+> Completed and verified:39models replayed,156artifact hashes checked. Pooled accuracy53.7743%, a4.3296percentage-point regression versus L1. Not promoted. Final metrics in results/gnn_l1_deep_comparison.json. Launch notes below are historical.
+
 # Six-layer standalone L1 GNN
 
 Single change from best L1: message-passing depth3 to6, width64 unchanged. Keep endpoint skip embedding, register boundaries, path proxies, output offset, train-only preprocessing, absolute-error loss, Adam without L2, original cosine schedule and final checkpoint selection. Fixed13whole-design holdouts,seeds42/43/44,200epochs,4CPUthreads. Output results/gnn_l1_deep_v1. Preserve prior experiments; freeze source on launch.
