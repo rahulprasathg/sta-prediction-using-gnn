@@ -6,5 +6,5 @@ Motivation: L1 improved within100ps but slightly worsened pooled RMSE; prior tra
 
 Six-layer predecessor completed39runs:53.7743%(SD4.42564), a4.3296percentage-point regression versus L1. All39models replayed and156artifact/source hashes verified. Pooled RMSE0.283298ns improves, macro accuracy46.0367% declines. Retain L1 58.1039% as primary baseline. Full metrics:results/gnn_l1_deep_comparison.json.
 
-Full mixed-loss training NOT launched. Compare all39 against L1,deep,decay,offset,balanced,path using aligned perseed macro/pooled MAE/RMSE/within100ps,means/sampleSD,perdesignregressions,pp/relativechange. Verify model replay,hashes,sources and splits. Preserve best on regression.
+Completed all 39 runs. Independent analysis replayed 39 models, verified 156 artifact hashes and source hashes, and aligned endpoints, labels and training splits. Mean pooled within100ps is 56.96603339% (sample SD 2.2905364), down 1.13786447 percentage points / 1.958327% relative versus L1. Macro accuracy is 49.66953357%; pooled MAE 0.183454227 ns and RMSE 0.305639475 ns. Candidate rejected; retain L1 at 58.10389786%. Full per-seed, macro, pooled and per-design evidence: results/gnn_l1_mixed_comparison.json; reproducible analyzer: scripts/analyze_gnn_l1_mixed.py.
 
