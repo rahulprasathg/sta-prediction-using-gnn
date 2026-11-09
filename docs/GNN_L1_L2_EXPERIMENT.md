@@ -1,3 +1,5 @@
+> Completed and independently verified:57.6501% pooled accuracy, a0.4538percentage-point regression versus L1. Not promoted. See GNN_L1_L2_RESULTS.md; launch notes below are historical.
+
 # L1 with fixed L2 regularization
 
 Single change from the verified L1 runner: torch.optim.Adam weight_decay=1e-4 (coupled L2 penalty on all parameters). Keep absolute-error loss, target representation, train-only preprocessing, architecture, initialization, learning-rate schedule, seeds42/43/44, all13 whole-design holdouts, 200epochs and four CPU threads. No held-out tuning, early stopping or threshold change. Output: results/gnn_l1_l2_v1. Source frozen after launch.
