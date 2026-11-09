@@ -1,3 +1,5 @@
+> Completed and verified:26.8177% pooled within100ps; candidate rejected. See GNN_L1_SMALL_RESULTS.md. Preparation and launch notes below are historical.
+
 # Fixed width-32 L1 ablation
 
 Single change from best L1: hidden width64 to32. Same three-layer standalone GraphSAGE, features, target offset, training-only scaling, endpoint-weighted MAE, Adam without L2, and original cosine schedule. All13whole-design holdouts, seeds42/43/44,200epochs,4CPUthreads. Output results/gnn_l1_small_v1. Preserve all predecessors.
