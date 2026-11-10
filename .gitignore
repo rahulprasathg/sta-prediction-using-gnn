@@ -49,3 +49,6 @@ __pycache__/
 /outputs/gpu_training.lock
 /results/gnn_l1_leaky_gpu_v1/**/resume.pt
 /results/gnn_l1_leaky_gpu_v1/**/resume.tmp
+
+/results/gnn_head_dropout_gpu_v1/**/resume.pt
+/results/gnn_head_dropout_gpu_v1/**/resume.tmp

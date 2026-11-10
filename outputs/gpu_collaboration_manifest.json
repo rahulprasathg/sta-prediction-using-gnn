@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "status": "GPU baseline complete and independently verified; accuracy regressed; CPU LeakyReLU remains best; no candidate prepared",
+  "status": "Complete GPU baseline published and verified; head-dropout candidate prepared/frozen, not launched; focus dynamic_node; CPU LeakyReLU remains strongest",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "06f1bd03cbb9a89d3cacef9ac0debc76e960748bf575fe11b25d28a4bee0a83b",
-      "bytes": 2737
+      "sha256": "eb036bd0311a1a763aa744dcda8cdaca260fb81ced5a89a1cb291badf3d454a2",
+      "bytes": 2831
     },
     {
       "path": "requirements-cpu-observed.txt",
@@ -56,8 +56,8 @@
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "41bc8948dd24dde044af68a645c34a280ad7674cb925b70d93cc25c3bd3a4229",
-      "bytes": 6470
+      "sha256": "b3015257c63ca83e4f2f8a33446ee3a7cfd6282d044332300c03d1c02a4f35b3",
+      "bytes": 6684
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -131,8 +131,8 @@
     },
     {
       "path": "docs/GNN_L1_LEAKY_GPU_RESULTS.md",
-      "sha256": "d43ccc32856fc20dea9d86067b931bc3d7e11eda2658b869272f2f6d0325fd0b",
-      "bytes": 4196
+      "sha256": "aa00640fa24c5a3974716b2f8a6fa84c4594d68b2f6871bc9c83e191a467e370",
+      "bytes": 4199
     },
     {
       "path": "results/gnn_l1_leaky_gpu_comparison.json",
@@ -348,6 +348,101 @@
       "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/metrics.json",
       "sha256": "7fef26c155676c12e025cc254ccfaf236b2cbf0e41d18fbb7dd8b6c4d52fb5eb",
       "bytes": 4540
+    },
+    {
+      "path": "scripts/gnn_head_dropout_model.py",
+      "sha256": "04b6393b645bf93eba050b29559ff520a8b02fc1fe60a90527fdd596b8d68eb3",
+      "bytes": 607
+    },
+    {
+      "path": "scripts/train_gnn_head_dropout_gpu.py",
+      "sha256": "902ba735add9209c60f783cb6137a596b9036ff26f100a8c6bc3be0b6796d4c5",
+      "bytes": 10890
+    },
+    {
+      "path": "scripts/verify_head_dropout.py",
+      "sha256": "1b1dac8534a7ef83aebe4e8ddd8446ef995fb84a37a639ccffecf7c239df76f6",
+      "bytes": 7996
+    },
+    {
+      "path": "scripts/infer_head_dropout.py",
+      "sha256": "58787fb575e57d291d5e7cabf87f8891e3423ad498a92db41d12cea2f956b8b8",
+      "bytes": 1435
+    },
+    {
+      "path": "scripts/validate_head_dropout.py",
+      "sha256": "59018f9ec367f1803b33ddb637ae040dcabcc67458697bd1e7b730c9158127d0",
+      "bytes": 5232
+    },
+    {
+      "path": "scripts/diagnose_training_regularization.py",
+      "sha256": "6164094d9ce6572926b6a4d094b4d5abad70c2e8ebb1a42dbb2e3717cfd3df38",
+      "bytes": 4854
+    },
+    {
+      "path": "scripts/diagnose_dynamic_training.py",
+      "sha256": "754833ef58336e18256071fb69c75856feb0aaa0bc233824881ed54e9480a527",
+      "bytes": 5030
+    },
+    {
+      "path": "configs/gnn_head_dropout_gpu_v1.json",
+      "sha256": "95c85e3fa77d8930338520792f9d8516e4bf0dfceab20c21c040e80051ddb99e",
+      "bytes": 2696
+    },
+    {
+      "path": "docs/GNN_HEAD_DROPOUT_EXPERIMENT.md",
+      "sha256": "0c97a27c99ed3b3db3d85c658ce69d39541dd1ddca6caba1d09901f31fdd1cb4",
+      "bytes": 3384
+    },
+    {
+      "path": "outputs/gpu_baseline_publication_verification.json",
+      "sha256": "ca48a649aca18a8721a98b4a53105823c39d8b2cbb587889ce681ba0e20e7953",
+      "bytes": 304
+    },
+    {
+      "path": "outputs/training_regularization_diagnostic/report.json",
+      "sha256": "3ac20af01dea419d8c9ba5bf5f2c1b0b443cb38af031987d637f7370a0894671",
+      "bytes": 24756
+    },
+    {
+      "path": "outputs/training_regularization_diagnostic/internal_model.pt",
+      "sha256": "0640c0c6f123802f69c661abff1a12de41c2ca750e8fd51aff6ee3642c5df7d4",
+      "bytes": 166217
+    },
+    {
+      "path": "outputs/training_regularization_diagnostic/internal_preprocessing.joblib",
+      "sha256": "6636b61c7fa9ffdf81823cb3c8675b20c698db29f5d87bcd3a50deb6de6be0c3",
+      "bytes": 5009
+    },
+    {
+      "path": "outputs/dynamic_training_diagnostic/report.json",
+      "sha256": "f4b15acc7eb1b83b0762f011c35cb68a0b175d9c0121b603198779a86442271b",
+      "bytes": 24848
+    },
+    {
+      "path": "outputs/dynamic_training_diagnostic/internal_model.pt",
+      "sha256": "a08b7dea14a3f35c68120252164235e5df02ec639d1d864d73ff50f76ba4bddb",
+      "bytes": 166217
+    },
+    {
+      "path": "outputs/dynamic_training_diagnostic/internal_preprocessing.joblib",
+      "sha256": "6636b61c7fa9ffdf81823cb3c8675b20c698db29f5d87bcd3a50deb6de6be0c3",
+      "bytes": 5009
+    },
+    {
+      "path": "outputs/head_dropout_smoke/validation.json",
+      "sha256": "89d7364f21770fae3f06565704120254c56d68443ef079c68f10fc155aeb1071",
+      "bytes": 3686
+    },
+    {
+      "path": "outputs/head_dropout_smoke/model.pt",
+      "sha256": "e8d6270269f2b659b8bef90024a0bf2148f82c351a2c42964a4ae463389d79b8",
+      "bytes": 165644
+    },
+    {
+      "path": "outputs/head_dropout_smoke/preprocessing.joblib",
+      "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
+      "bytes": 5041
     }
   ],
   "completed_model_artifacts": [

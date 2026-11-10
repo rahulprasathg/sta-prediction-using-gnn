@@ -31,7 +31,7 @@ Mean pooled accuracy change: −0.822919842 percentage points / −1.404867896% 
 | spi | 69.523810 | -0.952381 |
 | uart | 51.773050 | 2.836879 |
 
-Meaningful regressions (ignoring roundoff below 1e-9 point): dynamic_node, ethmac, fifo, jpeg, s298, s510 and spi. Four improve and two are unchanged. Worst mean accuracy designs: dynamic_node 5.551262%, gcd 35.849057%, s386 35.897436%, s510 38.461538%. Large-error examples are in the comparison JSON; these are reporting results, not candidate-selection evidence.
+Meaningful regressions (ignoring roundoff below 1e-9 point): dynamic_node, ethmac, fifo, jpeg, s298, s510 and spi. Three improve and three are unchanged. Worst mean accuracy designs: dynamic_node 5.551262%, gcd 35.849057%, s386 35.897436%, s510 38.461538%. Large-error examples are in the comparison JSON; these are reporting results, not candidate-selection evidence.
 
 Pooled metrics weight every endpoint equally within each seed (19,686 endpoints). Macro metrics average the 13 design metrics, including design RMSE. Across-seed means give the three seeds equal weight; sample SD uses ddof=1. Relative change is not the new accuracy.
 
