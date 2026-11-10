@@ -1,0 +1,40 @@
+{
+  "commit": "e79555b346638b66f63ea6317997631fcdab954b",
+  "verified": [
+    {
+      "path": "scripts/gnn_data.py",
+      "sha256": "a9056264522576fb270412e6dcc44909dcfabcdbe619843585a579cb333bb600",
+      "git_blob_sha": "ce591d54462a072e12fc75613043d422587ee8db"
+    },
+    {
+      "path": "scripts/gnn_path_data.py",
+      "sha256": "d6215b9a7969df78ea5b7100952836c58fe243af2409e24589fa93fcaabee37b",
+      "git_blob_sha": "dd78d434df1a17c7581f9fff915f0c21e1ad6227"
+    },
+    {
+      "path": "scripts/gnn_output_offset_data.py",
+      "sha256": "1e5612d173346422c71826c2220fabbb49a0aaf3b5e949464d22f399ba2a906f",
+      "git_blob_sha": "55663ef6089d94ded65211b946ba25333eb996ab"
+    },
+    {
+      "path": "scripts/gnn_model.py",
+      "sha256": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+      "git_blob_sha": "ba903c68f74f6394714e45644c21bb4198aa4b57"
+    },
+    {
+      "path": "scripts/gnn_skip_model.py",
+      "sha256": "e4a7486d12069825b9a2f93732e1d12cbb23245f041baa779401c97107500880",
+      "git_blob_sha": "244636254673e5c87aa37b63a1d950bb2b410ada"
+    },
+    {
+      "path": "scripts/gnn_leaky_model.py",
+      "sha256": "28dcf761c324fd6a66af6f02ce5d9a03c89afed8ca480a19fcc2e06b3b2836ad",
+      "git_blob_sha": "37aa4779e0dd988afadb9f66c5b2a7e59581da05"
+    },
+    {
+      "path": "scripts/train_gnn_l1_leaky.py",
+      "sha256": "e73ac0c291b6ca01b1a74e0c0883e20674c69b81fcd72a62496129b0eae6895d",
+      "git_blob_sha": "afbce1cbaea4d8c3811c71d5268aecde5946f38f"
+    }
+  ]
+}

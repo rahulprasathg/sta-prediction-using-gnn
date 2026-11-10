@@ -42,3 +42,10 @@ __pycache__/
 /results/electrical_repair/benchmark_v1/dynamic_node/post_repair.odb
 /results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef
 /results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb
+
+# Isolated local GPU runtime and recoverable working state
+.venv/
+.venv-gpu/
+/outputs/gpu_training.lock
+/results/gnn_l1_leaky_gpu_v1/**/resume.pt
+/results/gnn_l1_leaky_gpu_v1/**/resume.tmp
