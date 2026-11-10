@@ -78,3 +78,15 @@ New overall-best inference uses scripts/infer_head_dropout.py with results/gnn_h
 ## Next prepared experiment: head LayerNorm
 
 The head-dropout complete evaluation is published and remote-verified in 7b9c69d2dda5fc22f355449eb367d4745c260575. Next candidate is prepared and frozen, not launched: add per-endpoint LayerNorm after the head Linear, retaining dropout and all other settings. Target-excluded training-only activation diagnosis supports this test; no dynamic_node labels enter diagnosis or its training folds. New validation, stochastic resume, portable replay and matched CPU/GPU benchmark pass. GPU is 5.83499× faster for this model. Source/configuration: scripts/train_gnn_head_norm_gpu.py, configs/gnn_head_norm_gpu_v1.json, docs/GNN_HEAD_NORM_EXPERIMENT.md. Planned output results/gnn_head_norm_gpu_v1, all39 runs/200 epochs.
+
+
+## Active head-LayerNorm experiment
+
+Running from source4000f9b79dcfe511813350f0266df340647f7544 in results/gnn_head_norm_gpu_v1. One launcher/runtime pair12612/17716, advancing epochs and active GPU use are verified. No complete accuracy result yet. All39 runs and200 epochs remain required.
+
+~~~powershell
+Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-openai-curated-remote\work\sta-prediction-using-gnn-complete'
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' -u scripts/train_gnn_head_norm_gpu.py --device cuda --threads 4 --epochs 200 --source-commit 4000f9b79dcfe511813350f0266df340647f7544 --output results/gnn_head_norm_gpu_v1
+# Only after all39 runs complete:
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/verify_head_norm.py --results results/gnn_head_norm_gpu_v1 --report results/gnn_head_norm_gpu_comparison.json
+~~~

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Head-dropout completed/published; head-LayerNorm candidate prepared/frozen and not launched; dynamic_node remains goal",
+  "status": "Head-LayerNorm candidate running onGPU, all39 required; no complete normalization accuracy result",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
@@ -56,8 +56,8 @@
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "5fb0a5275a859964dc695401d03d08e8078bdc63c63fa6ba15ace1c760538772",
-      "bytes": 10220
+      "sha256": "043ad396b2ca6ec777bababc053bdd225d801ada67aeb7d50894fe2f9b2bf5ca",
+      "bytes": 11121
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -753,6 +753,21 @@
       "path": "outputs/head_norm_smoke/preprocessing.joblib",
       "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
       "bytes": 5041
+    },
+    {
+      "path": "outputs/head_norm_launch.json",
+      "sha256": "22dd10494e603a382f7d3157d421f7062f00cffaef848ff5c9d2a80c0310b2c5",
+      "bytes": 396
+    },
+    {
+      "path": "results/gnn_head_norm_gpu_v1/protocol.json",
+      "sha256": "fbaa3f3a9cb59450101e9429f44c35025603a4e5bd5962342b63d202d4b11b53",
+      "bytes": 2557
+    },
+    {
+      "path": "results/gnn_head_norm_gpu_v1/status.json",
+      "sha256": "936d7e70404136bf37c37d7f88d31826e81cbdaddaea6afd3a8015d07135dcd7",
+      "bytes": 110
     }
   ],
   "completed_model_artifacts": [
