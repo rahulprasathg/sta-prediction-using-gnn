@@ -1,0 +1,14 @@
+{
+  "synthesis": {
+    "seconds": 2.424598412000023,
+    "log_sha256": "e1b85978464cde27197abbf639b120f05a068d269b86a781bb7cfc8c4f1d4151"
+  },
+  "physical_preparation": {
+    "seconds": 2.22383415399986,
+    "log_sha256": "009a00f5e9589baf5ba155d0ac9287f08196137d58fd708936825cd7f678d123"
+  },
+  "equivalence": {
+    "seconds": 9.847896706000029,
+    "log_sha256": "d8b72298bff537f492d5973d3ebce5c5af8d9899da59eaa089618b20841935f6"
+  }
+}

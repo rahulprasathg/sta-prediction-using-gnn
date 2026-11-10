@@ -1,0 +1,25 @@
+{
+  "designs": [
+    "fresh_divider16",
+    "fresh_cordic8"
+  ],
+  "provenance": "Original deterministic RTL authored for this run, before any synthesis or timing labels. Not copied from or derived from the 13 training netlists.",
+  "rationale": "Two different sequential arithmetic structures: iterative restoring unsigned division and an eight-rotation signed CORDIC pipeline.",
+  "excluded_candidates": [
+    "s820",
+    "s1423"
+  ],
+  "exclusion_reason": "User reports at least one was previously used or inspected; neither selected.",
+  "timing_policy": "Both fixed at 2 ns with 0.4 ns I/O delays and benchmark_v1 electrical profile. Never relaxed based on results.",
+  "limitations": "Small authored-circuit evaluation, not a representative external benchmark. CORDIC output is unnormalized with finite-width wraparound and only eight iterations.",
+  "angles_q14": [
+    12868,
+    7596,
+    4014,
+    2037,
+    1023,
+    512,
+    256,
+    128
+  ]
+}

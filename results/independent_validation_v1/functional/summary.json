@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "divider_vectors": 256,
+  "cordic_vectors": 256,
+  "seed": 20261110,
+  "scope": "RTL behavioral simulation; no timing labels; CORDIC compared with independent Python integer model"
+}

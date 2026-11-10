@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-10T17:54:44.244950+00:00",
+  "device": "cuda:0",
+  "checkpoint_replay": "passed",
+  "model_sha256": "6984bed2e3381d6a6caa33e5943202d5815f84ef572ec6ebc6cd7998383fdf76",
+  "preprocessing_sha256": "3f63c4a8028b8276e9827bb6877767cc018c8af4d54f1b86c537706dc6522a09",
+  "xgboost": "3.4.1",
+  "numpy": "2.5.3",
+  "training_rows": 19686,
+  "features": 121
+}

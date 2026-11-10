@@ -1,0 +1,8 @@
+read_verilog /home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v
+synth -flatten -top fresh_cordic8
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+clean
+write_verilog -noattr /home/rahul/fyp/results/independent_validation_v1/fresh_cordic8/mapped.v
+write_json /home/rahul/fyp/results/independent_validation_v1/fresh_cordic8/mapped.json
+stat
