@@ -2,9 +2,13 @@
 
 Updated 2026-11-10. Existing automation remains paused.
 
-## Best completed model
+## Best completed models
 
-LeakyReLU L1 standalone GraphSAGE, results/gnn_l1_leaky_v1. All 39 CPU runs independently reverified locally on 2026-11-10, including 156 artifact hashes, original source hashes, refitted training-only preprocessing, endpoint/label alignment, histories and model replay. All seven original sources match published commit e79555b346638b66f63ea6317997631fcdab954b byte-for-byte. Full verification: outputs/cpu_leaky_verified_20261110.json.
+Strongest overall mean pooled result: head-dropout GraphSAGE, results/gnn_head_dropout_gpu_v1, source 486c547ca650356869fb120505e7626188374d35. All 39 GPU runs completed and independently verified. Mean pooled within100ps 59.2807071015% (SD 2.4130266189), +0.7043922923 points / +1.2025206683% relative versus CPU LeakyReLU. Pooled MAE 0.1700581334 ns; RMSE 0.2806238971 ns. Preserve this model and every CPU baseline. The small gain is exploratory.
+
+The dynamic_node goal remains unmet: dropout 5.5770221535% versus CPU LeakyReLU 6.2854198867%, a −0.7083977331-point regression. CPU LeakyReLU remains the target reference. Complete target/per-seed/all-circuit results are in results/gnn_head_dropout_dynamic_node.json, results/gnn_head_dropout_circuit_accuracy.csv and docs/GNN_HEAD_DROPOUT_RESULTS.md. No new neural candidate is prepared or running.
+
+Previous CPU best: LeakyReLU L1 standalone GraphSAGE, results/gnn_l1_leaky_v1. All 39 CPU runs independently reverified locally on 2026-11-10, including 156 artifact hashes, original source hashes, refitted training-only preprocessing, endpoint/label alignment, histories and model replay. All seven original sources match published commit e79555b346638b66f63ea6317997631fcdab954b byte-for-byte. Full verification: outputs/cpu_leaky_verified_20261110.json.
 
 Mean pooled within ±0.1 ns: 58.5763148092%, sample SD 1.7978328052 percentage points. Macro within100ps: 51.3303923554%. Pooled MAE 0.1774635007 ns; pooled RMSE 0.2950410084 ns. Compared with preceding L1: +0.4724169461 points / +0.8130555151% relative. gcd, jpeg and spi regressed; preserve both completed models. No statistical significance or unseen-design generalization is established.
 
@@ -14,7 +18,7 @@ Completed and verified: separate CUDA runner, project lock, process/result/RAM/V
 
 Measured four-thread epoch time: CPU 0.60747706 s, GPU 0.10561068 s (5.7520×). GPU peak allocated 282.322 MiB, reserved 386 MiB. Training-only 39×200 estimate is 13.73 minutes; allow preprocessing, serialization and verification overhead. Finite losses/gradients, portable inference and serialized resume across epoch 100→101 passed. Maximum resumed parameter difference 7.45e-9; CPU artifact CUDA inference replay error ≤2.3842e-7 ns. See outputs/gpu_validation.json and docs/GPU_SETUP.md.
 
-Completed and independently verified: all 39 controlled GPU baseline runs, source d0b7cf33a0c7f8802c4fbe9c2da9376066e08803, results/gnn_l1_leaky_gpu_v1. GPU pooled within100ps 57.7533949677% (sample SD 2.6086410687), versus CPU 58.5763148092%: −0.8229198415 points / −1.4048678962% relative. Pooled MAE 0.1798565040 ns; RMSE 0.2974178199 ns. CPU LeakyReLU remains strongest. All 39 model replays, 156 artifact checks, source hashes, train-only scaler refits, target standardization, splits, endpoint identities, labels and 200-epoch schedules passed. See docs/GNN_L1_LEAKY_GPU_RESULTS.md and results/gnn_l1_leaky_gpu_comparison.json. The complete baseline is published and remote-verified in ab00f7cf8d02426f4f583ab5d6ccc37de51948c9. Running candidate: fixed 10% head dropout, validated and frozen in configs/gnn_head_dropout_gpu_v1.json. Training source commit 486c547ca650356869fb120505e7626188374d35; output results/gnn_head_dropout_gpu_v1. One launcher/runtime pair (4552/23916), advancing epochs and active GPU use verified. Focus: dynamic_node, while still evaluating all 39 runs. See docs/GNN_HEAD_DROPOUT_EXPERIMENT.md. Reserve genuinely unseen designs for final confirmation.
+Completed and independently verified: all 39 controlled GPU baseline runs, source d0b7cf33a0c7f8802c4fbe9c2da9376066e08803, results/gnn_l1_leaky_gpu_v1. GPU pooled within100ps 57.7533949677% (sample SD 2.6086410687), versus CPU 58.5763148092%: −0.8229198415 points / −1.4048678962% relative. Pooled MAE 0.1798565040 ns; RMSE 0.2974178199 ns. CPU LeakyReLU remains strongest. All 39 model replays, 156 artifact checks, source hashes, train-only scaler refits, target standardization, splits, endpoint identities, labels and 200-epoch schedules passed. See docs/GNN_L1_LEAKY_GPU_RESULTS.md and results/gnn_l1_leaky_gpu_comparison.json. The complete baseline is published and remote-verified in ab00f7cf8d02426f4f583ab5d6ccc37de51948c9. Completed and independently verified: fixed 10% head dropout, frozen config configs/gnn_head_dropout_gpu_v1.json, source 486c547ca650356869fb120505e7626188374d35, output results/gnn_head_dropout_gpu_v1. Focus: dynamic_node, while still evaluating all 39 runs. See docs/GNN_HEAD_DROPOUT_EXPERIMENT.md. Reserve genuinely unseen designs for final confirmation.
 
 ## Reproduction
 
@@ -52,9 +56,9 @@ Installation update: the original long project-local .venv-gpu path failed while
 The GPU baseline was interrupted after 32 complete folds and seed44/s298 epoch100, then resumed without duplicate training. All final histories have 200 epochs. Published CPU weights/preprocessing were downloaded through the authenticated connector and replayed successfully in the new GPU environment; all 156 CPU artifacts plus 13 graphs, graph manifest and endpoint dataset match remote Git blobs. Raw unauthenticated artifact URLs returned 404; collaborators should use repository access and clone the branch. Verification records: outputs/published_cpu_data_verification.json and outputs/published_inference_artifact_check.json.
 
 
-## Active dynamic_node-focused experiment
+## Completed dynamic_node-focused experiment
 
-The head-dropout full GPU evaluation is running across every design and seeds 42/43/44, 200 epochs. It has no complete accuracy result yet. Focus baselines for dynamic_node: CPU 6.285419887%, controlled GPU 5.551262236%. The dynamic_node-excluded internal diagnosis, frozen protocol, smoke, stochastic resume and CPU replay passed; no target held-out labels are used to train its three models. Models are initialized fresh; diagnostic/smoke weights are not reused.
+The head-dropout GPU evaluation completed and independently verified all 39 runs, 200 epochs. It improves overall accuracy but fails the dynamic_node focus; see the summary above. Focus baselines for dynamic_node: CPU 6.285419887%, controlled GPU 5.551262236%. The dynamic_node-excluded internal diagnosis, frozen protocol, smoke, stochastic resume and CPU replay passed; no target held-out labels are used to train its three models. Models are initialized fresh; diagnostic/smoke weights are not reused.
 
 Exact launch/resume command:
 
@@ -65,4 +69,7 @@ Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-ope
 & 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/verify_head_dropout.py --results results/gnn_head_dropout_gpu_v1 --report results/gnn_head_dropout_gpu_comparison.json
 ~~~
 
-Do not run a second copy while the current job is active. The project lock/process scan prevents overlap. Keep all 39 runs and compare every circuit, including regressions, before preparing another candidate.
+No training is active. For any future launch, do not run a second copy while a job is active. The project lock/process scan prevents overlap. Keep all 39 runs and compare every circuit, including regressions, before preparing another candidate.
+
+
+New overall-best inference uses scripts/infer_head_dropout.py with results/gnn_head_dropout_gpu_v1 model directories; previous LeakyReLU models use scripts/infer_leaky_gpu.py. Reproduce reports with scripts/verify_head_dropout.py followed by scripts/summarize_head_dropout_focus.py. Next: publish this completed evaluation, then target-excluded training-only diagnosis before one further change.
