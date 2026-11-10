@@ -1,0 +1,120 @@
+{
+  "status": "prepared_validated_not_full_trained",
+  "source_main": "4585f1ebcaca91f6e18ca5fa8523f03757e9be3f",
+  "files": [
+    {
+      "path": "scripts/gnn_physics_data.py",
+      "bytes": 3512,
+      "sha256": "ff6642b8cb0143e895ba838143cd304f977dc3172340154bc7be43b3b359b942",
+      "git_sha": "d6aad912f5eae86b961f92f1b0e965c54b1f4eae"
+    },
+    {
+      "path": "scripts/train_gnn_physics_gpu.py",
+      "bytes": 11054,
+      "sha256": "5f39c93942929dc7027312d3d0ebe0a39b1cbcd2e27b274fdd8666dea0acc9c9",
+      "git_sha": "8ba3486a457afbf852fe7d141ec784022b84db98"
+    },
+    {
+      "path": "scripts/verify_physics.py",
+      "bytes": 8067,
+      "sha256": "d66f7dc26869e4d41ce2ff7de278fbd7f9e881cadd5b20a3338810b7dba31f53",
+      "git_sha": "5b75742da8d738db7dc9fba7d03234f52acefbe6"
+    },
+    {
+      "path": "scripts/infer_physics.py",
+      "bytes": 1429,
+      "sha256": "64e868384973df4db41255aef402287de34f649158191bc946d8c4cab97c4062",
+      "git_sha": "bed1d11333e7ee7b8d97d078c7f0ba7f9de9ac32"
+    },
+    {
+      "path": "scripts/validate_physics.py",
+      "bytes": 5088,
+      "sha256": "d63870827e002a01950b2a5381dce8d17c7ca46de9f94b23b3a7b9571300c7b2",
+      "git_sha": "dba1da53c38ab817fd80afce19294d342fcd2c22"
+    },
+    {
+      "path": "scripts/test_gnn_physics_data.py",
+      "bytes": 2230,
+      "sha256": "8cf232721810109384b58af7547415fd1300164b793d1a778a4d349c514fd72e",
+      "git_sha": "ab890ccdda099dd78f6b7c7c0b73f7689ab3ac0b"
+    },
+    {
+      "path": "configs/gnn_physics_gpu_v1.json",
+      "bytes": 1119,
+      "sha256": "664b74367274b3ec07ee5b046f1dfb2759bf9ae0d0c39257f6bf5145c5e60e59",
+      "git_sha": "ae772c5a7fb9c0b86e54c1108c446a0bd995737f"
+    },
+    {
+      "path": "docs/GNN_PHYSICS_EXPERIMENT.md",
+      "bytes": 3713,
+      "sha256": "3b782b89a5f52b699c8d1003ca850c8cf7222be88b1a758a63d20b31457516a8",
+      "git_sha": "af3e7a80349aac4a9b5d2be9236974d89971acde"
+    },
+    {
+      "path": "docs/COLLABORATOR_HANDOFF.md",
+      "bytes": 13159,
+      "sha256": "b877480eca4834edccdcf1006fa06d725576b98126dec7538a309809647b43f9",
+      "git_sha": "8b63e28a901795345e0246bc12dd8ed65dc8363b"
+    },
+    {
+      "path": "docs/XGBOOST_ERROR_FINDINGS_FOR_GNN.md",
+      "bytes": 3021,
+      "sha256": "7ff4bcd13526edba0b82e72a6dc66749907342e7709442932993850f48735730",
+      "git_sha": "7e6553cf6f75c98869acaeb9faf2aea389463942"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 3127,
+      "sha256": "56fadbe80463754b943da6bc19a51c266044af2ac30545be970bd6708edd1164",
+      "git_sha": "202fd552b8a882b8a501c91a022a31fbe3125d8e"
+    },
+    {
+      "path": "outputs/physics_smoke/validation.json",
+      "bytes": 3811,
+      "sha256": "efcf3aa5ce8c52f133e1dbb08a21102a33cdd5ee83c51343ac63f0ddea8827bc",
+      "git_sha": "14f2bbf4e15e96e0250c38e8f985a568c71a60d0"
+    },
+    {
+      "path": "outputs/physics_validation.log",
+      "bytes": 2727,
+      "sha256": "c59bb248642119941da21a218b9bf0289a1c2739239d80ad60a3a6293822f85f",
+      "git_sha": "7a94ec239aab81a9928c0e6b724620c7c64a673c"
+    },
+    {
+      "path": "outputs/physics_smoke/model.pt",
+      "bytes": 167692,
+      "sha256": "204b355388327a01d9e8f740234384386966a7ae03554972ef8acdd2541d4149",
+      "git_sha": "6fb8a6c80599a2f381152acc8499d0336fd72804"
+    },
+    {
+      "path": "outputs/physics_smoke/preprocessing.joblib",
+      "bytes": 5739,
+      "sha256": "4e37994bea9f5af59abd05017f3bd23c838a8be9e720ed02da505e8b1d50953a",
+      "git_sha": "4efbff5eb2cb7c1ff9c9292cac579ab0c8022884"
+    },
+    {
+      "path": "provenance/pin_timing_main_4585/train.py",
+      "bytes": 2796,
+      "sha256": "8e1230248f09c1cd8521bccef26573850e455c698efb7ecff25d5e18475348fa",
+      "git_sha": "ac761b8fe8df8f00c0c2361c76747948d854b88d"
+    },
+    {
+      "path": "provenance/pin_timing_main_4585/pin_timing_features.py",
+      "bytes": 9045,
+      "sha256": "9133008f94166ff47d138028da8d449e0088f6c84a5f686a6d39e9fbfa6287ad",
+      "git_sha": "7b863d9f871d3daffaa5d0a8e89da22f9b590740"
+    },
+    {
+      "path": "provenance/pin_timing_main_4585/replay_bundle.json",
+      "bytes": 9799,
+      "sha256": "a4a41a6448cd059dd5671dbc1ddc282113833709073a1b2e6e86bab7c6780354",
+      "git_sha": "6aafce8d0564be210ed064c25b53b49236a3bddd"
+    },
+    {
+      "path": "data/pin_timing_v1/label_free_features.csv",
+      "bytes": 1920768,
+      "sha256": "29d2f7c830b493fea64131e13dc1e2dc5e8301f6297aef342bdd555bd4be10ff",
+      "git_sha": "58f3ccecaefe715f82fbf06034d2444fa54b5a23"
+    }
+  ]
+}

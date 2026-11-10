@@ -55,3 +55,10 @@ __pycache__/
 
 /results/gnn_head_norm_gpu_v1/**/resume.pt
 /results/gnn_head_norm_gpu_v1/**/resume.tmp
+
+/results/gnn_meanmax_gpu_v1/**/resume.pt
+/results/gnn_meanmax_gpu_v1/**/resume.tmp
+
+# Physics-assisted neural recovery states
+results/gnn_physics_gpu_v1/**/resume.pt
+results/gnn_physics_gpu_v1/**/resume.tmp

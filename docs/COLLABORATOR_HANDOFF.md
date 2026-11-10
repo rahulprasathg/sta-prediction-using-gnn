@@ -95,3 +95,13 @@ Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-ope
 ## Head-LayerNorm completed and rejected
 
 All39 runs completed and independently verified. Source4000f9b79dcfe511813350f0266df340647f7544; results/gnn_head_norm_gpu_v1. dynamic_node3.3487892839% (SD0.1356987861), overall28.5990043686% (SD17.3940206786). Reject for accuracy; retain artifacts and report MAE/RMSE without substituting metrics. Best overall remains dropout59.2807071015%, target reference remains CPU6.2854198867%. No training is active. Publish this failure before another change. Reports: docs/GNN_HEAD_NORM_RESULTS.md and results/gnn_head_norm_dynamic_node.json.
+
+
+## XGBoost analysis and next prepared mean-and-max experiment
+
+LayerNorm failure publication c38305a9bb0a6811a96088970250b48f9ec2a038 is complete and all203 remote file hashes verified. XGBoost error/feature analysis is recorded in docs/XGBOOST_ERROR_FINDINGS_FOR_GNN.md and outputs/xgboost_gnn_error_analysis.json; no label/unit mismatch found, current output-delay correction already present. Next candidate, not launched: mean-and-max GraphSAGE on preserved head dropout, all39runs/200epochs, source/configuration scripts/train_gnn_meanmax_gpu.py and configs/gnn_meanmax_gpu_v1.json. It passed finite training/gradients, exact initial predictions, stochastic resume, CPU replay and an8.82628× matched GPU speedup. Estimated training21.16min before overhead. Focus remains dynamic_node versusCPU6.285420%, with every circuit/seed reported.
+
+
+## Current update: physics-assisted GNN prepared
+
+Main 4585f1e contains newer physics-assisted XGBoost v8 (93.817942%); the prior local structural-tree error analysis is historical, not current v8. User requested transfer into GNN. Fixed experiment and checks are documented in docs/GNN_PHYSICS_EXPERIMENT.md. Mean+max is deferred/unlaunched. Physics smoke and leakage tests passed; full 39 runs will start only after publishing source. No complete physics-GNN accuracy yet. All previous results retained; LayerNorm rejected; structural dropout remains strongest completed overall. Automation remains paused.
