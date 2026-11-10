@@ -90,3 +90,8 @@ Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-ope
 # Only after all39 runs complete:
 & 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/verify_head_norm.py --results results/gnn_head_norm_gpu_v1 --report results/gnn_head_norm_gpu_comparison.json
 ~~~
+
+
+## Head-LayerNorm completed and rejected
+
+All39 runs completed and independently verified. Source4000f9b79dcfe511813350f0266df340647f7544; results/gnn_head_norm_gpu_v1. dynamic_node3.3487892839% (SD0.1356987861), overall28.5990043686% (SD17.3940206786). Reject for accuracy; retain artifacts and report MAE/RMSE without substituting metrics. Best overall remains dropout59.2807071015%, target reference remains CPU6.2854198867%. No training is active. Publish this failure before another change. Reports: docs/GNN_HEAD_NORM_RESULTS.md and results/gnn_head_norm_dynamic_node.json.
