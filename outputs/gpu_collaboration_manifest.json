@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "GPU prepared, not validated or launched; CPU baseline independently verified",
+  "status": "GPU setup validated; controlled GPU baseline not yet launched",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
@@ -16,28 +16,28 @@
     },
     {
       "path": "requirements-gpu-companion-lock.txt",
-      "sha256": "c7726cdba79c4454390f3a60837c83a106dcc41f153f1f6be58169406eaa1079",
-      "bytes": 617
+      "sha256": "70bf7150c2a7e2dbab56777718b63351e6ee5c92cfb61e884cd1abb96c88c1d1",
+      "bytes": 653
     },
     {
       "path": "scripts/gpu_runtime.py",
-      "sha256": "49df56566972f5ce849fadf498c14b1e878e6b561ec59f56e18f22970e1f1c14",
-      "bytes": 4106
+      "sha256": "24604a28018beeb0264b5ae982815c652d76e0e595c9d301b101bcd6b2ef82b8",
+      "bytes": 4939
     },
     {
       "path": "scripts/train_gnn_l1_leaky_gpu.py",
-      "sha256": "05803baf8e3a686b8713d19086fa8d61348c6066765f339a01fd9d6ddd3e9db1",
-      "bytes": 10222
+      "sha256": "2fadda2994af04818511b7788fc29ff8628fad4a4498f59c76f296839208295f",
+      "bytes": 10814
     },
     {
       "path": "scripts/validate_gpu.py",
-      "sha256": "78d24426ad3420d035b4251cd295b39e382d6ece99e6e0fb8cf46b714d639b1a",
-      "bytes": 6347
+      "sha256": "d474d9b4b82521ec212b774147adc45bbc8ace25331b83bc8b8bedf560c3b02f",
+      "bytes": 6575
     },
     {
       "path": "scripts/verify_gpu_experiment.py",
-      "sha256": "88326bf9e75625d6e8456807684464226fb456a15670f62d587c076dcecb8fa0",
-      "bytes": 6126
+      "sha256": "1be5a5314eded95e942ec5b5c270ef5c5ba4167284014a13df95e7d130162918",
+      "bytes": 6813
     },
     {
       "path": "scripts/infer_leaky_gpu.py",
@@ -51,13 +51,13 @@
     },
     {
       "path": "docs/GPU_SETUP.md",
-      "sha256": "07d29f6aa250dd690b167de1a8f88fb5ac6f643480beab950ada7cbce32f077f",
-      "bytes": 4285
+      "sha256": "3e265841ab4b10346b7fd6288d8d416e6b956f305456a3d0bd4a2a073eda96c7",
+      "bytes": 6388
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "37414871e8a6ac95101784c76907fb14512004f23d3370695b9b66966197a2ca",
-      "bytes": 4441
+      "sha256": "306ab4c759b0a2ddde3d9dac69460b3d230fb8609956206098f2418a7a09f7b4",
+      "bytes": 5346
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -68,6 +68,51 @@
       "path": "outputs/cpu_remote_source_verification.json",
       "sha256": "b8aed4596cd1b0b889fd318353cde319f49353c325069d12782d8839157e24a1",
       "bytes": 1515
+    },
+    {
+      "path": "requirements-gpu-lock.txt",
+      "sha256": "37f3d2e379baf806dfaa0f29b53ab2a9e98f02a67c7e805e395d1d19a6b4a067",
+      "bytes": 886
+    },
+    {
+      "path": "requirements-gpu-hashed.txt",
+      "sha256": "56a488ac622a8e1572d1e6341f36c5d13b0f572afbc17297e1491bd19c79e4ee",
+      "bytes": 4199
+    },
+    {
+      "path": "scripts/verify_published_inputs.py",
+      "sha256": "058d740471c88adf441dce94d7b1a6c8bc9e14cfedf729765c84fd1d9889d05d",
+      "bytes": 641
+    },
+    {
+      "path": "scripts/lock_gpu_wheels.py",
+      "sha256": "01624de7044a684862d0dd58b2646e10ac59d2c1c9a146aec3f67d490687e120",
+      "bytes": 1764
+    },
+    {
+      "path": "outputs/gpu_validation.json",
+      "sha256": "a84970525a10ad2573bbaf769b844ffe496a498549a8bf624cdf90162cc8332a",
+      "bytes": 5286
+    },
+    {
+      "path": "outputs/gpu_wheel_manifest.json",
+      "sha256": "464788f46ac6d3573874768df64d4169f6c682ebf9c71c0339c8f15d8f20af52",
+      "bytes": 10287
+    },
+    {
+      "path": "outputs/gpu_torch_wheel.json",
+      "sha256": "99d2fda14b9f19d1ebd17983eed2d7f5ce02a2218ee1ca0bce789e60edb30f49",
+      "bytes": 227
+    },
+    {
+      "path": "outputs/gpu_setup_failure_20261110.json",
+      "sha256": "a11eb8594208bf01495d8b9ff94f7c86d02bd9b853d78e01ce65ffc81f56b698",
+      "bytes": 507
+    },
+    {
+      "path": "outputs/gpu_environment_inference_example.json",
+      "sha256": "6b16a06faec59e197528bd80c41bdb983c082ad13d50bfd12a23624928ae52a3",
+      "bytes": 307
     }
   ],
   "completed_model_artifacts": [

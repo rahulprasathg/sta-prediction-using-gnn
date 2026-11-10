@@ -10,25 +10,23 @@ Mean pooled within ±0.1 ns: 58.5763148092%, sample SD 1.7978328052 percentage p
 
 ## Current GPU work
 
-Prepared: separate CUDA runner, process lock, resumable optimizer/RNG state, synchronized benchmark, portable inference and independent complete-evaluation verifier. Syntax checks and the CPU inference example pass.
+Completed and verified: separate CUDA runner, project lock, process/result/RAM/VRAM preflight, optimizer and Python/NumPy/CPU/CUDA RNG resume, full-graph CPU/GPU benchmark, portable inference and independent complete-evaluation verifier. Separate GPU environment: C:\Users\nikhi\Documents\Codex\gpu\sta; torch 2.9.1+cu126, PyG 2.8.1, Python 3.12.13. All 42 packages are pinned with wheel hashes; clean-install resolution/hash verification and pip check pass. CPU environment and completed CPU artifacts remain intact.
 
-In progress: project-local .venv-gpu setup, torch 2.9.1 CUDA 12.6 wheel download. Hardware: RTX 3050 Laptop GPU 4 GiB, Windows 11 build 22000, driver 566.07, Python 3.12.13. CPU environment and completed results are preserved. See docs/GPU_SETUP.md.
+Measured four-thread epoch time: CPU 0.60747706 s, GPU 0.10561068 s (5.7520×). GPU peak allocated 282.322 MiB, reserved 386 MiB. Training-only 39×200 estimate is 13.73 minutes; allow preprocessing, serialization and verification overhead. Finite losses/gradients, portable inference and serialized resume across epoch 100→101 passed. Maximum resumed parameter difference 7.45e-9; CPU artifact CUDA inference replay error ≤2.3842e-7 ns. See outputs/gpu_validation.json and docs/GPU_SETUP.md.
 
-Not yet validated: actual GPU training, memory benchmark, GPU checkpoint resume and portable GPU artifact replay.
-
-Not launched: controlled GPU baseline (13 whole-design holdouts × seeds 42/43/44 × 200 epochs) or a new neural candidate. GPU baseline output will be results/gnn_l1_leaky_gpu_v1; never overwrite CPU outputs. No accuracy gain is claimed from GPU acceleration. Complete, verify and publish the GPU baseline before choosing one training-only justified neural change. Reserve genuinely unseen designs for final confirmation; the existing holdouts are exploratory.
+Not launched: controlled GPU baseline (13 holdouts × seeds 42/43/44 × 200 epochs) or a new neural candidate. Planned baseline output: results/gnn_l1_leaky_gpu_v1. No GPU accuracy improvement is claimed. Complete, independently verify and publish the baseline before preparing a candidate. Reserve genuinely unseen designs for final confirmation.
 
 ## Reproduction
 
-Install a separate GPU environment using docs/GPU_SETUP.md. The eventual GPU baseline command requires the exact published setup commit as SOURCE_COMMIT; replace it only with the verified commit containing the runner and dependencies. Resume uses the same command and source commit, and refuses mismatched configuration. The runner rejects incomplete protocols and overlapping Python training jobs.
+Install a separate GPU environment using docs/GPU_SETUP.md. The eventual GPU baseline command requires the exact published setup commit; the preparation command below resolves it from a clean Git checkout. After launch, use the fixed source commit recorded in the run protocol for every resume. Resume uses the same command and source commit, and refuses mismatched configuration. The runner rejects incomplete protocols and overlapping Python training jobs.
 
 ~~~powershell
 Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-openai-curated-remote\work\sta-prediction-using-gnn-complete'
-.\.venv-gpu\Scripts\python.exe scripts/validate_gpu.py --output outputs/gpu_validation.json
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/validate_gpu.py --output outputs/gpu_validation.json
 # Only after validation and runtime estimate pass:
-.\.venv-gpu\Scripts\python.exe scripts/train_gnn_l1_leaky_gpu.py --device cuda --threads 4 --epochs 200 --source-commit SOURCE_COMMIT --output results/gnn_l1_leaky_gpu_v1
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/train_gnn_l1_leaky_gpu.py --device cuda --threads 4 --epochs 200 --source-commit (git rev-parse HEAD) --output results/gnn_l1_leaky_gpu_v1
 # Only after all 39 folds complete:
-.\.venv-gpu\Scripts\python.exe scripts/verify_gpu_experiment.py --results results/gnn_l1_leaky_gpu_v1 --report results/gnn_l1_leaky_gpu_comparison.json
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/verify_gpu_experiment.py --results results/gnn_l1_leaky_gpu_v1 --report results/gnn_l1_leaky_gpu_comparison.json
 ~~~
 
 The agent shell's PowerShell CET failure persists; cmd.exe and project Python work. psutil can inspect command lines despite tasklist/WMI access denial. No system settings were changed. Keep the laptop awake and plugged in for local training.
@@ -38,7 +36,7 @@ The agent shell's PowerShell CET failure persists; cmd.exe and project Python wo
 From the repository root with the CPU environment or the verified GPU environment, use:
 
 ~~~powershell
-.\.venv-gpu\Scripts\python.exe scripts/infer_leaky_gpu.py --model-dir results/gnn_l1_leaky_v1/seed_42/gcd --design gcd --device cpu --limit 3
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/infer_leaky_gpu.py --model-dir results/gnn_l1_leaky_v1/seed_42/gcd --design gcd --device cpu --limit 3
 ~~~
 
 Expected node/predicted_slack_ns pairs (CPU float32, allow 1e-5 ns numerical replay tolerance): _770_: 1.4008341431617737; _771_: 1.3094559907913208; _772_: 1.349118947982788. Scoring always uses ±0.1 ns; replay tolerance is separate. Artifacts are in Git on the experiment branch; clone that branch to obtain weights and preprocessing. Never load untrusted joblib artifacts.
@@ -46,3 +44,6 @@ Expected node/predicted_slack_ns pairs (CPU float32, allow 1e-5 ns numerical rep
 ## Weighting and verification
 
 Pooled metrics give equal weight to every endpoint within each seed (19,686 total). Macro metrics are arithmetic means of the 13 design metrics, including each design RMSE. Final mean and sample SD weight the three seeds equally. Verification reconstructs all six metrics from predictions and requires every expected run, source/artifact hashes, finite values, exact 200-epoch histories/schedule and training/holdout exclusion.
+
+
+Installation update: the original long project-local .venv-gpu path failed while extracting setuptools with Windows long paths disabled. That partial GPU environment is retained, unused. The separate GPU environment now uses the shorter user-scoped path C:\Users\nikhi\Documents\Codex\gpu\sta. No registry, driver or power-setting changes were made. Companion wheels downloaded successfully.

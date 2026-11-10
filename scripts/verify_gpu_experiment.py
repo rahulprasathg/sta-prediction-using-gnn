@@ -21,6 +21,7 @@ def main():
     assert config['design']==design and config['seed']==seed and config['epochs']==200 and config['dataset_sha256']==EXPECTED_SHA
     names=sorted(set(graphs)-{design});assert config['train_designs']==names
     for name,digest in config['source_hashes'].items():assert sha(ROOT/'scripts'/name)==digest,(name,'source mismatch')
+    assert set(report['artifact_hashes'])=={'model.pt','preprocessing.joblib','predictions.csv','training_history.csv'}
     for name,digest in report['artifact_hashes'].items():
      p=folder/name;assert sha(p)==digest;artifact_entries.append(dict(path=p.relative_to(ROOT).as_posix(),sha256=digest,bytes=p.stat().st_size))
     data=pd.read_csv(folder/'predictions.csv');assert not data.duplicated(['design','node']).any();assert set(data.design)=={design}
@@ -29,7 +30,15 @@ def main():
     test=tensorize(graphs[design],prep);refit=tensorize(graphs[design],fit_preprocessing(graphs,names))
     for k in test['inputs']:torch.testing.assert_close(test['inputs'][k],refit['inputs'][k],rtol=0,atol=0)
     assert data.node.tolist()==test['endpoint_names'];np.testing.assert_allclose(data.slack_ns,test['slack_ns'],rtol=0,atol=1e-9)
-    saved=torch.load(folder/'model.pt',map_location='cpu',weights_only=True);model=EndpointGraphSAGE(**saved['architecture']);model.load_state_dict(saved['state_dict']);model.eval()
+    saved=torch.load(folder/'model.pt',map_location='cpu',weights_only=True)
+    training_targets=[]
+    for name in names:
+     graph=graphs[name];constraints=np.asarray(graph['endpoint_constraints'],dtype=np.float64);cn=graph['constraint_names']
+     residual=constraints[:,cn.index('clock_period_ns')]-constraints[:,cn.index('endpoint_output_delay_ns')]-np.asarray(graph['target_slack_ns'],dtype=np.float64)
+     training_targets.append(torch.tensor(residual,dtype=torch.float32))
+    target=torch.cat(training_targets)
+    assert saved['target_center']==target.mean().item() and saved['target_scale']==target.std(unbiased=False).item()
+    model=EndpointGraphSAGE(**saved['architecture']);model.load_state_dict(saved['state_dict']);model.eval()
     with torch.inference_mode():pred=test['slack_reference_ns']-(model(**test['inputs']).numpy()*saved['target_scale']+saved['target_center'])
     np.testing.assert_allclose(pred,data.predicted_slack_ns,rtol=1e-5,atol=1e-5)
     h=pd.read_csv(folder/'training_history.csv');assert h.epoch.tolist()==list(range(1,201));assert np.isfinite(h.select_dtypes('number')).all().all()

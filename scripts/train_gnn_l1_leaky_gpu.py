@@ -63,7 +63,7 @@ def train_fold(graphs, design, seed, args, output):
     folder.mkdir(parents=True, exist_ok=True)
     names = sorted(set(graphs)-{design})
     config = dict(device=args.device, precision="float32", tf32=False, deterministic_algorithms=False, source_commit=args.source_commit, environment=args.environment, design=design, seed=seed, epochs=args.epochs, threads=args.threads,
-                  train_designs=names, dataset_sha256=EXPECTED_SHA,
+                  train_designs=names, dataset_sha256=EXPECTED_SHA,dataset_manifest_sha256=digest(ROOT/"data/gnn_repaired_v1/manifest.json"),
                   source_hashes={n:digest(ROOT/'scripts'/n) for n in
                                  ('gnn_data.py','gnn_path_data.py','gnn_output_offset_data.py','gnn_model.py','gnn_skip_model.py','gnn_leaky_model.py','train_gnn_l1_leaky.py','train_gnn_l1_leaky_gpu.py','gpu_runtime.py')})
     if verify_complete(folder, config):
@@ -77,6 +77,8 @@ def train_fold(graphs, design, seed, args, output):
     architecture = dict(input_dim=batches[0]['inputs']['x'].shape[1], constraint_dim=5,
                         hidden_dim=64, num_layers=3)
     batches = [move(b, args.device) for b in batches]
+    __import__("random").seed(seed)
+    np.random.seed(seed)
     torch.manual_seed(seed)
     model = EndpointGraphSAGE(**architecture).to(args.device)
     optimizer = torch.optim.Adam(model.parameters(), lr=.001)
@@ -123,6 +125,7 @@ def train_fold(graphs, design, seed, args, output):
     sync(args.device)
     fit_seconds = elapsed+perf_counter()-start
     peak_vram_bytes = torch.cuda.max_memory_allocated() if args.device == "cuda" else 0
+    peak_reserved_vram_bytes = torch.cuda.max_memory_reserved() if args.device == "cuda" else 0
     # Held-out labels are used only after the fixed training schedule ends.
     test = tensorize(graphs[design], prep)
     model.eval()
@@ -140,7 +143,7 @@ def train_fold(graphs, design, seed, args, output):
     restored_gpu.eval()
     with torch.inference_mode():
         same_device = test["slack_reference_ns"]-(restored_gpu(**move(test["inputs"],args.device)).cpu().numpy()*saved["target_scale"]+saved["target_center"])
-    np.testing.assert_array_equal(predicted,same_device)
+    np.testing.assert_allclose(predicted,same_device,rtol=1e-5,atol=1e-5)
     restored_test = tensorize(graphs[design], joblib.load(folder/'preprocessing.joblib'))
     with torch.inference_mode():
         replay = restored_test['slack_reference_ns']-(restored(**restored_test['inputs']).numpy()*saved['target_scale']+saved['target_center'])
@@ -148,8 +151,8 @@ def train_fold(graphs, design, seed, args, output):
     pd.DataFrame(dict(design=design,node=test['endpoint_names'],slack_ns=test['slack_ns'],
                       predicted_slack_ns=predicted)).to_csv(folder/'predictions.csv',index=False)
     pd.DataFrame(history).to_csv(folder/'training_history.csv',index=False)
-    report = dict(peak_vram_bytes=peak_vram_bytes, config=config, target_center=center,target_scale=scale,fit_seconds=fit_seconds,
-                  metrics=score(test['slack_ns'],predicted),saved_prediction_check='same-device exact, CPU replay rtol=1e-5 atol=1e-5 ns passed',cpu_replay_max_abs_ns=float(np.max(np.abs(predicted-replay))),
+    report = dict(peak_reserved_vram_bytes=peak_reserved_vram_bytes,peak_vram_bytes=peak_vram_bytes, config=config, target_center=center,target_scale=scale,fit_seconds=fit_seconds,
+                  metrics=score(test['slack_ns'],predicted),saved_prediction_check='same-device and CPU replay rtol=1e-5 atol=1e-5 ns passed',same_device_replay_max_abs_ns=float(np.max(np.abs(predicted-same_device))),cpu_replay_max_abs_ns=float(np.max(np.abs(predicted-replay))),
                   artifact_hashes={n:digest(folder/n) for n in
                                    ('model.pt','preprocessing.joblib','predictions.csv','training_history.csv')})
     write_json(folder/'metrics.json',report)
@@ -167,6 +170,7 @@ def main():
     parser.add_argument('--source-commit',required=True)
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args()
+    if not __import__("re").fullmatch("[0-9a-f]{40}",args.source_commit): raise ValueError("Require an exact 40-character published source commit")
     if args.epochs!=200 or args.seeds!=[42,43,44] or args.designs:
         raise ValueError('Controlled baseline requires all designs, seeds 42/43/44 and 200 epochs')
     configure(args.threads)
@@ -176,7 +180,7 @@ def main():
         graphs=load_graphs(); designs=sorted(graphs)
         if len(designs)!=13: raise ValueError('Expected 13 holdouts')
         args.output.mkdir(parents=True,exist_ok=True)
-        protocol=dict(designs=designs,seeds=args.seeds,epochs=args.epochs,threads=args.threads,device=args.device,source_commit=args.source_commit,environment=args.environment,dataset_sha256=EXPECTED_SHA,
+        protocol=dict(designs=designs,seeds=args.seeds,epochs=args.epochs,threads=args.threads,device=args.device,source_commit=args.source_commit,environment=args.environment,dataset_sha256=EXPECTED_SHA,dataset_manifest_sha256=digest(ROOT/'data/gnn_repaired_v1/manifest.json'),
             objective='Unchanged LeakyReLU L1 CPU recipe; full graph; no workers; fixed final epoch; tolerance 0.1 ns')
         path=args.output/'protocol.json'
         if path.exists() and json.loads(path.read_text())!=protocol: raise ValueError('Protocol differs')

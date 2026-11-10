@@ -1,0 +1,6 @@
+{
+  "filename": "torch-2.9.1+cu126-cp312-cp312-win_amd64.whl",
+  "bytes": 2584508946,
+  "sha256": "f2f1c68c7957ed8b6b56fc450482eb3fa53947fb74838b03834a1760451cf60f",
+  "source": "https://download.pytorch.org/whl/cu126"
+}

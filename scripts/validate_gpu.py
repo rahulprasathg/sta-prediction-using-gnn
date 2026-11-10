@@ -40,7 +40,7 @@ def main():
             sync(device);start=time.perf_counter();losses=[]
             for i in range(4,9): losses.append(epoch(model,opt,batches,center,scale,i))
             sync(device);duration=(time.perf_counter()-start)/5
-            row=dict(device=device,threads=threads,warmup_epochs=3,measured_epochs=5,seconds_per_epoch=duration,losses=losses,peak_vram_bytes=torch.cuda.max_memory_allocated() if device=='cuda' else 0,process_rss_bytes=psutil.Process().memory_info().rss)
+            row=dict(device=device,threads=threads,warmup_epochs=3,measured_epochs=5,seconds_per_epoch=duration,losses=losses,peak_vram_bytes=torch.cuda.max_memory_allocated() if device=='cuda' else 0,peak_reserved_vram_bytes=torch.cuda.max_memory_reserved() if device=='cuda' else 0,process_rss_bytes=psutil.Process().memory_info().rss)
             timings.append(row);print(json.dumps(row),flush=True)
             del batches,model,opt
             if device=='cuda':torch.cuda.empty_cache()
@@ -69,6 +69,6 @@ def main():
             np.testing.assert_allclose(pred,recorded.predicted_slack_ns,rtol=1e-5,atol=1e-5)
             replay[device]=dict(max_abs_error_ns=float(np.max(np.abs(pred-recorded.predicted_slack_ns))),prediction=pred[:3].tolist(),nodes=test['endpoint_names'][:3])
         bestcpu=min((r for r in timings if r['device']=='cpu'),key=lambda r:r['seconds_per_epoch']);bestgpu=next(r for r in timings if r['device']=='cuda' and r['threads']==4)
-        report=dict(environment=environment(),timings=timings,cpu_gpu_speedup=bestcpu['seconds_per_epoch']/bestgpu['seconds_per_epoch'],estimated_39_run_training_seconds=bestgpu['seconds_per_epoch']*200*39,estimate_scope='12 training designs excluding tiny gcd; training-only estimate, preprocessing, checkpoints and verification add overhead.',resume_max_parameter_difference=max(differences.values()),resume_lr=learning_rate(101),portable_cpu_artifact_replay=replay,selected_threads=4,thread_selection_reason='Keep the CPU recipe four-thread target reductions unchanged for the controlled baseline; measurements for one-thread CUDA are recorded separately.')
+        report=dict(environment=environment(),timings=timings,cpu_gpu_speedup=bestcpu['seconds_per_epoch']/bestgpu['seconds_per_epoch'],four_thread_cpu_gpu_speedup=next(r['seconds_per_epoch'] for r in timings if r['device']=='cpu' and r['threads']==4)/bestgpu['seconds_per_epoch'],estimated_39_run_training_seconds=bestgpu['seconds_per_epoch']*200*39,estimate_scope='12 training designs excluding tiny gcd; training-only estimate, preprocessing, checkpoints and verification add overhead.',resume_max_parameter_difference=max(differences.values()),resume_lr=learning_rate(101),portable_cpu_artifact_replay=replay,selected_threads=4,thread_selection_reason='Keep the CPU recipe four-thread target reductions unchanged for the controlled baseline; measurements for one-thread CUDA are recorded separately.')
         a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n');print('VALIDATED '+str(a.output),flush=True)
 if __name__=='__main__':main()

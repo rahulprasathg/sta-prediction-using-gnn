@@ -41,7 +41,7 @@ def configure(threads):
 def environment():
     import importlib.metadata as md
     packages={d.metadata['Name']:d.version for d in md.distributions()}
-    return dict(python=platform.python_version(),os=platform.platform(),packages=dict(sorted(packages.items())),torch_cuda=torch.version.cuda,
+    return dict(python=platform.python_version(),os=platform.platform(),cpu=platform.processor(),physical_cores=psutil.cpu_count(logical=False),logical_cores=psutil.cpu_count(),ram_total_bytes=psutil.virtual_memory().total,packages=dict(sorted(packages.items())),torch_cuda=torch.version.cuda,
         gpu=torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,
         driver=subprocess.check_output(['nvidia-smi','--query-gpu=driver_version','--format=csv,noheader'],text=True).strip(),
         precision='float32',amp=False,tf32=False,deterministic_algorithms=False,cudnn_benchmark=False,
@@ -67,12 +67,20 @@ def exclusive_job():
                 if any(token in ' '.join(cmd).lower() for token in ('train_','gnn_','gpu_','experiment')):
                     raise RuntimeError('Potential training job already active: '+str(observed[-1]))
             print('PROCESS_PREFLIGHT '+json.dumps(observed),flush=True)
+            memory=psutil.virtual_memory()
+            print('RAM_PREFLIGHT '+str(dict(total=memory.total,available=memory.available)),flush=True)
+            if memory.available < 2*1024**3: raise RuntimeError('Less than 2 GiB RAM available')
             free=__import__('shutil').disk_usage(ROOT).free
             if free < 10*1024**3: raise RuntimeError('Less than 10 GiB disk free')
             if torch.cuda.is_available():
                 free,total=torch.cuda.mem_get_info()
                 print('VRAM_PREFLIGHT '+str((free,total)),flush=True)
                 if free < 1024**3: raise RuntimeError('Less than 1 GiB VRAM free')
+            statuses=[]
+            for status_path in sorted((ROOT/'results').glob('gnn_*/status.json')):
+                record=json.loads(status_path.read_text())
+                statuses.append(dict(path=status_path.relative_to(ROOT).as_posix(),completed_runs=record.get('completed_runs'),planned_runs=record.get('planned_runs'),complete=record.get('complete')))
+            print('RESULT_PREFLIGHT '+json.dumps(statuses),flush=True)
             yield
         finally:
             handle.seek(0); msvcrt.locking(handle.fileno(),msvcrt.LK_UNLCK,1)
