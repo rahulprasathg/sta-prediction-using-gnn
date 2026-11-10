@@ -14,7 +14,7 @@ Completed and verified: separate CUDA runner, project lock, process/result/RAM/V
 
 Measured four-thread epoch time: CPU 0.60747706 s, GPU 0.10561068 s (5.7520×). GPU peak allocated 282.322 MiB, reserved 386 MiB. Training-only 39×200 estimate is 13.73 minutes; allow preprocessing, serialization and verification overhead. Finite losses/gradients, portable inference and serialized resume across epoch 100→101 passed. Maximum resumed parameter difference 7.45e-9; CPU artifact CUDA inference replay error ≤2.3842e-7 ns. See outputs/gpu_validation.json and docs/GPU_SETUP.md.
 
-Running: controlled GPU baseline (13 holdouts × seeds 42/43/44 × 200 epochs), output results/gnn_l1_leaky_gpu_v1. Source commit d0b7cf33a0c7f8802c4fbe9c2da9376066e08803. Launch verified through one launcher/runtime pair (PIDs 2928/4228), advancing epoch output and nvidia-smi GPU utilization. No neural candidate is prepared or running. No GPU accuracy improvement is claimed. Complete, independently verify and publish the baseline before preparing a candidate. Reserve genuinely unseen designs for final confirmation.
+Completed and independently verified: all 39 controlled GPU baseline runs, source d0b7cf33a0c7f8802c4fbe9c2da9376066e08803, results/gnn_l1_leaky_gpu_v1. GPU pooled within100ps 57.7533949677% (sample SD 2.6086410687), versus CPU 58.5763148092%: −0.8229198415 points / −1.4048678962% relative. Pooled MAE 0.1798565040 ns; RMSE 0.2974178199 ns. CPU LeakyReLU remains strongest. All 39 model replays, 156 artifact checks, source hashes, train-only scaler refits, target standardization, splits, endpoint identities, labels and 200-epoch schedules passed. See docs/GNN_L1_LEAKY_GPU_RESULTS.md and results/gnn_l1_leaky_gpu_comparison.json. No neural candidate is prepared or running. Publish this completed baseline before preparing one training-only justified candidate. Reserve genuinely unseen designs for final confirmation.
 
 ## Reproduction
 
@@ -47,3 +47,6 @@ Pooled metrics give equal weight to every endpoint within each seed (19,686 tota
 
 
 Installation update: the original long project-local .venv-gpu path failed while extracting setuptools with Windows long paths disabled. That partial GPU environment is retained, unused. The separate GPU environment now uses the shorter user-scoped path C:\Users\nikhi\Documents\Codex\gpu\sta. No registry, driver or power-setting changes were made. Companion wheels downloaded successfully.
+
+
+The GPU baseline was interrupted after 32 complete folds and seed44/s298 epoch100, then resumed without duplicate training. All final histories have 200 epochs. Published CPU weights/preprocessing were downloaded through the authenticated connector and replayed successfully in the new GPU environment; all 156 CPU artifacts plus 13 graphs, graph manifest and endpoint dataset match remote Git blobs. Raw unauthenticated artifact URLs returned 404; collaborators should use repository access and clone the branch. Verification records: outputs/published_cpu_data_verification.json and outputs/published_inference_artifact_check.json.

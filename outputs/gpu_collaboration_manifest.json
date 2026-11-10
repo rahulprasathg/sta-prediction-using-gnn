@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "GPU baseline running; no complete GPU accuracy result yet",
+  "status": "GPU baseline complete and independently verified; accuracy regressed; CPU LeakyReLU remains best; no candidate prepared",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
@@ -51,13 +51,13 @@
     },
     {
       "path": "docs/GPU_SETUP.md",
-      "sha256": "54587d7938cd2f5bec161fb7d489609e4df219f153515ef93fae1e3e72aabc4b",
-      "bytes": 6472
+      "sha256": "86722950b0a689b2626ce4c8ce60bad334de56d8a5adc9654bcb54175ec0c70f",
+      "bytes": 6493
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "b6106515f87fffa85e3e1f790190d1f7228784c709e461d94ea6e2915d53395b",
-      "bytes": 5529
+      "sha256": "41bc8948dd24dde044af68a645c34a280ad7674cb925b70d93cc25c3bd3a4229",
+      "bytes": 6470
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -126,8 +126,228 @@
     },
     {
       "path": "results/gnn_l1_leaky_gpu_v1/status.json",
-      "sha256": "936d7e70404136bf37c37d7f88d31826e81cbdaddaea6afd3a8015d07135dcd7",
-      "bytes": 110
+      "sha256": "de9683f4ac28049e26820604b74e57769c119dc049fc9ef3fa1a5cfc42c8a465",
+      "bytes": 272
+    },
+    {
+      "path": "docs/GNN_L1_LEAKY_GPU_RESULTS.md",
+      "sha256": "d43ccc32856fc20dea9d86067b931bc3d7e11eda2658b869272f2f6d0325fd0b",
+      "bytes": 4196
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_comparison.json",
+      "sha256": "1de594b761ff25ad074a2b0ecf517140ffb2d3f298e5f8271629157aefa9d4ee",
+      "bytes": 59577
+    },
+    {
+      "path": "outputs/published_cpu_data_verification.json",
+      "sha256": "c523aa8c8e97731617a5988fe3e2ec8943a7ed1a8e673f2383f758cbba5fc05a",
+      "bytes": 47104
+    },
+    {
+      "path": "outputs/published_inference_artifact_check.json",
+      "sha256": "76a9b00d3212f2a08a924450ce2358af7fdb5c19ba1462ebc823866bac23c8cc",
+      "bytes": 939
+    },
+    {
+      "path": "outputs/published_inference_replay.json",
+      "sha256": "6b16a06faec59e197528bd80c41bdb983c082ad13d50bfd12a23624928ae52a3",
+      "bytes": 307
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/aes/metrics.json",
+      "sha256": "3dd26c814f1694c6f5750126ad55464b6ffc94463660ce2fc629d30308fc82ba",
+      "bytes": 4557
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/dynamic_node/metrics.json",
+      "sha256": "723b6751bd2e2d017cb8c3adce3b51a7e661f4e12916429a0d8aec6189c629cc",
+      "bytes": 4554
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/ethmac/metrics.json",
+      "sha256": "5aae7d88294cc2cae67d99c88ce5e09bb6a028b29a1c3b46f21225536d63cb0a",
+      "bytes": 4556
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/fifo/metrics.json",
+      "sha256": "d12601164c7235b26cc95c90ce13b753a3446b82684611e7fd39cddbe90b3f95",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/gcd/metrics.json",
+      "sha256": "6e5bc572f3fae5e44dc602a4bbaf8dd55b23bf33b1d94ba2fb1cc16be25bae5c",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/jpeg/metrics.json",
+      "sha256": "3cb91c62375c7cba5206a86e790da4bb96abab92fe25ba308f1c389e76d42281",
+      "bytes": 4556
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s298/metrics.json",
+      "sha256": "a9215501295c841d5ba1dd3faf9ccb6d5a4fd1d5295166704be3534cd5014d69",
+      "bytes": 4539
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s344/metrics.json",
+      "sha256": "0f1e18b7bf46db4849c2dfd0be560decc5c11c8649289ee522adc8c2bdd42798",
+      "bytes": 4557
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s386/metrics.json",
+      "sha256": "1825179dead7e73773fbcca0de507449e9b18f33ebb74e4242b9519f190c9bf7",
+      "bytes": 4533
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s400/metrics.json",
+      "sha256": "a32869cfd0d07d640ad25115dcb76058dc91455bf57bc0dc4c77b806914e0ee8",
+      "bytes": 4534
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s510/metrics.json",
+      "sha256": "76c05291c198b3c80ea8ee64b14eee5a3b54fd5fb7811b7f925c4331f236808f",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/spi/metrics.json",
+      "sha256": "8669664bbf44b33cac02b4bb7ee9b0259dc033cc53c7942bc17a2fa05a99c88a",
+      "bytes": 4536
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/uart/metrics.json",
+      "sha256": "7f2d02f188201ab849e9056b67c82c4f4f1ed23619af3d30833e2f1609fe3291",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/aes/metrics.json",
+      "sha256": "3a15de9fd72c72f96cbee2bb48c862e268b474065b8acf7652f9f1bc3df3d477",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/dynamic_node/metrics.json",
+      "sha256": "00acbee55f4cbc83c1d1316fbc2710579f46478ef134e5e464ea9b31b3db299c",
+      "bytes": 4553
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/ethmac/metrics.json",
+      "sha256": "00a3a4692188b2223cb4f4c94bbe1b27fb76ace85ea9aee2bca6476f9a6ff54a",
+      "bytes": 4557
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/fifo/metrics.json",
+      "sha256": "9b7ebd74f9c42f348f8266c95f1bfa6371b88591bded0ac1e5ca53ad7bdaaede",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/gcd/metrics.json",
+      "sha256": "4d284e8624cf2bf8bfbcf5586977642fb5ca81868effe20cb80d430fc089384f",
+      "bytes": 4534
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/jpeg/metrics.json",
+      "sha256": "43f23e4d98e6ac15e0abcf4f741ca3c25548555d9d2b36b9c882177d34a72739",
+      "bytes": 4556
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s298/metrics.json",
+      "sha256": "116fa57dc56a04e48719e954e6136631a29205c0d17fdea23fce464a8923ca1f",
+      "bytes": 4524
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s344/metrics.json",
+      "sha256": "73b0b3405d2b046d6fd733f62b91e7a4a65b016100acd1584949561b12a420ed",
+      "bytes": 4539
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s386/metrics.json",
+      "sha256": "308e3afe5709d5a7c118f3229b5e77663023914f8241a4c016a919a91db98812",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s400/metrics.json",
+      "sha256": "c9b134b54cf4b968f0fb2582123256d66949fa846ad295d80e28cd5de9568a14",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s510/metrics.json",
+      "sha256": "395d4503495a4475dc1c6e347c02669255b2cbd3db75acffef3a31c6b94d3416",
+      "bytes": 4539
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/spi/metrics.json",
+      "sha256": "3ff6cfa7144c8b1b11296a70c1cd9ecd6e96e1be9410ed4e673742b951fc2a44",
+      "bytes": 4524
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/uart/metrics.json",
+      "sha256": "22a4af08dc8c101bd649b6ae1eb17724702155432eedade30ab1a6e04e6ef9b0",
+      "bytes": 4555
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/aes/metrics.json",
+      "sha256": "28ad721524b1fe501f1d87f7d332b0013ca7e5b15f12feb9f03aa98cff959394",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/dynamic_node/metrics.json",
+      "sha256": "0d33585af4396b969098daa985366adcb2146c74dbedf414b8904a51203e683f",
+      "bytes": 4554
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/ethmac/metrics.json",
+      "sha256": "32fd923220212f812a2dc2a2d07e6dbe3276f949736c8929333e1ebabf30a55f",
+      "bytes": 4557
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/fifo/metrics.json",
+      "sha256": "61c42832920ded5b5928e90281b7372a96ed856dbf8fb183aff984bd14ab805c",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/gcd/metrics.json",
+      "sha256": "15872098597e7ef84b50cc3042ac87b14608040e3bf4c1593287f57aa27664cc",
+      "bytes": 4535
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/jpeg/metrics.json",
+      "sha256": "339913e5e9cc4d83af00badd1d199cb7dcf6ec8871c33650328100693dfbad0c",
+      "bytes": 4557
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s298/metrics.json",
+      "sha256": "6c9611d11ab8c436d3f94ab2170d62b96c3d1c2399848424df2a91193f490be4",
+      "bytes": 4542
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s344/metrics.json",
+      "sha256": "f3446602ae0701e1b6d7d9fe8f728ac2201c9f53c6b78f2334cd68441c8ae53b",
+      "bytes": 4556
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s386/metrics.json",
+      "sha256": "e454af060cba6ded5e057051d92947128c52407165fb52562b88cd2618f46f21",
+      "bytes": 4552
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s400/metrics.json",
+      "sha256": "f2276204e6e6a95b893db1a798291909b938deae32f68fe467dacf922f710cd6",
+      "bytes": 4554
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s510/metrics.json",
+      "sha256": "5f640d52194155e3f0827001c9e83cf13069eaf67279d68a07e924e2f96a1ae0",
+      "bytes": 4538
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/spi/metrics.json",
+      "sha256": "77a9b76b920c5a46ebc187b403ff6b0b7e507ea9b56516d80b3ac76bb08dd563",
+      "bytes": 4558
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/metrics.json",
+      "sha256": "7fef26c155676c12e025cc254ccfaf236b2cbf0e41d18fbb7dd8b6c4d52fb5eb",
+      "bytes": 4540
     }
   ],
   "completed_model_artifacts": [
@@ -910,6 +1130,786 @@
       "path": "results/gnn_l1_leaky_v1/seed_44/uart/training_history.csv",
       "sha256": "9571bb724611e0cb6e3a74c74cc8997b328fb2695fce5eccf99a5bcc269f0bb2",
       "bytes": 7648
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/aes/model.pt",
+      "sha256": "c841f4811ddafcdd7d9f86a281c5a8a55e49371bba6dcd3bd085b38d34abe9cf",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/aes/preprocessing.joblib",
+      "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/aes/predictions.csv",
+      "sha256": "d97d6dbe581a872c430b89ec82aabf108ad38f4a35bb3432143da0d99983b1a1",
+      "bytes": 30528
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/aes/training_history.csv",
+      "sha256": "c5b95465a1ea87ee4073548d96f505d4daac49b1e3ca074460ae181b372988ca",
+      "bytes": 7633
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/dynamic_node/model.pt",
+      "sha256": "55c5867ecae66319132fa9808c4c423ed6180aaf58780425c4f8d73668a5d041",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/dynamic_node/preprocessing.joblib",
+      "sha256": "46e3ab900e5f2da05c6a97b4adf58856e3da178164025d98c36729e667ff4a2d",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/dynamic_node/predictions.csv",
+      "sha256": "d07895e50059a3b6d44514e34cd90a6836229e51411a26ebbe41d21073775c8d",
+      "bytes": 134899
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/dynamic_node/training_history.csv",
+      "sha256": "72c9b0e580cb208ebf71e7973bb1e18cd4a5dd0ce28318046b053b66e9f3b1d4",
+      "bytes": 7660
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/ethmac/model.pt",
+      "sha256": "afc7d67a7c99881ca1a1216422ddb3ce4d39bf5459cadebfbe1535f71f01b496",
+      "bytes": 164620
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/ethmac/preprocessing.joblib",
+      "sha256": "7c59cff409bd9afcbb4e50cee008a720d21fce038702758f3fcfe620306ffac2",
+      "bytes": 4993
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/ethmac/predictions.csv",
+      "sha256": "a80385af1a7bb8334b5c306e02921308a173da86545d3cf7b53ef643e54c9b51",
+      "bytes": 465593
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/ethmac/training_history.csv",
+      "sha256": "74018260e655045e44b035eed8ffe7a8fdddd4c42601fbab0f0fbbcb3529bf7d",
+      "bytes": 7662
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/fifo/model.pt",
+      "sha256": "18ef7f5fbc00c34d9e32aab181e7949eddf11116c83c923c6d5e62871e9d7dcf",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/fifo/preprocessing.joblib",
+      "sha256": "f6eb3ec0a1d452f7f14b94759a30744bddc55860a4b949d3e91e3ee3afc3de12",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/fifo/predictions.csv",
+      "sha256": "b0061dcc7cd71fa0d5917711c0f4df49bbebae429baf73b478f0f6056f80bdfe",
+      "bytes": 46566
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/fifo/training_history.csv",
+      "sha256": "beca88810cc9cc35381752b9bdf77338d5479f564af64f1e0cb9f3cf5af1d6ed",
+      "bytes": 7647
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/gcd/model.pt",
+      "sha256": "da4121510b4c3fa9e63d44ee5ae3605d37955e24717cbe2f9374765a9588c25f",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/gcd/preprocessing.joblib",
+      "sha256": "6ba169207199104bbef64646805e0e4d4d3e5ba5474f86e8259282ac46ac425e",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/gcd/predictions.csv",
+      "sha256": "3c1569c5c199dc9074d13f54937d828cfa73d62ae4ce47dbbfa4baa94e0899ab",
+      "bytes": 2404
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/gcd/training_history.csv",
+      "sha256": "ca5597a67c22ced48b563728cb91031bed2f18779816f50db65de98e5082805e",
+      "bytes": 7647
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/jpeg/model.pt",
+      "sha256": "bd4fa7643360e10791baf01b16d44f21bc8fddbc1541fb7475ae423003701abb",
+      "bytes": 165900
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/jpeg/preprocessing.joblib",
+      "sha256": "f076e785bcfedeee2777853b9924720d869369affa788de574c2a6f0ee356363",
+      "bytes": 5057
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/jpeg/predictions.csv",
+      "sha256": "74ebd274d3bf48609cada287c6338868e08926999f48ff9554d8f1f8b2586bea",
+      "bytes": 183126
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/jpeg/training_history.csv",
+      "sha256": "53ce4e59ae4b9ddaa58404dd2e947925e28670c3bea274e671f7888c7d0f20fc",
+      "bytes": 7652
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s298/model.pt",
+      "sha256": "748b61f88b689b17ab44578c267b1c6b0658680f099bf4dd314e1b3bad95ccd3",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s298/preprocessing.joblib",
+      "sha256": "262aa3a395bf1fd05760a3b320c94951d07f200c6087596f3654c9ae61f1c890",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s298/predictions.csv",
+      "sha256": "0e1e10fc7f76ed85f7e99de93176aa0315d236bf879dcabcfeb9b246070de548",
+      "bytes": 902
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s298/training_history.csv",
+      "sha256": "717c46dc096179edd5c3b2143e65d7dfe2a4819f3202c977701d9a4aa7fe5cc6",
+      "bytes": 7627
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s344/model.pt",
+      "sha256": "0f2456df24d713bf9c0403acb4dc8c8379b61e868ab93593986fda0147e56781",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s344/preprocessing.joblib",
+      "sha256": "6a1ae990973039411e16d277fb0771f0334c99c6e588d04ad0a01c7e15d4dffd",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s344/predictions.csv",
+      "sha256": "8b0729076c6a1566b5010f5cbbf24de9e0b94cb7fe017d289c2f0262a124e7b3",
+      "bytes": 1087
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s344/training_history.csv",
+      "sha256": "ff2587bdad1d08f19d37b00146b690715c7f174ebe17f8f8f585d27ba910e9c6",
+      "bytes": 7631
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s386/model.pt",
+      "sha256": "4ec588c3947de5440ed18a5bf00b545c179308aec641d5bab6704c8c43a5d711",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s386/preprocessing.joblib",
+      "sha256": "76d8e7b10412cc1821ed35d8ee4fb4246a9ac155d1b8b540fb93b8faf59d2467",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s386/predictions.csv",
+      "sha256": "1b07be90ea163526d69fce8fc53b808e23203bf98d2e5e901182041eca6518f3",
+      "bytes": 648
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s386/training_history.csv",
+      "sha256": "1136642be2bba9ada6f5fa8dba782ea3cd0930a3258441ed631cdd49a1e7a5a4",
+      "bytes": 7649
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s400/model.pt",
+      "sha256": "33f3357e6c80974520ebfc138d1f88ab0f6c2fae0fdfbb949e0cf8a1d26d273d",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s400/preprocessing.joblib",
+      "sha256": "ec548950ff8c31e63073f935ac9f33458558694d3cf12aa1cccefc731336bacf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s400/predictions.csv",
+      "sha256": "f39c22753a55db5711998528a20db9324c6653f09c29adfe61ccdc98a4cf6a4f",
+      "bytes": 1133
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s400/training_history.csv",
+      "sha256": "93e41aa606ca660701838b0c53db803ffffbc4d8c79ad261b23fc124939b32be",
+      "bytes": 7638
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s510/model.pt",
+      "sha256": "3685d44ae7984542427e50edf6cd48a3770878af8fc8220a0c4a8d4b4e427bc6",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s510/preprocessing.joblib",
+      "sha256": "ce1a54773897fd3be4fa53371519d5bb3c6a5aed7a9448226a4c5755ebeca42a",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s510/predictions.csv",
+      "sha256": "39e83ab1c6f6b7465fc0a2dd703b2aa85adabe14396670efb5bc722521974f97",
+      "bytes": 572
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/s510/training_history.csv",
+      "sha256": "b7d3759e6fe8485be89cdfb504fbc53d0fd5eb9f0bb9ff9c567d4619f007b2a3",
+      "bytes": 7644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/spi/model.pt",
+      "sha256": "de84a8dc97a00280323fd21c4c84700eabbcee5beef45899f2e2d05b47e29f3b",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/spi/preprocessing.joblib",
+      "sha256": "371b153d905607a6209fe2933883db7ee4c518ba861046d2289b79d7c7b4f7ef",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/spi/predictions.csv",
+      "sha256": "e76a425c5ed3ce058c09ccf7309fdad1a069f3e0f316003ca97232c99943f22b",
+      "bytes": 1501
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/spi/training_history.csv",
+      "sha256": "9729115b1260b0b9a336e668501c10ef57d653c2680cf5d0165268769ccda2a6",
+      "bytes": 7640
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/uart/model.pt",
+      "sha256": "9fded0e10c0aa1f01de293ead1f57e94932d73b715dc170a76d78acf906654e4",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/uart/preprocessing.joblib",
+      "sha256": "d21581043fdcdde62c72ef3cebff51c1347f37580dbb4203b48e22ea7e3fafdf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/uart/predictions.csv",
+      "sha256": "17ea4323112657f49e1c7753959a5f587f7193994b36ee24f5ec36967d70f755",
+      "bytes": 4108
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_42/uart/training_history.csv",
+      "sha256": "72dda2381fcc8f7a5f4dd1a7b878feebf4b9313cebfe6628b014c7de2fa79a75",
+      "bytes": 7631
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/aes/model.pt",
+      "sha256": "b6e0c20aa0989b0e3be1adbe4f1cfcd6b0ccc9388a4c140fbe519787f46b439c",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/aes/preprocessing.joblib",
+      "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/aes/predictions.csv",
+      "sha256": "b89700bf66959b96bd8f9c6b99b1147b8970c25ac48f591de68a6ffe6b678603",
+      "bytes": 30481
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/aes/training_history.csv",
+      "sha256": "b603f78880a4675f61233e128cf13d93e98837fd0ed4404d4d28467a58e00e61",
+      "bytes": 7652
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/dynamic_node/model.pt",
+      "sha256": "77f6c5909aeaeba29c985713aea94ea04100dfd0c5d01aebaa3f9e4e9e90aff4",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/dynamic_node/preprocessing.joblib",
+      "sha256": "46e3ab900e5f2da05c6a97b4adf58856e3da178164025d98c36729e667ff4a2d",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/dynamic_node/predictions.csv",
+      "sha256": "24bed7e7dbe3299c1f44d644d46f6e2dfc9d081daf1f5b151a700d97340475ff",
+      "bytes": 135107
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/dynamic_node/training_history.csv",
+      "sha256": "02ebccf040bb4d7010cac8507f3e6b75e56a203c347aaf8882bc0ccc828822bb",
+      "bytes": 7646
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/ethmac/model.pt",
+      "sha256": "46c5b704196f9b23d8590b67e95dedf923bf295cc27f130bca81ab8b678bdc33",
+      "bytes": 164620
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/ethmac/preprocessing.joblib",
+      "sha256": "7c59cff409bd9afcbb4e50cee008a720d21fce038702758f3fcfe620306ffac2",
+      "bytes": 4993
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/ethmac/predictions.csv",
+      "sha256": "0eb6fec499f1b6a44aecdd752eb07b1020b69b7c975f25cd005c8a097f5e5d3b",
+      "bytes": 465652
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/ethmac/training_history.csv",
+      "sha256": "0ad14358ace4bddf90e8b673b44551529f4c4506a0e0f2b8258ae7e502db773e",
+      "bytes": 7649
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/fifo/model.pt",
+      "sha256": "1079069a5b05144de55bf08a1d502b57139c0292b3be54eb99302058833cd564",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/fifo/preprocessing.joblib",
+      "sha256": "f6eb3ec0a1d452f7f14b94759a30744bddc55860a4b949d3e91e3ee3afc3de12",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/fifo/predictions.csv",
+      "sha256": "5749033c63f8bfddbb5fc8f4b7f6c93bde97a22359fa47ec011406c15e9bfc1c",
+      "bytes": 46796
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/fifo/training_history.csv",
+      "sha256": "b06355fb127b9fadcdccea869aa4994e9ad50b27a7cfede52f480b92fb1c67fe",
+      "bytes": 7653
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/gcd/model.pt",
+      "sha256": "4b9138abe16206253a3f10428d140774dfc91b375e4be88d7261fe35b3a49606",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/gcd/preprocessing.joblib",
+      "sha256": "6ba169207199104bbef64646805e0e4d4d3e5ba5474f86e8259282ac46ac425e",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/gcd/predictions.csv",
+      "sha256": "90e52c5977ec096964cc64ff6115cff9ad4cb67e727f38c2ca3b263a43a4500c",
+      "bytes": 2403
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/gcd/training_history.csv",
+      "sha256": "32142f26c8101426d7df12b2611fde9a01a0fdf3a4aa21f46aae7bd86457d314",
+      "bytes": 7649
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/jpeg/model.pt",
+      "sha256": "1fc820a677d4391dfc3a9b67572e7cc724a84d567ed2b5957f36aff42e5d2b17",
+      "bytes": 165900
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/jpeg/preprocessing.joblib",
+      "sha256": "f076e785bcfedeee2777853b9924720d869369affa788de574c2a6f0ee356363",
+      "bytes": 5057
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/jpeg/predictions.csv",
+      "sha256": "635a8cf6b727dd168bda81cdca4f688da1471b534d207620c2768af9c4b46840",
+      "bytes": 183165
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/jpeg/training_history.csv",
+      "sha256": "3e2809af17d4b08d7df77bade30769b5da62bdb669ef1882b6cfa315c2012a6f",
+      "bytes": 7658
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s298/model.pt",
+      "sha256": "50c1e41c4eb6de53b31832f7ed3543bf7553782e46f4af74f37978d8db9673a3",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s298/preprocessing.joblib",
+      "sha256": "262aa3a395bf1fd05760a3b320c94951d07f200c6087596f3654c9ae61f1c890",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s298/predictions.csv",
+      "sha256": "8bf44d1e34b89eb2dc6f548662b57aa303dc59bc97acd7ff228a3b0e5218a7c5",
+      "bytes": 904
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s298/training_history.csv",
+      "sha256": "689791aec8edc13784efc580b1f10a36c921a9b883529abaa18e8312586b50a7",
+      "bytes": 7651
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s344/model.pt",
+      "sha256": "f93d0ca4d0e928ea2fea7054cba024406dc405def76e63329745020446b4e608",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s344/preprocessing.joblib",
+      "sha256": "6a1ae990973039411e16d277fb0771f0334c99c6e588d04ad0a01c7e15d4dffd",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s344/predictions.csv",
+      "sha256": "e14c005602e8a7279b32cdb8398532dfbac63eca0348a2a093d598308344c7e1",
+      "bytes": 1089
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s344/training_history.csv",
+      "sha256": "5a22bbb9105a3ec80c7b5223c49341258d8925959dab0267b6adb058e2b2c999",
+      "bytes": 7639
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s386/model.pt",
+      "sha256": "038604dfa7cf2d3bfbdebb86b5b3aa4c19642194f834f34b0ac9d1b40a1a55bd",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s386/preprocessing.joblib",
+      "sha256": "76d8e7b10412cc1821ed35d8ee4fb4246a9ac155d1b8b540fb93b8faf59d2467",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s386/predictions.csv",
+      "sha256": "4bc1982665ac4b1fe6ae6ba185753226825d8e07a25c594887534937ac48e9da",
+      "bytes": 650
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s386/training_history.csv",
+      "sha256": "264ddee1517cfbd52dbb97815b999486a27229b5fd78203f5d426be1164a83a8",
+      "bytes": 7645
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s400/model.pt",
+      "sha256": "d810da01ff6783567cf4d366b8e7cb8e749354ca1143263a04eb0f6146aa7075",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s400/preprocessing.joblib",
+      "sha256": "ec548950ff8c31e63073f935ac9f33458558694d3cf12aa1cccefc731336bacf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s400/predictions.csv",
+      "sha256": "5e1bba99a8f9dec6aff6c6b07281932707fc92c8a43375b513cd941fa7adb2c5",
+      "bytes": 1132
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s400/training_history.csv",
+      "sha256": "7aed9cb8024869ed0674abd84715bc20967ad0446b0f7a1b0a706970545f94dd",
+      "bytes": 7660
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s510/model.pt",
+      "sha256": "dc1d109955eb9a5a46f4fbdb8193d095b24b9faae1e350520cb465ef6e2d4922",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s510/preprocessing.joblib",
+      "sha256": "ce1a54773897fd3be4fa53371519d5bb3c6a5aed7a9448226a4c5755ebeca42a",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s510/predictions.csv",
+      "sha256": "2013177331303f44639264b8c99ec7e78d3c8ddd4589c5677a38611292abdbae",
+      "bytes": 574
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/s510/training_history.csv",
+      "sha256": "a4ec0f8a0d0a8d66b967a98145381665e5ce8339bf96109e50e0a2e4b4810790",
+      "bytes": 7647
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/spi/model.pt",
+      "sha256": "6f1b3eb8292c270fea1a4113300ace8953dcce9deb2459afc4df820399c0a01c",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/spi/preprocessing.joblib",
+      "sha256": "371b153d905607a6209fe2933883db7ee4c518ba861046d2289b79d7c7b4f7ef",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/spi/predictions.csv",
+      "sha256": "164559639fede15ddd10da4246fc1f5ef70e537eda3472b037246ed7c17fd70a",
+      "bytes": 1494
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/spi/training_history.csv",
+      "sha256": "cddec4b7b6fee2bd03f22d6e48f619c7b04ac17f2c8915507f6f407e3b761122",
+      "bytes": 7648
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/uart/model.pt",
+      "sha256": "2ba52d4c68bdc165099046a6a9abf862028fa4c5ae6e5e3d339d441486e39b34",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/uart/preprocessing.joblib",
+      "sha256": "d21581043fdcdde62c72ef3cebff51c1347f37580dbb4203b48e22ea7e3fafdf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/uart/predictions.csv",
+      "sha256": "539b3d2e5808eb525360dd1c5c097f5422e6d98226b934cb71177969bef426a2",
+      "bytes": 4110
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_43/uart/training_history.csv",
+      "sha256": "69eed1f140d8d7ede72010988a8140f3355659133deeb07992d504f20ac2347c",
+      "bytes": 7643
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/aes/model.pt",
+      "sha256": "5cf25ff8d912dbdabcee104077bdb95e553ca5d47cb52bdae01390fd62c855fb",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/aes/preprocessing.joblib",
+      "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/aes/predictions.csv",
+      "sha256": "1fa3ee299bdfe1c96cf2218ee6d4145bc7d3d1d7f9ceaa483994c72dc981188a",
+      "bytes": 30253
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/aes/training_history.csv",
+      "sha256": "e7324557fc1e88d33fc3c082831c648511262d33fd66fdc6589466202bcc6653",
+      "bytes": 7644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/dynamic_node/model.pt",
+      "sha256": "26d360a5604891dccb791850cc1f9db6b0c04373e3ee641dd635fb0655d792d4",
+      "bytes": 165644
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/dynamic_node/preprocessing.joblib",
+      "sha256": "46e3ab900e5f2da05c6a97b4adf58856e3da178164025d98c36729e667ff4a2d",
+      "bytes": 5041
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/dynamic_node/predictions.csv",
+      "sha256": "a39974b61f2bf0ff21046744517a0396ebeb5138711a5f6a9a4b0cbbd260b7bd",
+      "bytes": 134973
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/dynamic_node/training_history.csv",
+      "sha256": "d35d788f436f567a37aafb77671a617641938ed38f21a2ba24b2a1cf1d684ddc",
+      "bytes": 7653
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/ethmac/model.pt",
+      "sha256": "47029e7a33a5295f96377a367f8ce68f4dbe9902fd4b6f0e822818c69d0a3c6a",
+      "bytes": 164620
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/ethmac/preprocessing.joblib",
+      "sha256": "7c59cff409bd9afcbb4e50cee008a720d21fce038702758f3fcfe620306ffac2",
+      "bytes": 4993
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/ethmac/predictions.csv",
+      "sha256": "3f6021d85269f451a31615e0022dc5b082b9ce0e659d75d84d78e2d71030d575",
+      "bytes": 465652
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/ethmac/training_history.csv",
+      "sha256": "b6f08c97eb2ff4b09039f318b0bc55c0ba1aaa25316c3407dea79aefbf17899c",
+      "bytes": 7664
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/fifo/model.pt",
+      "sha256": "32698e536c220238c09632d7bc8819df86478748f2fe5596aade07cfe36016af",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/fifo/preprocessing.joblib",
+      "sha256": "f6eb3ec0a1d452f7f14b94759a30744bddc55860a4b949d3e91e3ee3afc3de12",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/fifo/predictions.csv",
+      "sha256": "df86ac256ab34d292d6e18222fb33bedfae7c019f3d7b8f25d6165aa8608800b",
+      "bytes": 46705
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/fifo/training_history.csv",
+      "sha256": "f5b71e3a9298064fa626576d50cb997cc9b033ab68d93677bda555b0d825d3b8",
+      "bytes": 7639
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/gcd/model.pt",
+      "sha256": "4d37f2389f1c9cefe9a4690e778e91732d6161f66649c907bcdeff3bf5a498d5",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/gcd/preprocessing.joblib",
+      "sha256": "6ba169207199104bbef64646805e0e4d4d3e5ba5474f86e8259282ac46ac425e",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/gcd/predictions.csv",
+      "sha256": "8f3d864fc4c0fcf71d4ea07e8bcdb76b9155d8a5e8d573d1704bfb37164ab5f9",
+      "bytes": 2400
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/gcd/training_history.csv",
+      "sha256": "1fccf4c89a8c71c40cc74bc7f79e1a63c13f1432a2b40c23183c2f14e6f77dd9",
+      "bytes": 7635
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/jpeg/model.pt",
+      "sha256": "701c2dd83dc33fb9d15aa3cc73f0ef41aba374581c4c0a190c3909af68c70289",
+      "bytes": 165900
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/jpeg/preprocessing.joblib",
+      "sha256": "f076e785bcfedeee2777853b9924720d869369affa788de574c2a6f0ee356363",
+      "bytes": 5057
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/jpeg/predictions.csv",
+      "sha256": "53150c19a7e6fb9e74b7c5655878358546463f7c12bd418e33611128bc28e58b",
+      "bytes": 183114
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/jpeg/training_history.csv",
+      "sha256": "f895e90657a806621c50bbedf5bff9576691efad69ac06df0c720f0c3f261869",
+      "bytes": 7654
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s298/model.pt",
+      "sha256": "23d35a201e5c0959e94e9a62d45b4cd524cf3f2382237be5ba60c728950c7e5a",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s298/preprocessing.joblib",
+      "sha256": "262aa3a395bf1fd05760a3b320c94951d07f200c6087596f3654c9ae61f1c890",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s298/predictions.csv",
+      "sha256": "2b5baa40c3e49c325d3070a3d7381df97c8f6165f85e2c2db33d41379aee7aa3",
+      "bytes": 903
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s298/training_history.csv",
+      "sha256": "d71b2887f4bd090516b679edb68864aaed455a8bedea7ba6585e58fdc0cc6b2e",
+      "bytes": 7632
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s344/model.pt",
+      "sha256": "881a6938e8c99f17270e00519636a436054733ac8e5838591583cb76c7aeea0c",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s344/preprocessing.joblib",
+      "sha256": "6a1ae990973039411e16d277fb0771f0334c99c6e588d04ad0a01c7e15d4dffd",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s344/predictions.csv",
+      "sha256": "2890696625ae46b9b54fb1ead4f7c05dbf2d5932c7cabc8368733b7d6e7df95f",
+      "bytes": 1085
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s344/training_history.csv",
+      "sha256": "9a0dbf27918d50dd05b7b882e2de4b2290fe109e46d60af7b93b538578683c57",
+      "bytes": 7630
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s386/model.pt",
+      "sha256": "5e4ee0a8b35d39ee6b652ae33151d01e9fa370f2f11502a2392c04a01d926b41",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s386/preprocessing.joblib",
+      "sha256": "76d8e7b10412cc1821ed35d8ee4fb4246a9ac155d1b8b540fb93b8faf59d2467",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s386/predictions.csv",
+      "sha256": "728136e0c20afe0c9220cb56a268286bf4be78146334b4a48cc88cfd134eb551",
+      "bytes": 648
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s386/training_history.csv",
+      "sha256": "9ba33d4fc6862f450e2c6edc1109ced028138db2e6a5ce44b663a43a812c236a",
+      "bytes": 7642
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s400/model.pt",
+      "sha256": "0d90583fcc44c59addd8c12d96dbd3aa3e5d927886c476cef48821d53795023f",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s400/preprocessing.joblib",
+      "sha256": "ec548950ff8c31e63073f935ac9f33458558694d3cf12aa1cccefc731336bacf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s400/predictions.csv",
+      "sha256": "2171827277713776e68cf1495a018f1b629d442b1aa4b43956666fe02cf4352b",
+      "bytes": 1137
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s400/training_history.csv",
+      "sha256": "e6152e630cbbf9db90e5bcd1d7f014531c28ed05c065dcb50de430ff8878aac6",
+      "bytes": 7641
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s510/model.pt",
+      "sha256": "0ba8778773bf9c38f357e9809bd9711689c7bdf8b9c88254e89204da6d215198",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s510/preprocessing.joblib",
+      "sha256": "ce1a54773897fd3be4fa53371519d5bb3c6a5aed7a9448226a4c5755ebeca42a",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s510/predictions.csv",
+      "sha256": "fc40e5e1f945d54c62243cafe1e4aa9b7c8b2313de8494cb3c200be1cac293e4",
+      "bytes": 572
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/s510/training_history.csv",
+      "sha256": "dbc92c79810f746748452215466fe9a6f19c93d6a5fe15657755adec114f02fd",
+      "bytes": 7639
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/spi/model.pt",
+      "sha256": "f1b7b30f6fdf104f0bd7804d76c0418be4fc6c7408134c5f64612a28311888ef",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/spi/preprocessing.joblib",
+      "sha256": "371b153d905607a6209fe2933883db7ee4c518ba861046d2289b79d7c7b4f7ef",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/spi/predictions.csv",
+      "sha256": "2dd5dd3cbf50fc55964e04b6aebcd1b66a30a296663e56605c506f96385660cc",
+      "bytes": 1496
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/spi/training_history.csv",
+      "sha256": "3a9140a6484a1ce0f6789ca112eb0a01038564d3a1cfc1b36a3992816c17c072",
+      "bytes": 7636
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/model.pt",
+      "sha256": "52bb7f0740c3b82276fe84dfb038cbe9b19ceea83df1935bf6a3c45553462a02",
+      "bytes": 166156
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/preprocessing.joblib",
+      "sha256": "d21581043fdcdde62c72ef3cebff51c1347f37580dbb4203b48e22ea7e3fafdf",
+      "bytes": 5073
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/predictions.csv",
+      "sha256": "b4b3121a5594bc51d1fc8223d805870741ab9352287c72f559d4c3e46bc2e614",
+      "bytes": 4102
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/seed_44/uart/training_history.csv",
+      "sha256": "369612bcf96272c547c9f87cd7fdce09050a85331f9d2d0a125b74b404b8d32c",
+      "bytes": 7641
     }
   ],
   "dataset": {
