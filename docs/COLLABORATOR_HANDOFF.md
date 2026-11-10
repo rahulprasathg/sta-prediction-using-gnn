@@ -14,17 +14,17 @@ Completed and verified: separate CUDA runner, project lock, process/result/RAM/V
 
 Measured four-thread epoch time: CPU 0.60747706 s, GPU 0.10561068 s (5.7520×). GPU peak allocated 282.322 MiB, reserved 386 MiB. Training-only 39×200 estimate is 13.73 minutes; allow preprocessing, serialization and verification overhead. Finite losses/gradients, portable inference and serialized resume across epoch 100→101 passed. Maximum resumed parameter difference 7.45e-9; CPU artifact CUDA inference replay error ≤2.3842e-7 ns. See outputs/gpu_validation.json and docs/GPU_SETUP.md.
 
-Not launched: controlled GPU baseline (13 holdouts × seeds 42/43/44 × 200 epochs) or a new neural candidate. Planned baseline output: results/gnn_l1_leaky_gpu_v1. No GPU accuracy improvement is claimed. Complete, independently verify and publish the baseline before preparing a candidate. Reserve genuinely unseen designs for final confirmation.
+Running: controlled GPU baseline (13 holdouts × seeds 42/43/44 × 200 epochs), output results/gnn_l1_leaky_gpu_v1. Source commit d0b7cf33a0c7f8802c4fbe9c2da9376066e08803. Launch verified through one launcher/runtime pair (PIDs 2928/4228), advancing epoch output and nvidia-smi GPU utilization. No neural candidate is prepared or running. No GPU accuracy improvement is claimed. Complete, independently verify and publish the baseline before preparing a candidate. Reserve genuinely unseen designs for final confirmation.
 
 ## Reproduction
 
-Install a separate GPU environment using docs/GPU_SETUP.md. The eventual GPU baseline command requires the exact published setup commit; the preparation command below resolves it from a clean Git checkout. After launch, use the fixed source commit recorded in the run protocol for every resume. Resume uses the same command and source commit, and refuses mismatched configuration. The runner rejects incomplete protocols and overlapping Python training jobs.
+Install a separate GPU environment using docs/GPU_SETUP.md. The eventual GPU baseline command requires the exact published setup commit; the command below pins the verified training source commit. Use that same commit and source files for every resume. Resume uses the same command and source commit, and refuses mismatched configuration. The runner rejects incomplete protocols and overlapping Python training jobs.
 
 ~~~powershell
 Set-Location 'C:\Users\nikhi\Documents\Codex\2026-10-30\github-plugin-github-openai-curated-remote\work\sta-prediction-using-gnn-complete'
 & 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/validate_gpu.py --output outputs/gpu_validation.json
-# Only after validation and runtime estimate pass:
-& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/train_gnn_l1_leaky_gpu.py --device cuda --threads 4 --epochs 200 --source-commit (git rev-parse HEAD) --output results/gnn_l1_leaky_gpu_v1
+# Launch/resume the controlled baseline (validation and runtime estimate passed):
+& 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/train_gnn_l1_leaky_gpu.py --device cuda --threads 4 --epochs 200 --source-commit d0b7cf33a0c7f8802c4fbe9c2da9376066e08803 --output results/gnn_l1_leaky_gpu_v1
 # Only after all 39 folds complete:
 & 'C:\Users\nikhi\Documents\Codex\gpu\sta\Scripts\python.exe' scripts/verify_gpu_experiment.py --results results/gnn_l1_leaky_gpu_v1 --report results/gnn_l1_leaky_gpu_comparison.json
 ~~~

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "GPU setup validated; controlled GPU baseline not yet launched",
+  "status": "GPU baseline running; no complete GPU accuracy result yet",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
@@ -51,13 +51,13 @@
     },
     {
       "path": "docs/GPU_SETUP.md",
-      "sha256": "3e265841ab4b10346b7fd6288d8d416e6b956f305456a3d0bd4a2a073eda96c7",
-      "bytes": 6388
+      "sha256": "54587d7938cd2f5bec161fb7d489609e4df219f153515ef93fae1e3e72aabc4b",
+      "bytes": 6472
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "306ab4c759b0a2ddde3d9dac69460b3d230fb8609956206098f2418a7a09f7b4",
-      "bytes": 5346
+      "sha256": "b6106515f87fffa85e3e1f790190d1f7228784c709e461d94ea6e2915d53395b",
+      "bytes": 5529
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -113,6 +113,21 @@
       "path": "outputs/gpu_environment_inference_example.json",
       "sha256": "6b16a06faec59e197528bd80c41bdb983c082ad13d50bfd12a23624928ae52a3",
       "bytes": 307
+    },
+    {
+      "path": "outputs/gpu_baseline_launch.json",
+      "sha256": "41b022eaca140428c38211e75d2e91cae19fac85d924c932a99a0bd3d5b51f58",
+      "bytes": 717
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/protocol.json",
+      "sha256": "1d95c36f922d7cc8584bed8ad16a419d31f08fc8b23475807c338c31526b273d",
+      "bytes": 2509
+    },
+    {
+      "path": "results/gnn_l1_leaky_gpu_v1/status.json",
+      "sha256": "936d7e70404136bf37c37d7f88d31826e81cbdaddaea6afd3a8015d07135dcd7",
+      "bytes": 110
     }
   ],
   "completed_model_artifacts": [

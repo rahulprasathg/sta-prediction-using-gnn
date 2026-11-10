@@ -1,6 +1,6 @@
 # Local GPU setup and validation
 
-Status: GPU setup and validation passed. Controlled 39-run GPU baseline is prepared and not yet launched.
+Status: GPU setup and validation passed. Controlled 39-run GPU baseline is running from source commit d0b7cf33a0c7f8802c4fbe9c2da9376066e08803; see the handoff for its fixed resume command.
 
 Detected on 2026-11-10: Windows 11 build 22000, NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB VRAM, driver 566.07, Python 3.12.13. Initial free VRAM 3867 MiB; initial free disk about 506 GiB. Project and all 13 validated graph files are local. Original CPU environment remains untouched.
 

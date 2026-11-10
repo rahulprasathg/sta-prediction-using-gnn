@@ -1,0 +1,16 @@
+{
+  "status": "running",
+  "source_commit": "d0b7cf33a0c7f8802c4fbe9c2da9376066e08803",
+  "launcher_pid": 2928,
+  "runtime_pid": 4228,
+  "process_pair_is_one_job": true,
+  "verified_epoch_output": "TRAIN 42/aes epoch=60/200 loss=0.243677",
+  "gpu_observation": {
+    "utilization_percent": 47,
+    "total_used_mib": 593,
+    "temperature_c": 63
+  },
+  "output": "results/gnn_l1_leaky_gpu_v1",
+  "command": "C:\\Users\\nikhi\\Documents\\Codex\\gpu\\sta\\Scripts\\python.exe -u scripts\\train_gnn_l1_leaky_gpu.py --device cuda --threads 4 --epochs 200 --source-commit d0b7cf33a0c7f8802c4fbe9c2da9376066e08803 --output results\\gnn_l1_leaky_gpu_v1",
+  "accuracy_results": "Not complete; no overall accuracy reported."
+}
