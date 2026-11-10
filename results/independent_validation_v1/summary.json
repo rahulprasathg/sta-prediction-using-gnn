@@ -1,0 +1,40 @@
+{
+  "completed_utc": "2026-11-10T18:01:16.150915+00:00",
+  "per_design": {
+    "fresh_divider16": {
+      "correct": 121,
+      "endpoints": 121,
+      "within_100ps_pct": 100.0,
+      "mae_ns": 0.0442603068926869,
+      "rmse_ns": 0.054724789872501484,
+      "max_abs_error_ns": 0.08847277153730404,
+      "actual_violations": 0,
+      "violation_metrics": "Not evaluated: no actual negative-slack endpoints",
+      "electrical_violations": 0
+    },
+    "fresh_cordic8": {
+      "correct": 489,
+      "endpoints": 489,
+      "within_100ps_pct": 100.0,
+      "mae_ns": 0.017270252411115627,
+      "rmse_ns": 0.02227437095714246,
+      "max_abs_error_ns": 0.06507468587160115,
+      "actual_violations": 0,
+      "violation_metrics": "Not evaluated: no actual negative-slack endpoints",
+      "electrical_violations": 0
+    }
+  },
+  "pooled": {
+    "correct": 610,
+    "endpoints": 610,
+    "within_100ps_pct": 100.0,
+    "mae_ns": 0.022624017316476487,
+    "rmse_ns": 0.031492577709171826,
+    "max_abs_error_ns": 0.08847277153730404,
+    "actual_violations": 0,
+    "violation_metrics": "Not evaluated: no actual negative-slack endpoints"
+  },
+  "prediction_seal_sha256": "61dbc29643ec007c5102db654fad2f0e808e02c7bf6cce8ac697ecee8e2db1c5",
+  "protected_and_local_gnn_files_unchanged": true,
+  "scope": "Independent timing-label evaluation on two newly authored circuits; same-library limited sample, not external benchmark generalization"
+}

@@ -22,6 +22,21 @@ The saved **v8 physics-assisted XGBoost configuration** predicts **18,469 of 19,
 
 Each evaluated circuit is excluded from fitting its model and preprocessing. Development repeatedly inspected these circuits, and the retained configuration makes per-design choices; these are **measured exploratory benchmark results, not an independent accuracy guarantee for new circuits**. The original netlist-only control and all protected configurations remain available. The new method additionally requires repaired physical parasitics (SPEF), Liberty timing tables and constraints; it is not a like-for-like netlist-only input comparison. No end-to-end STA speedup is claimed.
 
+## First locked new-circuit evaluation
+
+One fixed deployment model trained on the 13 development designs scored **610/610
+endpoints within +/-0.1 ns** on two newly authored circuits: a 16-bit iterative
+divider (121 endpoints) and an eight-stage CORDIC (489 endpoints). Predictions
+were saved, hashed and pushed before OpenSTA reference scoring. Pooled MAE is
+0.022624 ns, RMSE 0.031493 ns, and worst absolute error 0.088473 ns.
+
+This is a limited two-circuit, same-library evaluation, not a representative
+external benchmark or arbitrary-circuit accuracy guarantee. Both circuits have
+only positive slack, so violation detection remains unevaluated. The 93.82%
+development benchmark above is preserved separately. See the
+[protocol, limitations and verification](docs/INDEPENDENT_VALIDATION_V1.md) and
+[measured result bundle](results/independent_validation_v1/summary.json).
+
 ## Open the results and implementation
 
 - [Final per-design metrics](results/xgboost_protected_designs_v8/fold_metrics.csv)

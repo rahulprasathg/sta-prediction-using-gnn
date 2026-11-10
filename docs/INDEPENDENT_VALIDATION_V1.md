@@ -96,5 +96,53 @@ absolute WSL paths in the audit records. The preservation manifest is local
 only because it also hashes intentional uncommitted GNN work; the experiment
 files themselves are never published by this workstream.
 
-Scoring status and measured results will be appended after the frozen prediction
-milestone is published and OpenSTA reference evaluation completes.
+## Measured outcome — 10 November 2026
+
+| Circuit | Correct / eligible | Within 0.1 ns | MAE (ns) | RMSE (ns) | Worst absolute error (ns) |
+|---|---:|---:|---:|---:|---:|
+| fresh_divider16 | 121 / 121 | 100.00% | 0.044260307 | 0.054724790 | 0.088472772 |
+| fresh_cordic8 | 489 / 489 | 100.00% | 0.017270252 | 0.022274371 | 0.065074686 |
+| Pooled | 610 / 610 | 100.00% | 0.022624017 | 0.031492578 | 0.088472772 |
+
+This means every prediction is within the tolerance, not exact equality.
+There were zero missing predictions, duplicate reference endpoints or eligible
+endpoints without a reference result. No constant outputs needed exclusion.
+Both designs had zero reported max-capacitance/max-slew violations.
+
+All reference slack was positive: divider 0.9155–1.442 ns, CORDIC 0.6899–1.446 ns.
+Violation detection/recall therefore remains unevaluated. The result meets a
+90% tolerance target on this particular sample only; it does not establish that
+target across arbitrary unseen circuits. Neither circuit may subsequently be
+tuned against and reused as untouched confirmation.
+
+The frozen-prediction milestone was committed and pushed as `8105db0` before
+OpenSTA scoring. The prediction seal SHA-256 is
+`61dbc29643ec007c5102db654fad2f0e808e02c7bf6cce8ac697ecee8e2db1c5`.
+The scorer recorded label exposure before running OpenSTA, verified all frozen
+hashes afterward, and confirmed the existing protected results and local GNN
+files were unchanged. The shared progress/daily-log files retain their original
+uncommitted GNN edits and were not included in these commits.
+
+An independent standard-library calculation from raw OpenSTA JSON reproduces
+610/610 and the reported error metrics. A second netlist parser (Yosys) exactly
+matches all data edges and endpoint identities: divider 596 cells / 1,279 data
+edges; CORDIC 3,134 cells / 6,620 data edges. These checks do not refit or change
+the predictions.
+
+Result files under `results/independent_validation_v1/`:
+
+- `summary.json`, `scored_predictions.csv`, `worst_errors.csv`.
+- `independent_audit.json`, `prediction_seal.json`, `labels_opened.json`.
+- Each circuit's `coverage.json`, `reference_checks.json`, `electrical.rpt`,
+  frozen predictions/features and physical inputs.
+
+Recheck the new results without training:
+
+```bash
+venv/bin/python scripts/independent_validation/verify_results.py
+```
+
+The next broader validation should use an independently sourced, confirmed
+untouched external design with prespecified constraints, preferably including
+actual timing violations. It must retain this frozen model or explicitly mark
+any later model revision as a new experiment requiring fresh test circuits.

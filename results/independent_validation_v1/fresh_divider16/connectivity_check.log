@@ -1,0 +1,25 @@
+
+-- Executing script file `/home/rahul/fyp/results/independent_validation_v1/fresh_divider16/connectivity_check.ys' --
+
+1. Executing Liberty frontend: /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+Imported 134 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /home/rahul/fyp/results/independent_validation_v1/fresh_divider16/post_repair.v
+Parsing Verilog input from `/home/rahul/fyp/results/independent_validation_v1/fresh_divider16/post_repair.v' to AST representation.
+Generating RTLIL representation for module `\fresh_divider16'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \fresh_divider16
+
+3.2. Analyzing design hierarchy..
+Top module:  \fresh_divider16
+Removed 0 unused modules.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module fresh_divider16...
+Found and reported 0 problems.
+
+5. Executing JSON backend.

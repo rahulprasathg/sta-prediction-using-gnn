@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "per_design": {
+    "fresh_divider16": {
+      "endpoints": 121,
+      "correct": 121,
+      "yosys_cells": 596,
+      "independent_yosys_data_edges": 1279,
+      "connectivity": "exact",
+      "min_reference_slack_ns": 0.9155,
+      "max_reference_slack_ns": 1.442
+    },
+    "fresh_cordic8": {
+      "endpoints": 489,
+      "correct": 489,
+      "yosys_cells": 3134,
+      "independent_yosys_data_edges": 6620,
+      "connectivity": "exact",
+      "min_reference_slack_ns": 0.6899,
+      "max_reference_slack_ns": 1.446
+    }
+  },
+  "pooled_correct": 610,
+  "pooled_endpoints": 610,
+  "rmse_ns": 0.031492577709171826,
+  "prediction_seal_sha256": "61dbc29643ec007c5102db654fad2f0e808e02c7bf6cce8ac697ecee8e2db1c5",
+  "scope": "Independent standard-library rescore from raw OpenSTA JSON; independent Yosys connectivity; no refitting or prediction changes"
+}

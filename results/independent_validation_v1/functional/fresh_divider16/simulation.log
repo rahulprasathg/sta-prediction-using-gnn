@@ -1,0 +1,2 @@
+PASS divider: 256 directed/random transactions including zero divisor
+/home/rahul/fyp/results/independent_validation_v1/functional/fresh_divider16/tb.v:276: $finish called at 45946 (1s)

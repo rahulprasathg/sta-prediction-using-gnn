@@ -1,0 +1,1303 @@
+
+-- Executing script file `/home/rahul/fyp/results/independent_validation_v1/fresh_cordic8/synth.ys' --
+
+1. Executing Verilog-2005 frontend: /home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v
+Parsing Verilog input from `/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v' to AST representation.
+Generating RTLIL representation for module `\fresh_cordic8'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \fresh_cordic8
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \fresh_cordic8
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 9 switch rules as full_case in process $proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1 in module fresh_cordic8.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 36 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~9 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+     1/36: $0\v8[0:0]
+     2/36: $0\z8[15:0]
+     3/36: $0\y8[15:0]
+     4/36: $0\x8[15:0]
+     5/36: $0\v7[0:0]
+     6/36: $0\z7[15:0]
+     7/36: $0\y7[15:0]
+     8/36: $0\x7[15:0]
+     9/36: $0\v6[0:0]
+    10/36: $0\z6[15:0]
+    11/36: $0\y6[15:0]
+    12/36: $0\x6[15:0]
+    13/36: $0\v5[0:0]
+    14/36: $0\z5[15:0]
+    15/36: $0\y5[15:0]
+    16/36: $0\x5[15:0]
+    17/36: $0\v4[0:0]
+    18/36: $0\z4[15:0]
+    19/36: $0\y4[15:0]
+    20/36: $0\x4[15:0]
+    21/36: $0\v3[0:0]
+    22/36: $0\z3[15:0]
+    23/36: $0\y3[15:0]
+    24/36: $0\x3[15:0]
+    25/36: $0\v2[0:0]
+    26/36: $0\z2[15:0]
+    27/36: $0\y2[15:0]
+    28/36: $0\x2[15:0]
+    29/36: $0\v1[0:0]
+    30/36: $0\z1[15:0]
+    31/36: $0\y1[15:0]
+    32/36: $0\x1[15:0]
+    33/36: $0\v0[0:0]
+    34/36: $0\z0[15:0]
+    35/36: $0\y0[15:0]
+    36/36: $0\x0[15:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\fresh_cordic8.\x0' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$262' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y0' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$263' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z0' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$264' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v0' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$265' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x1' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$266' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y1' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$267' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z1' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$268' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v1' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$269' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x2' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$270' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y2' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$271' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z2' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$272' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v2' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$273' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x3' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$274' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y3' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$275' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z3' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$276' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v3' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$277' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x4' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$278' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y4' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$279' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z4' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$280' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v4' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$281' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x5' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$282' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y5' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$283' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z5' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$284' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v5' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$285' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x6' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$286' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y6' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$287' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z6' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$288' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v6' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$289' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x7' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$290' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y7' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$291' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z7' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$292' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v7' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$293' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\x8' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$294' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\y8' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$295' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\z8' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$296' with positive edge clock.
+Creating register for signal `\fresh_cordic8.\v8' using process `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+  created $dff cell `$procdff$297' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 9 empty switches in `\fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+Removing empty process `fresh_cordic8.$proc$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:14$1'.
+Cleaned up 9 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~32 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 0 unused cells and 128 unused wires.
+<suppressed ~1 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module fresh_cordic8...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.7.16. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing FSM pass (extract and optimize FSM).
+
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$297 ($dff) from module fresh_cordic8 (D = \v7, Q = \v8, rval = 1'0).
+Adding SRST signal on $procdff$296 ($dff) from module fresh_cordic8 (D = $procmux$86_Y, Q = \z8, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$295 ($dff) from module fresh_cordic8 (D = $procmux$92_Y, Q = \y8, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$294 ($dff) from module fresh_cordic8 (D = $procmux$98_Y, Q = \x8, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$293 ($dff) from module fresh_cordic8 (D = \v6, Q = \v7, rval = 1'0).
+Adding SRST signal on $procdff$292 ($dff) from module fresh_cordic8 (D = $procmux$107_Y, Q = \z7, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$291 ($dff) from module fresh_cordic8 (D = $procmux$113_Y, Q = \y7, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$290 ($dff) from module fresh_cordic8 (D = $procmux$119_Y, Q = \x7, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$289 ($dff) from module fresh_cordic8 (D = \v5, Q = \v6, rval = 1'0).
+Adding SRST signal on $procdff$288 ($dff) from module fresh_cordic8 (D = $procmux$128_Y, Q = \z6, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$287 ($dff) from module fresh_cordic8 (D = $procmux$134_Y, Q = \y6, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$286 ($dff) from module fresh_cordic8 (D = $procmux$140_Y, Q = \x6, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$285 ($dff) from module fresh_cordic8 (D = \v4, Q = \v5, rval = 1'0).
+Adding SRST signal on $procdff$284 ($dff) from module fresh_cordic8 (D = $procmux$149_Y, Q = \z5, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$283 ($dff) from module fresh_cordic8 (D = $procmux$155_Y, Q = \y5, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$282 ($dff) from module fresh_cordic8 (D = $procmux$161_Y, Q = \x5, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$281 ($dff) from module fresh_cordic8 (D = \v3, Q = \v4, rval = 1'0).
+Adding SRST signal on $procdff$280 ($dff) from module fresh_cordic8 (D = $procmux$170_Y, Q = \z4, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$279 ($dff) from module fresh_cordic8 (D = $procmux$176_Y, Q = \y4, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$278 ($dff) from module fresh_cordic8 (D = $procmux$182_Y, Q = \x4, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$277 ($dff) from module fresh_cordic8 (D = \v2, Q = \v3, rval = 1'0).
+Adding SRST signal on $procdff$276 ($dff) from module fresh_cordic8 (D = $procmux$191_Y, Q = \z3, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$275 ($dff) from module fresh_cordic8 (D = $procmux$197_Y, Q = \y3, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$274 ($dff) from module fresh_cordic8 (D = $procmux$203_Y, Q = \x3, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$273 ($dff) from module fresh_cordic8 (D = \v1, Q = \v2, rval = 1'0).
+Adding SRST signal on $procdff$272 ($dff) from module fresh_cordic8 (D = $procmux$212_Y, Q = \z2, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$271 ($dff) from module fresh_cordic8 (D = $procmux$218_Y, Q = \y2, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$270 ($dff) from module fresh_cordic8 (D = $procmux$224_Y, Q = \x2, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$269 ($dff) from module fresh_cordic8 (D = \v0, Q = \v1, rval = 1'0).
+Adding SRST signal on $procdff$268 ($dff) from module fresh_cordic8 (D = $procmux$233_Y, Q = \z1, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$267 ($dff) from module fresh_cordic8 (D = $procmux$239_Y, Q = \y1, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$266 ($dff) from module fresh_cordic8 (D = $procmux$245_Y, Q = \x1, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$265 ($dff) from module fresh_cordic8 (D = \valid_in, Q = \v0, rval = 1'0).
+Adding SRST signal on $procdff$264 ($dff) from module fresh_cordic8 (D = \angle_in, Q = \z0, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$263 ($dff) from module fresh_cordic8 (D = \y_in, Q = \y0, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$262 ($dff) from module fresh_cordic8 (D = \x_in, Q = \x0, rval = 16'0000000000000000).
+
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 36 unused cells and 36 unused wires.
+<suppressed ~37 debug messages>
+
+2.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+2.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.9.16. Finished OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6 ($add).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11 ($sub).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$13 ($add).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$15 ($sub).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16 ($add).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$18 ($sub).
+Removed top 1 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$20 ($add).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21 ($sub).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$23 ($add).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$25 ($sub).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26 ($add).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$28 ($sub).
+Removed top 2 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$30 ($add).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31 ($sub).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$33 ($add).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$35 ($sub).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$36 ($add).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$38 ($sub).
+Removed top 3 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$40 ($add).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$41 ($sub).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$43 ($add).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$45 ($sub).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$46 ($add).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$48 ($sub).
+Removed top 4 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$50 ($add).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$51 ($sub).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$53 ($add).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$55 ($sub).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56 ($add).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$58 ($sub).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$60 ($add).
+Removed top 5 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61 ($sub).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$63 ($add).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$65 ($sub).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66 ($add).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$68 ($sub).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$70 ($add).
+Removed top 6 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71 ($sub).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$73 ($add).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$75 ($sub).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76 ($add).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$78 ($sub).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$80 ($add).
+Removed top 7 bits (of 16) from port B of cell fresh_cordic8.$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81 ($sub).
+
+2.11. Executing PEEPOPT pass (run peephole optimizers).
+
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module fresh_cordic8:
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$3 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$13 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$20 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$23 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$30 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$33 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$36 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$40 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$43 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$46 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$50 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$53 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$60 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$63 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$70 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$73 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76 ($add).
+  creating $macc model for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$80 ($add).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$5 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$8 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$15 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$18 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$25 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$28 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$35 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$38 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$41 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$45 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$48 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$51 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$55 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$58 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$65 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$68 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$75 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$78 ($sub).
+  creating $macc model for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81 ($sub).
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$78.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$75.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$68.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$65.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$58.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$55.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$51.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$48.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$45.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$41.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$38.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$35.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$28.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$25.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$18.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$15.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$8.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11.
+  creating $alu model for $macc $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$5.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$80.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$73.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$70.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$63.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$60.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$53.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$50.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$46.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$43.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$40.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$36.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$33.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$30.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$23.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$20.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$13.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6.
+  creating $alu model for $macc $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$3.
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6: $auto$alumacc.cc:485:replace_alu$334
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$13: $auto$alumacc.cc:485:replace_alu$337
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16: $auto$alumacc.cc:485:replace_alu$340
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$20: $auto$alumacc.cc:485:replace_alu$343
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$23: $auto$alumacc.cc:485:replace_alu$346
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26: $auto$alumacc.cc:485:replace_alu$349
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$30: $auto$alumacc.cc:485:replace_alu$352
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$33: $auto$alumacc.cc:485:replace_alu$355
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$36: $auto$alumacc.cc:485:replace_alu$358
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$40: $auto$alumacc.cc:485:replace_alu$361
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$43: $auto$alumacc.cc:485:replace_alu$364
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$46: $auto$alumacc.cc:485:replace_alu$367
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$50: $auto$alumacc.cc:485:replace_alu$370
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$53: $auto$alumacc.cc:485:replace_alu$373
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56: $auto$alumacc.cc:485:replace_alu$376
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$60: $auto$alumacc.cc:485:replace_alu$379
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$63: $auto$alumacc.cc:485:replace_alu$382
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66: $auto$alumacc.cc:485:replace_alu$385
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$70: $auto$alumacc.cc:485:replace_alu$388
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$73: $auto$alumacc.cc:485:replace_alu$391
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76: $auto$alumacc.cc:485:replace_alu$394
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$80: $auto$alumacc.cc:485:replace_alu$397
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$5: $auto$alumacc.cc:485:replace_alu$400
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11: $auto$alumacc.cc:485:replace_alu$403
+  creating $alu cell for $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$3: $auto$alumacc.cc:485:replace_alu$406
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$8: $auto$alumacc.cc:485:replace_alu$409
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$15: $auto$alumacc.cc:485:replace_alu$412
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$18: $auto$alumacc.cc:485:replace_alu$415
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21: $auto$alumacc.cc:485:replace_alu$418
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$25: $auto$alumacc.cc:485:replace_alu$421
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$28: $auto$alumacc.cc:485:replace_alu$424
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31: $auto$alumacc.cc:485:replace_alu$427
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:47$35: $auto$alumacc.cc:485:replace_alu$430
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$38: $auto$alumacc.cc:485:replace_alu$433
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:49$41: $auto$alumacc.cc:485:replace_alu$436
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:53$45: $auto$alumacc.cc:485:replace_alu$439
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$48: $auto$alumacc.cc:485:replace_alu$442
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:55$51: $auto$alumacc.cc:485:replace_alu$445
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$55: $auto$alumacc.cc:485:replace_alu$448
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$58: $auto$alumacc.cc:485:replace_alu$451
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61: $auto$alumacc.cc:485:replace_alu$454
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$65: $auto$alumacc.cc:485:replace_alu$457
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$68: $auto$alumacc.cc:485:replace_alu$460
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71: $auto$alumacc.cc:485:replace_alu$463
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$75: $auto$alumacc.cc:485:replace_alu$466
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$78: $auto$alumacc.cc:485:replace_alu$469
+  creating $alu cell for $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81: $auto$alumacc.cc:485:replace_alu$472
+  created 47 $alu and 0 $macc cells.
+
+2.14. Executing SHARE pass (SAT-based resource sharing).
+
+2.15. Executing OPT pass (performing simple optimizations).
+
+2.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.15.9. Finished OPT passes. (There is nothing left to do.)
+
+2.16. Executing MEMORY pass.
+
+2.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~12 debug messages>
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 29 unused cells and 29 unused wires.
+<suppressed ~30 debug messages>
+
+2.18.5. Finished fast OPT passes.
+
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+    Consolidated identical input bits for $mux cell $procmux$107:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71_Y [15:8] \z6 [7:0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66_Y [15:8] \z6 [7:0] }, Y=$procmux$107_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:67$71_Y [15:8], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:65$66_Y [15:8], Y=$procmux$107_Y [15:8]
+      New connections: $procmux$107_Y [7:0] = \z6 [7:0]
+    Consolidated identical input bits for $mux cell $procmux$128:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61_Y [15:9] \z5 [8:0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56_Y [15:9] \z5 [8:0] }, Y=$procmux$128_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:61$61_Y [15:9], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:59$56_Y [15:9], Y=$procmux$128_Y [15:9]
+      New connections: $procmux$128_Y [8:0] = \z5 [8:0]
+    Consolidated identical input bits for $mux cell $procmux$191:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31_Y [15:1] \z2 [0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26_Y [15:1] \z2 [0] }, Y=$procmux$191_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:43$31_Y [15:1], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:41$26_Y [15:1], Y=$procmux$191_Y [15:1]
+      New connections: $procmux$191_Y [0] = \z2 [0]
+    Consolidated identical input bits for $mux cell $procmux$212:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21_Y [15:2] \z1 [1:0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16_Y [15:2] \z1 [1:0] }, Y=$procmux$212_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:37$21_Y [15:2], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:35$16_Y [15:2], Y=$procmux$212_Y [15:2]
+      New connections: $procmux$212_Y [1:0] = \z1 [1:0]
+    Consolidated identical input bits for $mux cell $procmux$233:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11_Y [15:2] \z0 [1:0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6_Y [15:2] \z0 [1:0] }, Y=$procmux$233_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:31$11_Y [15:2], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:29$6_Y [15:2], Y=$procmux$233_Y [15:2]
+      New connections: $procmux$233_Y [1:0] = \z0 [1:0]
+    Consolidated identical input bits for $mux cell $procmux$86:
+      Old ports: A={ $sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81_Y [15:7] \z7 [6:0] }, B={ $add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76_Y [15:7] \z7 [6:0] }, Y=$procmux$86_Y
+      New ports: A=$sub$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:73$81_Y [15:7], B=$add$/home/rahul/fyp/validation/independent_v1/fresh_cordic8/rtl.v:71$76_Y [15:7], Y=$procmux$86_Y [15:7]
+      New connections: $procmux$86_Y [6:0] = \z7 [6:0]
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 6 changes.
+
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.20.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $procmux$107 in front of them:
+        $auto$alumacc.cc:485:replace_alu$385
+        $auto$alumacc.cc:485:replace_alu$463
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$113 in front of them:
+        $auto$alumacc.cc:485:replace_alu$457
+        $auto$alumacc.cc:485:replace_alu$388
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$119 in front of them:
+        $auto$alumacc.cc:485:replace_alu$382
+        $auto$alumacc.cc:485:replace_alu$460
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$128 in front of them:
+        $auto$alumacc.cc:485:replace_alu$376
+        $auto$alumacc.cc:485:replace_alu$454
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$134 in front of them:
+        $auto$alumacc.cc:485:replace_alu$448
+        $auto$alumacc.cc:485:replace_alu$379
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$140 in front of them:
+        $auto$alumacc.cc:485:replace_alu$373
+        $auto$alumacc.cc:485:replace_alu$451
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$149 in front of them:
+        $auto$alumacc.cc:485:replace_alu$367
+        $auto$alumacc.cc:485:replace_alu$445
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$155 in front of them:
+        $auto$alumacc.cc:485:replace_alu$439
+        $auto$alumacc.cc:485:replace_alu$370
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$161 in front of them:
+        $auto$alumacc.cc:485:replace_alu$364
+        $auto$alumacc.cc:485:replace_alu$442
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$170 in front of them:
+        $auto$alumacc.cc:485:replace_alu$358
+        $auto$alumacc.cc:485:replace_alu$436
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$176 in front of them:
+        $auto$alumacc.cc:485:replace_alu$430
+        $auto$alumacc.cc:485:replace_alu$361
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$182 in front of them:
+        $auto$alumacc.cc:485:replace_alu$355
+        $auto$alumacc.cc:485:replace_alu$433
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$191 in front of them:
+        $auto$alumacc.cc:485:replace_alu$349
+        $auto$alumacc.cc:485:replace_alu$427
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$197 in front of them:
+        $auto$alumacc.cc:485:replace_alu$421
+        $auto$alumacc.cc:485:replace_alu$352
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$203 in front of them:
+        $auto$alumacc.cc:485:replace_alu$346
+        $auto$alumacc.cc:485:replace_alu$424
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$212 in front of them:
+        $auto$alumacc.cc:485:replace_alu$340
+        $auto$alumacc.cc:485:replace_alu$418
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$218 in front of them:
+        $auto$alumacc.cc:485:replace_alu$412
+        $auto$alumacc.cc:485:replace_alu$343
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$224 in front of them:
+        $auto$alumacc.cc:485:replace_alu$337
+        $auto$alumacc.cc:485:replace_alu$415
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$233 in front of them:
+        $auto$alumacc.cc:485:replace_alu$334
+        $auto$alumacc.cc:485:replace_alu$403
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$86 in front of them:
+        $auto$alumacc.cc:485:replace_alu$394
+        $auto$alumacc.cc:485:replace_alu$472
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$92 in front of them:
+        $auto$alumacc.cc:485:replace_alu$466
+        $auto$alumacc.cc:485:replace_alu$397
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$98 in front of them:
+        $auto$alumacc.cc:485:replace_alu$391
+        $auto$alumacc.cc:485:replace_alu$469
+
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 0 unused cells and 132 unused wires.
+<suppressed ~1 debug messages>
+
+2.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~30 debug messages>
+
+2.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+2.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$536:
+      Old ports: A=8'11111111, B=8'00000001, Y=$auto$rtlil.cc:2498:Mux$537
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:2498:Mux$537 [1]
+      New connections: { $auto$rtlil.cc:2498:Mux$537 [7:2] $auto$rtlil.cc:2498:Mux$537 [0] } = { $auto$rtlil.cc:2498:Mux$537 [1] $auto$rtlil.cc:2498:Mux$537 [1] $auto$rtlil.cc:2498:Mux$537 [1] $auto$rtlil.cc:2498:Mux$537 [1] $auto$rtlil.cc:2498:Mux$537 [1] $auto$rtlil.cc:2498:Mux$537 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$557:
+      Old ports: A=7'1111111, B=7'0000001, Y=$auto$rtlil.cc:2498:Mux$558
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:2498:Mux$558 [1]
+      New connections: { $auto$rtlil.cc:2498:Mux$558 [6:2] $auto$rtlil.cc:2498:Mux$558 [0] } = { $auto$rtlil.cc:2498:Mux$558 [1] $auto$rtlil.cc:2498:Mux$558 [1] $auto$rtlil.cc:2498:Mux$558 [1] $auto$rtlil.cc:2498:Mux$558 [1] $auto$rtlil.cc:2498:Mux$558 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$578:
+      Old ports: A=16'1111110000000001, B=16'0000001111111111, Y=$auto$rtlil.cc:2498:Mux$579
+      New ports: A=2'10, B=2'01, Y={ $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [1] }
+      New connections: { $auto$rtlil.cc:2498:Mux$579 [15:11] $auto$rtlil.cc:2498:Mux$579 [9:2] $auto$rtlil.cc:2498:Mux$579 [0] } = { $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [10] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] $auto$rtlil.cc:2498:Mux$579 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$599:
+      Old ports: A=16'1111100000001011, B=16'0000011111110101, Y=$auto$rtlil.cc:2498:Mux$600
+      New ports: A=2'01, B=2'10, Y=$auto$rtlil.cc:2498:Mux$600 [2:1]
+      New connections: { $auto$rtlil.cc:2498:Mux$600 [15:3] $auto$rtlil.cc:2498:Mux$600 [0] } = { $auto$rtlil.cc:2498:Mux$600 [1] $auto$rtlil.cc:2498:Mux$600 [1] $auto$rtlil.cc:2498:Mux$600 [1] $auto$rtlil.cc:2498:Mux$600 [1] $auto$rtlil.cc:2498:Mux$600 [1] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2] $auto$rtlil.cc:2498:Mux$600 [2:1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$620:
+      Old ports: A=15'111100000101001, B=15'000011111010111, Y=$auto$rtlil.cc:2498:Mux$621
+      New ports: A=2'10, B=2'01, Y={ $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [1] }
+      New connections: { $auto$rtlil.cc:2498:Mux$621 [14:4] $auto$rtlil.cc:2498:Mux$621 [2] $auto$rtlil.cc:2498:Mux$621 [0] } = { $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [3] $auto$rtlil.cc:2498:Mux$621 [1] $auto$rtlil.cc:2498:Mux$621 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$641:
+      Old ports: A=14'11100010010101, B=14'00011101101011, Y=$auto$rtlil.cc:2498:Mux$642
+      New ports: A=2'10, B=2'01, Y=$auto$rtlil.cc:2498:Mux$642 [2:1]
+      New connections: { $auto$rtlil.cc:2498:Mux$642 [13:3] $auto$rtlil.cc:2498:Mux$642 [0] } = { $auto$rtlil.cc:2498:Mux$642 [2] $auto$rtlil.cc:2498:Mux$642 [2] $auto$rtlil.cc:2498:Mux$642 [2:1] $auto$rtlil.cc:2498:Mux$642 [1] $auto$rtlil.cc:2498:Mux$642 [1] $auto$rtlil.cc:2498:Mux$642 [2:1] $auto$rtlil.cc:2498:Mux$642 [1] $auto$rtlil.cc:2498:Mux$642 [2:1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$662:
+      Old ports: A=14'11001101101111, B=14'00110010010001, Y=$auto$rtlil.cc:2498:Mux$663
+      New ports: A=2'01, B=2'10, Y={ $auto$rtlil.cc:2498:Mux$663 [4] $auto$rtlil.cc:2498:Mux$663 [1] }
+      New connections: { $auto$rtlil.cc:2498:Mux$663 [13:5] $auto$rtlil.cc:2498:Mux$663 [3:2] $auto$rtlil.cc:2498:Mux$663 [0] } = { $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [4] $auto$rtlil.cc:2498:Mux$663 [4] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [4] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [1] $auto$rtlil.cc:2498:Mux$663 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$669:
+      Old ports: A=9'111111111, B=9'000000001, Y=$auto$rtlil.cc:2498:Mux$670
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:2498:Mux$670 [1]
+      New connections: { $auto$rtlil.cc:2498:Mux$670 [8:2] $auto$rtlil.cc:2498:Mux$670 [0] } = { $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] $auto$rtlil.cc:2498:Mux$670 [1] 1'1 }
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 8 changes.
+
+2.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.20.14. Executing OPT_SHARE pass.
+
+2.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~1 debug messages>
+
+2.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~3 debug messages>
+
+2.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fresh_cordic8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~21 debug messages>
+
+2.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fresh_cordic8.
+Performed a total of 0 changes.
+
+2.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+Removed a total of 0 cells.
+
+2.20.22. Executing OPT_SHARE pass.
+
+2.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+
+2.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+
+2.20.26. Finished OPT passes. (There is nothing left to do.)
+
+2.21. Executing TECHMAP pass (map to technology primitives).
+
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+2.21.2. Continuing TECHMAP pass.
+Using template $paramod$0d7ff93aea395ec407d544a178a4b13ea860d212\_90_alu for cells of type $alu.
+Using template $paramod$d4c0c20b0ee59f495e14575c4397dc0a6dd9e8e6\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $sdff.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=16:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=16:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=16:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$f9c19ff4cb4a16225c995ba7d19f84b51b027f23\_90_alu for cells of type $alu.
+Using template $paramod$a175dfcf43370c480ccf353610350b0f2e691058\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$08c2d337fba0d8fba53e35b89be96dd105931d9e\_90_alu for cells of type $alu.
+Using template $paramod$a7ecfa730f7b429cdd2d19291637694b0937162d\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000001110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod$02488ff6fa51b28bbfa470bdd9b0e548b3357746\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000001111 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~3726 debug messages>
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~1773 debug messages>
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+<suppressed ~597 debug messages>
+Removed a total of 199 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 397 unused cells and 1815 unused wires.
+<suppressed ~398 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing ABC pass (technology mapping using ABC).
+
+2.23.1. Extracting gate netlist of module `\fresh_cordic8' to `<abc-temp-dir>/input.blif'..
+Extracted 3326 gates and 3681 wires to a netlist network with 355 inputs and 355 outputs.
+
+2.23.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: Entered genlib library with 13 gates from file "<abc-temp-dir>/stdcells.genlib".
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+2.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       50
+ABC RESULTS:               NOT cells:      180
+ABC RESULTS:              XNOR cells:      127
+ABC RESULTS:               MUX cells:      226
+ABC RESULTS:              NAND cells:      101
+ABC RESULTS:               XOR cells:      700
+ABC RESULTS:             ORNOT cells:      104
+ABC RESULTS:                OR cells:      432
+ABC RESULTS:               NOR cells:      353
+ABC RESULTS:            ANDNOT cells:      776
+ABC RESULTS:        internal signals:     2971
+ABC RESULTS:           input signals:      355
+ABC RESULTS:          output signals:      355
+Removing temp directory.
+
+2.24. Executing OPT pass (performing simple optimizations).
+
+2.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fresh_cordic8.
+<suppressed ~16 debug messages>
+
+2.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fresh_cordic8'.
+<suppressed ~117 debug messages>
+Removed a total of 39 cells.
+
+2.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fresh_cordic8..
+Removed 1 unused cells and 1826 unused wires.
+<suppressed ~2 debug messages>
+
+2.24.5. Finished fast OPT passes.
+
+2.25. Executing HIERARCHY pass (managing design hierarchy).
+
+2.25.1. Analyzing design hierarchy..
+Top module:  \fresh_cordic8
+
+2.25.2. Analyzing design hierarchy..
+Top module:  \fresh_cordic8
+Removed 0 unused modules.
+
+2.26. Printing statistics.
+
+=== fresh_cordic8 ===
+
+   Number of wires:               2770
+   Number of wire bits:           3762
+   Number of public wires:          46
+   Number of public wire bits:     541
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3450
+     $_ANDNOT_                     774
+     $_AND_                         50
+     $_MUX_                        209
+     $_NAND_                       101
+     $_NOR_                        353
+     $_NOT_                        179
+     $_ORNOT_                      104
+     $_OR_                         416
+     $_SDFF_PP0_                   440
+     $_XNOR_                       127
+     $_XOR_                        697
+
+2.27. Executing CHECK pass (checking for obvious problems).
+Checking module fresh_cordic8...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\fresh_cordic8':
+  mapped 440 $_DFF_P_ cells to \DFF_X1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\fresh_cordic8' to `<abc-temp-dir>/input.blif'..
+Extracted 3450 gates and 4064 wires to a netlist network with 613 inputs and 440 outputs.
+
+4.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 9 dont_use).  Time =     0.11 sec
+ABC: Memory =   11.38 MB. Time =     0.11 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:         OAI221_X1 cells:        2
+ABC RESULTS:         OAI211_X1 cells:       25
+ABC RESULTS:            OR3_X1 cells:       30
+ABC RESULTS:          AOI22_X1 cells:       20
+ABC RESULTS:           NOR4_X1 cells:       19
+ABC RESULTS:          OAI22_X1 cells:       23
+ABC RESULTS:            OR2_X1 cells:       64
+ABC RESULTS:           AND3_X1 cells:       37
+ABC RESULTS:         AOI221_X1 cells:        7
+ABC RESULTS:           NOR3_X1 cells:       55
+ABC RESULTS:          NAND3_X1 cells:       14
+ABC RESULTS:           MUX2_X1 cells:       98
+ABC RESULTS:            INV_X1 cells:      217
+ABC RESULTS:          NAND2_X1 cells:      248
+ABC RESULTS:          AOI21_X1 cells:      330
+ABC RESULTS:           XOR2_X1 cells:      216
+ABC RESULTS:          XNOR2_X1 cells:      376
+ABC RESULTS:           NOR2_X1 cells:      371
+ABC RESULTS:          OAI21_X1 cells:      286
+ABC RESULTS:         AOI211_X1 cells:       11
+ABC RESULTS:           AND2_X1 cells:      184
+ABC RESULTS:        internal signals:     3011
+ABC RESULTS:           input signals:      613
+ABC RESULTS:          output signals:      440
+Removing temp directory.
+Removed 0 unused cells and 3949 unused wires.
+
+5. Executing Verilog backend.
+
+5.1. Executing BMUXMAP pass.
+
+5.2. Executing DEMUXMAP pass.
+Dumping module `\fresh_cordic8'.
+
+6. Executing JSON backend.
+
+7. Printing statistics.
+
+=== fresh_cordic8 ===
+
+   Number of wires:               3119
+   Number of wire bits:           3705
+   Number of public wires:          46
+   Number of public wire bits:     541
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3073
+     AND2_X1                       184
+     AND3_X1                        37
+     AOI211_X1                      11
+     AOI21_X1                      330
+     AOI221_X1                       7
+     AOI22_X1                       20
+     DFF_X1                        440
+     INV_X1                        217
+     MUX2_X1                        98
+     NAND2_X1                      248
+     NAND3_X1                       14
+     NOR2_X1                       371
+     NOR3_X1                        55
+     NOR4_X1                        19
+     OAI211_X1                      25
+     OAI21_X1                      286
+     OAI221_X1                       2
+     OAI22_X1                       23
+     OR2_X1                         64
+     OR3_X1                         30
+     XNOR2_X1                      376
+     XOR2_X1                       216
+

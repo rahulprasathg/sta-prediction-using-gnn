@@ -42,3 +42,10 @@ __pycache__/
 /results/electrical_repair/benchmark_v1/dynamic_node/post_repair.odb
 /results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef
 /results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb
+
+# Local validation tools and private preservation audit
+/validation_tools/
+/results/independent_validation_v1/preserved_hashes.json
+/results/independent_validation_v1/functional/*/test.vvp
+/results/independent_validation_v1/*/mapped.json
+/results/independent_validation_v1/*/connectivity_yosys.json
