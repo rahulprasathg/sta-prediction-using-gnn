@@ -73,3 +73,8 @@ No training is active. For any future launch, do not run a second copy while a j
 
 
 New overall-best inference uses scripts/infer_head_dropout.py with results/gnn_head_dropout_gpu_v1 model directories; previous LeakyReLU models use scripts/infer_leaky_gpu.py. Reproduce reports with scripts/verify_head_dropout.py followed by scripts/summarize_head_dropout_focus.py. Next: publish this completed evaluation, then target-excluded training-only diagnosis before one further change.
+
+
+## Next prepared experiment: head LayerNorm
+
+The head-dropout complete evaluation is published and remote-verified in 7b9c69d2dda5fc22f355449eb367d4745c260575. Next candidate is prepared and frozen, not launched: add per-endpoint LayerNorm after the head Linear, retaining dropout and all other settings. Target-excluded training-only activation diagnosis supports this test; no dynamic_node labels enter diagnosis or its training folds. New validation, stochastic resume, portable replay and matched CPU/GPU benchmark pass. GPU is 5.83499× faster for this model. Source/configuration: scripts/train_gnn_head_norm_gpu.py, configs/gnn_head_norm_gpu_v1.json, docs/GNN_HEAD_NORM_EXPERIMENT.md. Planned output results/gnn_head_norm_gpu_v1, all39 runs/200 epochs.

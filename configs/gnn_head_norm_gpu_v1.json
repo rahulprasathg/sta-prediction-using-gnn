@@ -1,0 +1,60 @@
+{
+  "name": "gnn_head_norm_gpu_v1",
+  "status": "frozen before full evaluation",
+  "change": "Add LayerNorm(hidden_dim=64,eps=1e-5,elementwise_affine=True) after the first head Linear, retaining 10% dropout and all other settings",
+  "focus": "dynamic_node generalization; report every design and all seeds",
+  "primary_focus_metric": "dynamic_node mean within ±0.1 ns across seeds 42,43,44",
+  "reference_dynamic_node_accuracy_percent": {
+    "best_cpu_leaky": 6.2854198866563635,
+    "head_dropout": 5.57702215352911
+  },
+  "designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "threads": 4,
+  "device": "cuda",
+  "precision": "float32",
+  "amp": false,
+  "tf32": false,
+  "deterministic_algorithms": false,
+  "optimizer": "Adam with unchanged defaults; lr 0.001 through epoch100, absolute-epoch cosine to0.0001 at200",
+  "preprocessing": "Original fold-specific training-only fit on 12 designs; targets centered/scaled using training endpoints only",
+  "checkpoint_selection": "Fixed epoch200; no held-out early stopping/calibration",
+  "initialization": "Shared GraphSAGE/Linear parameters are exactly seed-equivalent to head dropout; added LayerNorm weights=1, biases=0",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "dataset_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+  "diagnosis": "outputs/dynamic_head_scale_diagnostic/report.json; dynamic_node excluded from training/validation, 31.9745% internal-validation endpoint norms exceed train95th percentile",
+  "budget": "13 whole-design holdouts × 3 seeds × 200 epochs =39 runs",
+  "output": "results/gnn_head_norm_gpu_v1",
+  "comparisons": [
+    "Best overall GPU head dropout59.280707%",
+    "CPU LeakyReLU dynamic_node reference6.285420%"
+  ],
+  "source_hashes": {
+    "gnn_head_norm_model.py": "5991132dab2c21488296db59e9f199250c61e292b5bbeee3cb00e247d7432ad9",
+    "train_gnn_head_norm_gpu.py": "a0fe4b73ca0f23574baf71471cdcc0835badd9633a8c667dc56c1cb68208f653",
+    "verify_head_norm.py": "785ceb90923f88a7d3c1972dc7dc83174a7e59d703d14a8e062e7a6c3c16f5d6",
+    "infer_head_norm.py": "57913c87213b334e035eca9d7ca4da585bb1414a17b930dfa9eb2a725b5e4f1d",
+    "validate_head_norm.py": "0f56c1e725aada1c9822fd9774a9eaae667812f31c3a0e839f75199ce426c706",
+    "diagnose_head_scale.py": "aa13ea84f211a5e78bd67e8d6ce81ec0b8a0f2867c06f4b022d8ef030afb51a5"
+  },
+  "scope": "Exploratory reused designs. Do not infer unseen-design generalization; reserve genuinely unseen designs for final confirmation."
+}

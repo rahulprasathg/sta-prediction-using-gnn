@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "status": "Dropout complete/independently verified; overall best59.280707%, dynamic_node goal unmet5.577022% versusCPU6.285420%; no next candidate prepared",
+  "status": "Head-dropout completed/published; head-LayerNorm candidate prepared/frozen and not launched; dynamic_node remains goal",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "eb036bd0311a1a763aa744dcda8cdaca260fb81ced5a89a1cb291badf3d454a2",
-      "bytes": 2831
+      "sha256": "fcf4b72e9c7493949182d5b874a5dbde82dec5b56ba008fc7fa6e47560ee0b03",
+      "bytes": 2919
     },
     {
       "path": "requirements-cpu-observed.txt",
@@ -56,8 +56,8 @@
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "4b4cfb71e96a93382ef9c609a2d74e90afa1d9a5d811e25095d565698cebae4d",
-      "bytes": 9458
+      "sha256": "5fb0a5275a859964dc695401d03d08e8078bdc63c63fa6ba15ace1c760538772",
+      "bytes": 10220
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -683,6 +683,76 @@
       "path": "results/gnn_head_dropout_gpu_v1/seed_44/uart/metrics.json",
       "sha256": "61b06bb41552b057d174190ee2a217a77770f32196bb2fde5d46e4d570a8a669",
       "bytes": 4752
+    },
+    {
+      "path": "scripts/gnn_head_norm_model.py",
+      "sha256": "5991132dab2c21488296db59e9f199250c61e292b5bbeee3cb00e247d7432ad9",
+      "bytes": 490
+    },
+    {
+      "path": "scripts/train_gnn_head_norm_gpu.py",
+      "sha256": "a0fe4b73ca0f23574baf71471cdcc0835badd9633a8c667dc56c1cb68208f653",
+      "bytes": 10961
+    },
+    {
+      "path": "scripts/verify_head_norm.py",
+      "sha256": "785ceb90923f88a7d3c1972dc7dc83174a7e59d703d14a8e062e7a6c3c16f5d6",
+      "bytes": 8008
+    },
+    {
+      "path": "scripts/infer_head_norm.py",
+      "sha256": "57913c87213b334e035eca9d7ca4da585bb1414a17b930dfa9eb2a725b5e4f1d",
+      "bytes": 1432
+    },
+    {
+      "path": "scripts/validate_head_norm.py",
+      "sha256": "0f56c1e725aada1c9822fd9774a9eaae667812f31c3a0e839f75199ce426c706",
+      "bytes": 5812
+    },
+    {
+      "path": "scripts/diagnose_head_scale.py",
+      "sha256": "aa13ea84f211a5e78bd67e8d6ce81ec0b8a0f2867c06f4b022d8ef030afb51a5",
+      "bytes": 5880
+    },
+    {
+      "path": "configs/gnn_head_norm_gpu_v1.json",
+      "sha256": "e88ffdcc62db1d72085061baec650dcc0e0153bf268d0514e36f737208df86bd",
+      "bytes": 2731
+    },
+    {
+      "path": "docs/GNN_HEAD_NORM_EXPERIMENT.md",
+      "sha256": "550db5da8f9fb34d7438921ba4a6925173b9aa3dd416251ce8d012af735e3948",
+      "bytes": 2646
+    },
+    {
+      "path": "outputs/dynamic_head_scale_diagnostic/report.json",
+      "sha256": "7517debef3ab2c83f74db87c01a0e4b3ea885034933d74891311d4f73a7f2e43",
+      "bytes": 27400
+    },
+    {
+      "path": "outputs/dynamic_head_scale_diagnostic/internal_model.pt",
+      "sha256": "0770566b693e34e24158b7b95036ca289eacfa4596d3b63fc300db2cc6278528",
+      "bytes": 166217
+    },
+    {
+      "path": "outputs/dynamic_head_scale_diagnostic/internal_preprocessing.joblib",
+      "sha256": "6636b61c7fa9ffdf81823cb3c8675b20c698db29f5d87bcd3a50deb6de6be0c3",
+      "bytes": 5009
+    },
+    {
+      "path": "outputs/head_norm_smoke/validation.json",
+      "sha256": "3579f8ce71bceb6587613d217ec79190c90ac1455544f2c6edfdccfcf21d8d4a",
+      "bytes": 3965
+    },
+    {
+      "path": "outputs/head_norm_smoke/model.pt",
+      "sha256": "d0b321d12927608e8de67babc38682e21e55c41268deb6ed6b2e8ce67705ad35",
+      "bytes": 166530
+    },
+    {
+      "path": "outputs/head_norm_smoke/preprocessing.joblib",
+      "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
+      "bytes": 5041
     }
   ],
   "completed_model_artifacts": [
