@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Complete GPU baseline published and verified; head-dropout candidate prepared/frozen, not launched; focus dynamic_node; CPU LeakyReLU remains strongest",
+  "status": "Head-dropout GPU candidate running; focus dynamic_node; complete baseline results preserved; no full candidate accuracy result yet",
   "artifact_download": "Clone branch codex/gnn-standardized-cpu from https://github.com/rahulprasathg/sta-prediction-using-gnn; all listed paths are repository-relative. CPU artifact publication commit e79555b346638b66f63ea6317997631fcdab954b.",
   "baseline_commit": "e79555b346638b66f63ea6317997631fcdab954b",
   "files": [
@@ -56,8 +56,8 @@
     },
     {
       "path": "docs/COLLABORATOR_HANDOFF.md",
-      "sha256": "b3015257c63ca83e4f2f8a33446ee3a7cfd6282d044332300c03d1c02a4f35b3",
-      "bytes": 6684
+      "sha256": "2d0bddf50982672abe3edebc0b68a8fbe409daa94552c4171cb87c0dfd9e5701",
+      "bytes": 8199
     },
     {
       "path": "outputs/cpu_leaky_verified_20261110.json",
@@ -443,6 +443,21 @@
       "path": "outputs/head_dropout_smoke/preprocessing.joblib",
       "sha256": "7aef9309378758825403b75054aff03f53933b46b5b0e1b5ee209e132c573dc7",
       "bytes": 5041
+    },
+    {
+      "path": "outputs/head_dropout_launch.json",
+      "sha256": "df08e1968b9d4f2769a68ecb973e6c2d5d094e58900b55e6cb1d1d190cc53b88",
+      "bytes": 424
+    },
+    {
+      "path": "results/gnn_head_dropout_gpu_v1/protocol.json",
+      "sha256": "a618af8384152d67dfcf71390971e829480556548911daf9e49613ceab45784e",
+      "bytes": 2537
+    },
+    {
+      "path": "results/gnn_head_dropout_gpu_v1/status.json",
+      "sha256": "936d7e70404136bf37c37d7f88d31826e81cbdaddaea6afd3a8015d07135dcd7",
+      "bytes": 110
     }
   ],
   "completed_model_artifacts": [
