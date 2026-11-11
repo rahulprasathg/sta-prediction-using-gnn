@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-11",
+  "result_commit": "bdb087baeec076e59087940d5f926ee516fcab38",
+  "saved_models_replayed": 39,
+  "manifest_entries_verified": 1047,
+  "boundary_tests": "passed",
+  "pooled_accuracy": {
+    "mean": 95.51119238714485,
+    "sample_std": 1.1267702418234498
+  },
+  "linux_recipe": "validation/linux/Dockerfile",
+  "linux_runtime": "unavailable: Docker not found, WSL access denied",
+  "linux_build_executed": false,
+  "fresh_circuit_validation_complete": false
+}
