@@ -1,0 +1,9 @@
+{
+  "source_commit": "6d929a2751ac8b446cadef6d7ffd05e51196cdec",
+  "remote_preparation_hashes_verified": 20,
+  "command": "python scripts/train_gnn_physics_gpu.py --device cuda --source-commit 6d929a2751ac8b446cadef6d7ffd05e51196cdec --output results/gnn_physics_gpu_v1",
+  "resume": "Use identical command; do not alter frozen sources or environment",
+  "protocol": "results/gnn_physics_gpu_v1/protocol.json",
+  "gpu_observed": "NVIDIA RTX 3050 Laptop; 38% utilization, 615 MiB used during third seed",
+  "automation": "left paused"
+}
