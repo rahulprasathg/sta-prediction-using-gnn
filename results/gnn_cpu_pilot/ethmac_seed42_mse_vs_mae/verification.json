@@ -1,0 +1,16 @@
+{
+  "checkpoint_reload": "passed",
+  "torch": "2.9.1+cpu",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "files": {
+    "mae.pt": "139616946a48e6b713f748c52e2415ba1314946b64c55bd67644fae1846f37fb",
+    "mae_history.csv": "723a6eee6a19f651d353928cfe74bb1879173f8084f30fd0d7c08a0600448cd6",
+    "mae_predictions.csv": "95ca50795741c63fe83ade586d325031c66cc0f3aece8de430e0acb4ee8dcd56",
+    "mse.pt": "f4b563494d7907ab49802d77cb31e6d524700de47d77b6a4bc71bae1a0247ede",
+    "mse_history.csv": "be07446d264375586e72558d692bdb99e8399228626ef47100e0967822d92a65",
+    "mse_predictions.csv": "139af333b40e4062290803c378928d3d1ff52f54ed197f81a80162e77ccdd6fb",
+    "preprocessing.joblib": "e823dd50848c91a9ffddfdef66f7625ee93c14fb47e82aef7683194fe7906c33",
+    "protocol.json": "c7f87cd630c85f737148f8c83d96c4530910569a28250e3a79d35dbc9b493dd7",
+    "results.json": "d7090d879e3c5d20e62ab02206ca6e34bede667161d331dab9236306f6ed23d0"
+  }
+}

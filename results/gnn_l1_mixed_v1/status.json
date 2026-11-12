@@ -1,0 +1,6 @@
+{
+  "completed_runs": 39,
+  "planned_runs": 39,
+  "complete": true,
+  "scope": "Exploratory. Partial aggregates cover completed folds only. XGBoost repeats across seeds are not independent runs."
+}

@@ -1,0 +1,9 @@
+{
+  "designs": 13,
+  "endpoints": 19686,
+  "macro_mae_ns": 0.13512065410157645,
+  "mae_ns": 0.21080865227085177,
+  "rmse_ns": 0.26725553855004464,
+  "within_100ps_percent": 20.029462562226964,
+  "caveat": "Three-model ensemble requires three model evaluations; latency not benchmarked."
+}

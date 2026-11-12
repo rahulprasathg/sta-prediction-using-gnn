@@ -1,0 +1,38 @@
+[
+  {
+    "model": "endpoint_only",
+    "macro_mae_ns": 0.13501221275574274,
+    "endpoints": 19686,
+    "mae_ns": 0.15127919412533194,
+    "rmse_ns": 0.2554482152196032,
+    "within_100ps_percent": 60.54048562430153,
+    "signed_error_ns": 0.0552998047521704
+  },
+  {
+    "model": "hybrid_42",
+    "macro_mae_ns": 0.15276520373052144,
+    "endpoints": 19686,
+    "mae_ns": 0.21473855724462218,
+    "rmse_ns": 0.30217352638704015,
+    "within_100ps_percent": 30.427715127501777,
+    "signed_error_ns": 0.09680195554531403
+  },
+  {
+    "model": "hybrid_43",
+    "macro_mae_ns": 0.15773424552482698,
+    "endpoints": 19686,
+    "mae_ns": 0.21945765052625105,
+    "rmse_ns": 0.28195672455728277,
+    "within_100ps_percent": 25.236208473026515,
+    "signed_error_ns": -0.029597830766625647
+  },
+  {
+    "model": "hybrid_44",
+    "macro_mae_ns": 0.14205581923509977,
+    "endpoints": 19686,
+    "mae_ns": 0.1754070823005555,
+    "rmse_ns": 0.27190607303820347,
+    "within_100ps_percent": 53.19008432388499,
+    "signed_error_ns": 0.01978250999714674
+  }
+]

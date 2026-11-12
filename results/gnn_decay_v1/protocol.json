@@ -1,0 +1,32 @@
+{
+  "designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "threads": 4,
+  "objective": "known output-delay subtraction, training-only target standardization, endpoint-weighted MSE, endpoint feature skip and two training-scaled register-bounded path proxies",
+  "optimizer": "Adam lr=0.001 epochs1-100 then cosine decay to0.0001 at epoch200",
+  "architecture": "3-layer GraphSAGE, width 64, concatenated initial endpoint embedding plus two path proxies",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "device": "cpu",
+  "torch": "2.9.1+cpu",
+  "python": "3.12.13",
+  "selection": "Fixed recipe across all folds/seeds; no held-out early stopping; exploratory."
+}

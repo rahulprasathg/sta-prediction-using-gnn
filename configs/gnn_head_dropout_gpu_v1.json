@@ -1,0 +1,60 @@
+{
+  "name": "gnn_head_dropout_gpu_v1",
+  "status": "frozen before full evaluation",
+  "change": "Add nn.Dropout(p=0.10) after the prediction-head LeakyReLU activation; no other neural/training change",
+  "focus": "dynamic_node generalization; report every design and all seeds",
+  "primary_focus_metric": "dynamic_node mean within ±0.1 ns across seeds 42,43,44",
+  "reference_dynamic_node_accuracy_percent": {
+    "best_cpu_leaky": 6.2854198866563635,
+    "controlled_gpu_leaky": 5.551262235960845
+  },
+  "designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "threads": 4,
+  "device": "cuda",
+  "precision": "float32",
+  "amp": false,
+  "tf32": false,
+  "deterministic_algorithms": false,
+  "optimizer": "Adam with unchanged defaults; lr 0.001 through epoch100, absolute-epoch cosine to0.0001 at200",
+  "preprocessing": "Original fold-specific training-only fit on 12 designs; targets centered/scaled using training endpoints only",
+  "checkpoint_selection": "Fixed epoch200; no held-out early stopping/calibration",
+  "initialization": "Exactly equivalent baseline weights under the same torch seed; no pretraining or smoke weights loaded",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "dataset_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+  "diagnosis": "outputs/dynamic_training_diagnostic/report.json excludes dynamic_node from all training and internal validation; ten training designs, aes/uart internal validation",
+  "budget": "13 whole-design holdouts × 3 seeds × 200 epochs =39 runs",
+  "output": "results/gnn_head_dropout_gpu_v1",
+  "comparisons": [
+    "Controlled GPU LeakyReLU baseline",
+    "Best completed CPU LeakyReLU model"
+  ],
+  "source_hashes": {
+    "gnn_head_dropout_model.py": "04b6393b645bf93eba050b29559ff520a8b02fc1fe60a90527fdd596b8d68eb3",
+    "train_gnn_head_dropout_gpu.py": "902ba735add9209c60f783cb6137a596b9036ff26f100a8c6bc3be0b6796d4c5",
+    "verify_head_dropout.py": "1b1dac8534a7ef83aebe4e8ddd8446ef995fb84a37a639ccffecf7c239df76f6",
+    "infer_head_dropout.py": "58787fb575e57d291d5e7cabf87f8891e3423ad498a92db41d12cea2f956b8b8",
+    "validate_head_dropout.py": "59018f9ec367f1803b33ddb637ae040dcabcc67458697bd1e7b730c9158127d0",
+    "diagnose_dynamic_training.py": "754833ef58336e18256071fb69c75856feb0aaa0bc233824881ed54e9480a527"
+  },
+  "scope": "Exploratory reused designs. Do not infer unseen-design generalization; reserve genuinely unseen designs for final confirmation."
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "model": "load_path_tree",
+    "macro_mae_ns": 0.12274131203651216,
+    "endpoints": 19686,
+    "mae_ns": 0.13295557285140439,
+    "rmse_ns": 0.23989010106623526,
+    "within_100ps_percent": 64.03535507467235,
+    "signed_error_ns": 0.053459048293000626
+  },
+  {
+    "model": "previous_42",
+    "macro_mae_ns": 0.12075169521337793,
+    "endpoints": 19686,
+    "mae_ns": 0.123903740780804,
+    "rmse_ns": 0.22841395082556692,
+    "within_100ps_percent": 65.07162450472417,
+    "signed_error_ns": 0.048468909333998354
+  },
+  {
+    "model": "candidate_42",
+    "macro_mae_ns": 0.11901039958435652,
+    "endpoints": 19686,
+    "mae_ns": 0.13345783617435758,
+    "rmse_ns": 0.2400765952652157,
+    "within_100ps_percent": 65.17829929899422,
+    "signed_error_ns": 0.0577933390182326
+  },
+  {
+    "model": "previous_43",
+    "macro_mae_ns": 0.12052823659947795,
+    "endpoints": 19686,
+    "mae_ns": 0.12162938202438195,
+    "rmse_ns": 0.22444974749983737,
+    "within_100ps_percent": 66.51935385553185,
+    "signed_error_ns": 0.03582893070280425
+  },
+  {
+    "model": "candidate_43",
+    "macro_mae_ns": 0.1193055099078484,
+    "endpoints": 19686,
+    "mae_ns": 0.13263082066531054,
+    "rmse_ns": 0.23627893765999156,
+    "within_100ps_percent": 65.27989434115615,
+    "signed_error_ns": 0.04515336038703853
+  },
+  {
+    "model": "previous_44",
+    "macro_mae_ns": 0.11961236969663575,
+    "endpoints": 19686,
+    "mae_ns": 0.12147249569774386,
+    "rmse_ns": 0.22691258770332529,
+    "within_100ps_percent": 65.50848318602053,
+    "signed_error_ns": 0.040766964779181625
+  },
+  {
+    "model": "candidate_44",
+    "macro_mae_ns": 0.11840338491348033,
+    "endpoints": 19686,
+    "mae_ns": 0.13123703023064345,
+    "rmse_ns": 0.2380326693581477,
+    "within_100ps_percent": 65.9047038504521,
+    "signed_error_ns": 0.050091394463415886
+  }
+]

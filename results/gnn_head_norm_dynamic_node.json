@@ -1,0 +1,131 @@
+{
+  "design": "dynamic_node",
+  "scope": "Complete 39-run exploratory evaluation; mean and sample SD across all three seeds, fixed \u00b10.1 ns accuracy",
+  "input_report_sha256": "d3539aafc0491c8658a861d84b4a8e0b30195c82d71310152e673331c1ea0d55",
+  "per_seed": [
+    {
+      "seed": 42,
+      "candidate": {
+        "mae_ns": 0.3414123105119517,
+        "rmse_ns": 0.3715082411493004,
+        "within_100ps_percent": 3.3616692426584236
+      },
+      "controlled_gpu": {
+        "mae_ns": 0.44550900899965945,
+        "rmse_ns": 0.5258888395124692,
+        "within_100ps_percent": 5.834621329211746
+      },
+      "best_cpu": {
+        "mae_ns": 0.5000419369978736,
+        "rmse_ns": 0.6163961315457379,
+        "within_100ps_percent": 4.714064914992272
+      }
+    },
+    {
+      "seed": 43,
+      "candidate": {
+        "mae_ns": 0.29392749701894966,
+        "rmse_ns": 0.3146142631691251,
+        "within_100ps_percent": 3.4775888717156103
+      },
+      "controlled_gpu": {
+        "mae_ns": 0.45757068151768054,
+        "rmse_ns": 0.4936975375558662,
+        "within_100ps_percent": 4.404945904173107
+      },
+      "best_cpu": {
+        "mae_ns": 0.45980892734405976,
+        "rmse_ns": 0.4956314794088185,
+        "within_100ps_percent": 4.7913446676970635
+      }
+    },
+    {
+      "seed": 44,
+      "candidate": {
+        "mae_ns": 0.32368325853988966,
+        "rmse_ns": 0.3456251704736157,
+        "within_100ps_percent": 3.2071097372488406
+      },
+      "controlled_gpu": {
+        "mae_ns": 0.38360682290908543,
+        "rmse_ns": 0.42026637834244496,
+        "within_100ps_percent": 6.491499227202473
+      },
+      "best_cpu": {
+        "mae_ns": 0.3766617556253578,
+        "rmse_ns": 0.4163095045778595,
+        "within_100ps_percent": 9.350850077279754
+      }
+    }
+  ],
+  "candidate": {
+    "mae_ns": {
+      "mean": 0.31967435535693034,
+      "sample_std": 0.023994902722537827
+    },
+    "rmse_ns": {
+      "mean": 0.3439158915973471,
+      "sample_std": 0.0284854771473081
+    },
+    "within_100ps_percent": {
+      "mean": 3.3487892838742916,
+      "sample_std": 0.13569878610062774
+    }
+  },
+  "controlled_gpu": {
+    "mae_ns": {
+      "mean": 0.42889550447547514,
+      "sample_std": 0.039682105469586434
+    },
+    "rmse_ns": {
+      "mean": 0.47995091847026017,
+      "sample_std": 0.05413643161602807
+    },
+    "within_100ps_percent": {
+      "mean": 5.57702215352911,
+      "sample_std": 1.0668618438886561
+    }
+  },
+  "best_cpu": {
+    "mae_ns": {
+      "mean": 0.44550420665576373,
+      "sample_std": 0.06292166609647543
+    },
+    "rmse_ns": {
+      "mean": 0.509445705177472,
+      "sample_std": 0.10075608764752744
+    },
+    "within_100ps_percent": {
+      "mean": 6.2854198866563635,
+      "sample_std": 2.6550216063590795
+    }
+  },
+  "change_vs_controlled_gpu": {
+    "accuracy_change_pp": -2.228232869654818,
+    "relative_accuracy_change_percent": -39.95381062355659,
+    "paired_seed_changes_pp": [
+      -2.4729520865533225,
+      -0.9273570324574965,
+      -3.2843894899536323
+    ],
+    "paired_seed_change_sample_std": 1.1974206123005116
+  },
+  "change_vs_best_cpu": {
+    "accuracy_change_pp": -2.936630602782072,
+    "relative_accuracy_change_percent": -46.72131147540984,
+    "paired_seed_changes_pp": [
+      -1.3523956723338482,
+      -1.3137557959814532,
+      -6.143740340030913
+    ],
+    "paired_seed_change_sample_std": 2.7775056993781995
+  },
+  "observed_improvement_vs_best_cpu": false,
+  "uncertainty": "Three reused-design seeds do not establish statistical significance or fresh-design generalization. No seeds/designs excluded; no calibration or tolerance change.",
+  "runtime": {
+    "sum_fit_seconds": 727.8511011999999,
+    "peak_vram_bytes": 294411264,
+    "peak_reserved_vram_bytes": 411041792,
+    "max_cpu_replay_error_ns": 3.5762786865234375e-07
+  }
+}

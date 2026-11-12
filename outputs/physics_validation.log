@@ -1,0 +1,18 @@
+PROCESS_PREFLIGHT []
+RAM_PREFLIGHT {'total': 16387997696, 'available': 3326922752}
+VRAM_PREFLIGHT (3463865959, 4294443008)
+RESULT_PREFLIGHT [{"path": "results/gnn_balanced_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_decay_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_head_dropout_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_head_norm_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_deep_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_l2_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_leaky_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_leaky_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_mixed_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_small_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_late_decay_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_max_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_output_offset_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_path_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_robust_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_skip_pilot/status.json", "completed_runs": 1, "planned_runs": 1, "complete": true}, {"path": "results/gnn_skip_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_standardized_smoke/status.json", "completed_runs": 1, "planned_runs": 1, "complete": true}, {"path": "results/gnn_standardized_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}]
+{
+  "losses": [
+    0.7041160445078276,
+    0.6838046296616085,
+    0.6633562971837819,
+    0.6415999816963449,
+    0.6186070776311681
+  ],
+  "seconds_per_epoch": 0.11096355999998195,
+  "estimated_39_run_training_seconds": 865.5157679998592,
+  "peak_vram_bytes": 289269248,
+  "resume_max_parameter_difference": 7.450580596923828e-09,
+  "cpu_replay_max_abs_ns": 1.4901161193847656e-08
+}

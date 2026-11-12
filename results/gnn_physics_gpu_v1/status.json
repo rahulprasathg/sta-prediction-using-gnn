@@ -1,0 +1,7 @@
+{
+  "completed_runs": 39,
+  "planned_runs": 39,
+  "complete": true,
+  "independently_verified": true,
+  "verification_report": "results/gnn_physics_gpu_comparison.json"
+}

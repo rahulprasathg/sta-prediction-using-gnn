@@ -1,0 +1,48 @@
+{
+  "config": {
+    "design": "s510",
+    "seed": 44,
+    "epochs": 200,
+    "threads": 4,
+    "train_designs": [
+      "aes",
+      "dynamic_node",
+      "ethmac",
+      "fifo",
+      "gcd",
+      "jpeg",
+      "s298",
+      "s344",
+      "s386",
+      "s400",
+      "spi",
+      "uart"
+    ],
+    "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+    "source_hashes": {
+      "gnn_data.py": "a9056264522576fb270412e6dcc44909dcfabcdbe619843585a579cb333bb600",
+      "gnn_path_data.py": "d6215b9a7969df78ea5b7100952836c58fe243af2409e24589fa93fcaabee37b",
+      "gnn_model.py": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+      "gnn_skip_model.py": "e4a7486d12069825b9a2f93732e1d12cbb23245f041baa779401c97107500880",
+      "gnn_max_model.py": "440ec342f0c7e32cae4be2eeaa76c3c351d51ef47bb7b55296643c2f6c92e052",
+      "train_gnn_max.py": "ca7e42faf7c3f2abbbf514b8b568a03c848d97204c4fd5bf140b10af29cda1d5"
+    }
+  },
+  "target_center": 1.0151653289794922,
+  "target_scale": 0.32649940252304077,
+  "fit_seconds": 213.4529044999981,
+  "metrics": {
+    "endpoints": 13,
+    "mae_ns": 0.1777074218896719,
+    "rmse_ns": 0.21660856143626683,
+    "within_100ps_percent": 30.76923076923077,
+    "signed_error_ns": -0.0029571877259474155
+  },
+  "saved_prediction_check": "passed",
+  "artifact_hashes": {
+    "model.pt": "14471e6451d269adb30ebe2fbacb030e09c1493cc62d43b7073743e069cc2679",
+    "preprocessing.joblib": "ce1a54773897fd3be4fa53371519d5bb3c6a5aed7a9448226a4c5755ebeca42a",
+    "predictions.csv": "0ef35a6e2a8afe64d247d0dd01cac825ca55fa8c4c2362db639c7ac575708034",
+    "training_history.csv": "6b3cdbdb81fc8940add229b2c1d1ce244d9e67c7a0b66cb02cb4d002d9f61c31"
+  }
+}
