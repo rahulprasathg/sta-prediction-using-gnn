@@ -1,0 +1,8 @@
+{
+  "predicted": 6462,
+  "reference": 6462,
+  "missing_predictions": [],
+  "predictions_without_reference": [],
+  "duplicate_reference_endpoints": [],
+  "excluded_checks": []
+}

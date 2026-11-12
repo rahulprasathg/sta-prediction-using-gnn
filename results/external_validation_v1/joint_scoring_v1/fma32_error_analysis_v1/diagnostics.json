@@ -1,0 +1,40 @@
+{
+  "source_sha256": "e089713003b356fd86c54d2d3521f0681fa3ffefb1ce22d231b05d2342140106",
+  "models": [
+    {
+      "model": "xgboost",
+      "endpoints": 173,
+      "actual_slack_min_ns": -6.2,
+      "actual_slack_max_ns": 1.446,
+      "predicted_slack_min_ns": -6.24683303385973,
+      "predicted_slack_max_ns": 1.4459502860117937,
+      "mae_ns": 0.031719164701182766,
+      "mean_signed_error_ns": 0.01929226896648085,
+      "median_signed_error_ns": 0.04367047008872027,
+      "signed_error_p10_ns": -0.03456803224086737,
+      "signed_error_p90_ns": 0.04665466481447216,
+      "overestimated_slack_count": 128,
+      "underestimated_slack_count": 45,
+      "within_0.1_ns_count": 173,
+      "correlation": 0.999978490385984
+    },
+    {
+      "model": "gnn_ensemble",
+      "endpoints": 173,
+      "actual_slack_min_ns": -6.2,
+      "actual_slack_max_ns": 1.446,
+      "predicted_slack_min_ns": -4.573578064258282,
+      "predicted_slack_max_ns": 1.4091564837174537,
+      "mae_ns": 0.7082186878938843,
+      "mean_signed_error_ns": 0.22088501967365562,
+      "median_signed_error_ns": -0.1651637452076642,
+      "signed_error_p10_ns": -0.6945780536541571,
+      "signed_error_p90_ns": 2.312035656640469,
+      "overestimated_slack_count": 35,
+      "underestimated_slack_count": 138,
+      "within_0.1_ns_count": 1,
+      "correlation": 0.9910856725605701
+    }
+  ],
+  "purpose": "Post-evaluation diagnosis only; no fitting or prediction changes"
+}

@@ -1,0 +1,17 @@
+{
+  "completed_utc": "2026-11-12T15:13:51.511305+00:00",
+  "prediction_seal_sha256": "3fbe5429ade3d09aeb3a22b4477dfbb26067c0de5c58c4c68c93671cab81ee7d",
+  "reference_method_lock_sha256": "9d6cbfebd06ab26e83b9c478455b0983ec5fa8d3772ef9ec8198c0ec2ed32b6b",
+  "effective_netlist": "/home/rahul/fyp/results/external_validation_v1/router5/post_repair.v",
+  "endpoints": 2350,
+  "negative_slack_endpoints": 2256,
+  "hashes": {
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/opensta.log": "bd0a0e0bbe40d8ea5b5293a242e1602d986069812b304c02d4667db4aa10a5a3",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/reference.tcl": "d8a78a1ac3fbdfc95e7133e629c2e956351346f3e531977dd85eb436e7ab4570",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/coverage.json": "1135df310b81d1abc3f40f5803c8b064bd7587cc59fb67737d60dea1b25dd985",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/reference_checks.json": "a6ed52b51c8b736c797ccaae65704fd73614a2fb38607c085c86664409df7919",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/electrical.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/reference.csv": "4c9934128b6b8ffc8688ca74eb12738476346b9970dd5d084c41993aa605a5b4",
+    "/home/rahul/fyp/results/external_validation_v1/router5/reference_joint_v1/process_status.json": "f8d3dd3e4d9ebf9d6512631ec9a149bd1285feed4bc10a24bc726987b697525e"
+  }
+}

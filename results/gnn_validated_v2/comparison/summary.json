@@ -1,0 +1,55 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "selected_epochs": {
+    "aes": 400,
+    "dynamic_node": 800,
+    "ethmac": 400,
+    "fifo": 100,
+    "gcd": 400,
+    "jpeg": 100,
+    "s298": 100,
+    "s344": 800,
+    "s386": 800,
+    "s400": 800,
+    "s510": 800,
+    "spi": 800,
+    "uart": 800
+  },
+  "aggregate_mean": {
+    "gnn_v1": {
+      "macro_mae_ns": 0.1938314818598864,
+      "pooled_mae_ns": 0.3754467938779508,
+      "pooled_rmse_ns": 0.443859562512202
+    },
+    "gnn_v2": {
+      "macro_mae_ns": 0.19132115821125625,
+      "pooled_mae_ns": 0.3663666519349409,
+      "pooled_rmse_ns": 0.4372297249711661
+    },
+    "xgboost": {
+      "macro_mae_ns": 0.1348054374556735,
+      "pooled_mae_ns": 0.15101019778073635,
+      "pooled_rmse_ns": 0.2551790154851886
+    }
+  },
+  "aggregate_sample_sd": {
+    "gnn_v1": {
+      "macro_mae_ns": 0.023491456169921508,
+      "pooled_mae_ns": 0.14325345774663326,
+      "pooled_rmse_ns": 0.1634843264055218
+    },
+    "gnn_v2": {
+      "macro_mae_ns": 0.02424056389569449,
+      "pooled_mae_ns": 0.13199186253083237,
+      "pooled_rmse_ns": 0.1514142716930187
+    },
+    "xgboost": {
+      "macro_mae_ns": 0.0,
+      "pooled_mae_ns": 0.0,
+      "pooled_rmse_ns": 0.0
+    }
+  },
+  "checks": "All 39 v2, 39 v1 and 13 distinct baseline prediction sets aligned",
+  "baseline_note": "XGBoost rows repeat the same fixed models across seeds",
+  "scope": "Exploratory nested validation, not a new untouched test set"
+}

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-10T17:54:42.385541+00:00",
+  "designs": [
+    "aes",
+    "dynamic_node",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "rows": 19686,
+  "columns": 121,
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "n_jobs": 4,
+    "random_state": 42,
+    "objective": "reg:squarederror"
+  },
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "cache_sha256": "29d2f7c830b493fea64131e13dc1e2dc5e8301f6297aef342bdd555bd4be10ff",
+  "policy": "One fixed 300-tree model trained once on all 13 development designs; equal endpoint weights; no early stopping, sweep, routing or new-circuit labels"
+}

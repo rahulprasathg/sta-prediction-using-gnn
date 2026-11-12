@@ -370,6 +370,14 @@ GNN values below are mean +/- sample standard deviation across three seeds.
 - pip check passed. Final artifact review, environment snapshot,
   commit and push remain pending.
 
+## 2026-10-30 experiment - GNN validation-based duration
+
+- Completed 13 outer folds with 3 inner folds each, then 39 local-GPU refits.
+- Verified prediction/label alignment and saved-checkpoint predictions.
+- Results and limitations: docs/GNN_VALIDATION_V2_RESULTS.md.
+- GNN v2 macro MAE: 0.191321 ns; pooled MAE: 0.366367 ns.
+- Experimental files are not yet committed or pushed.
+
 
 ## 2026-11-03 - protected s-design selection v2
 

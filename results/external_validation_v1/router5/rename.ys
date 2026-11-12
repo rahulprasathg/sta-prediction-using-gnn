@@ -1,0 +1,3 @@
+read_verilog /home/rahul/fyp/results/external_validation_v1/router5/mapped.v
+rename external_router router5
+write_verilog -noattr /home/rahul/fyp/results/external_validation_v1/router5/flow_input.v

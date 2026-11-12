@@ -1,0 +1,9 @@
+read_rtlil /home/rahul/fyp/results/external_validation_v1/rv32im/proof_constants_v2/structure.il
+hierarchy -top equiv
+opt_expr
+opt_merge
+opt_clean
+equiv_struct -fwd -icells -maxiter 20
+opt_clean
+write_rtlil /home/rahul/fyp/results/external_validation_v1/rv32im/proof_constants_v2/simplify_v3.il
+equiv_status

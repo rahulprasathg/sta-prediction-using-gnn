@@ -1,0 +1,10 @@
+{
+  "physical_preparation": {
+    "seconds": 8.004838756000026,
+    "log_sha256": "3faa878bbc0fe1fce1a0ab0f65e3d55ea64498d86e2b8dd296701af6c3f9532f"
+  },
+  "equivalence": {
+    "seconds": 793.2317014399996,
+    "log_sha256": "dfdeb9fb9192421de98502c8e25e220e09e3a2471007cd58daebc31da64ce5e6"
+  }
+}

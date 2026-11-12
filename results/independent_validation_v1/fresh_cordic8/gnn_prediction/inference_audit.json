@@ -1,0 +1,13 @@
+{
+  "design": "fresh_cordic8",
+  "labels_read": false,
+  "training_performed": false,
+  "members": 39,
+  "endpoints": 489,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "input_lock_sha256": "92f6dfa778df69dea4874d2ebf91f5715ae4295517381e65501e69d75e936b51",
+  "input_graph_sha256": "a6a1c410f8ad6d3823bcf189e30b193a205bdfe1df571538313003aa8ec66ec1",
+  "predictions_sha256": "14e3bb2a18bbda1b95cfc9f7339dec0d27241d9fe04de52afba5d87274f0815b",
+  "member_predictions_sha256": "d3475ab422394e7b0980f7ffbc7b816fb0350e3fc8cc376d5c40cbd7bfc552bc",
+  "evaluation_scope": "retrospective"
+}

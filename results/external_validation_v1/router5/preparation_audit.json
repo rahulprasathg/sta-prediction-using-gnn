@@ -1,0 +1,29 @@
+{
+  "physical_preparation": {
+    "seconds": null,
+    "log_sha256": "9cc89280bce036531d10d972e07d423a5d7c1578eafa83367ef857b12f3a4534",
+    "note": "Reused completed preparation; duration not recovered."
+  },
+  "equivalence": {
+    "passed": true,
+    "seconds": 3.5,
+    "log_sha256": "a67ae0bcf0dac05cf203c0ca788009ddb5bfd25f0a0821ef990540a8f2e11813",
+    "method": "Forward structural pass, short SAT, then full-cone SAT.",
+    "final_proven": 16551,
+    "final_unproven": 0
+  },
+  "artifact_hashes": {
+    "flow_input.v": "0ffe1bc3f716e1986a3a965454d8fd622174322a5af9a23f81a4e4badaf7e14f",
+    "post_repair.v": "2333bdc2201427f545e3ea4336c10ce1ab9c23e3edc5d9d33c791e5174cab136",
+    "post_repair.spef": "fa4158a0ec1f050aa3e1b37eb2c7b39a042910956eefd37c82bb68fd426f068e",
+    "prepare.log": "9cc89280bce036531d10d972e07d423a5d7c1578eafa83367ef857b12f3a4534",
+    "equivalence_structural_v1.ys": "5a1baf7b1742958828bdbeb81b20c40e19d243b5c08fb4689b2a2f18207f78ee",
+    "equivalence_structural_v1.log": "19e3ca8c439c847fda90fff18ae9fc95b034de79180e0a992119092670250653",
+    "equivalence_structural_v1.il": "f1332ab942c6750a3693fecf3de2a28874872619132a24272ad1ce21f486931e",
+    "equivalence_structural_sat_v1.ys": "dd96487c3dcd9d0701dd08983d4cc64a1e9a00bf176c501b531827bd231daa82",
+    "equivalence_structural_sat_v1.log": "a6f3d72f371e9bfb31a30aa86e7b26b7077023eeec1622f97d98592424975d2b",
+    "equivalence_structural_sat_v1.il": "0a46e89c6da9abf56b215b87003c46d47f48cc949bcfeff2360a6ac4378daa2d",
+    "equivalence_remaining_v1.ys": "c148bbc3b6b8c8348f044cd9133ddf91378c9000aa18523dd070f31b5687b2a3",
+    "equivalence_remaining_v1.log": "a67ae0bcf0dac05cf203c0ca788009ddb5bfd25f0a0821ef990540a8f2e11813"
+  }
+}

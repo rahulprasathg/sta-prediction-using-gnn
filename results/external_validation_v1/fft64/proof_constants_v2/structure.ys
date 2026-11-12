@@ -1,0 +1,7 @@
+read_rtlil /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/gold.il
+read_rtlil /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/gate.il
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_struct -fwd -icells -maxiter 2
+write_rtlil /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/structure.il
+equiv_status

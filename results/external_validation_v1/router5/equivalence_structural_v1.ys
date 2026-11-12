@@ -1,0 +1,17 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/router5/flow_input.v
+prep -top router5 -flatten
+rename router5 gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/router5/post_repair.v
+prep -top router5 -flatten
+rename router5 gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_struct -fwd -icells -maxiter 2
+write_rtlil /home/rahul/fyp/results/external_validation_v1/router5/equivalence_structural_v1.il
+equiv_status

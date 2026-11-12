@@ -1,0 +1,5 @@
+read_liberty -lib /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/independent_validation_v1/fresh_divider16/post_repair.v
+hierarchy -check -top fresh_divider16
+check -assert
+write_json /home/rahul/fyp/results/independent_validation_v1/fresh_divider16/connectivity_yosys.json

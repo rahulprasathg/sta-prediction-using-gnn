@@ -1,0 +1,247 @@
+{
+  "format": "Concatenate parts in order, then gzip-decompress; verify original SHA256",
+  "files": [
+    {
+      "original": "results/external_validation_v1/fft64/post_repair.spef",
+      "bytes": 346102992,
+      "sha256": "5cb43649847800fedf828479695c53904b72817807d9292b94156d06a014658a",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/post_repair.spef.gz",
+          "sha256": "1500d4d4a86210af272b2a0a496af630dfe7b67641171f7b2c56c7d45e72b1fb"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/post_repair.v",
+      "bytes": 63632398,
+      "sha256": "3adbba273cbb4679d18e1c789b461017d8c69ad66ddb0020ec6abee5ef60b81c",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/post_repair.v.gz",
+          "sha256": "546a24e9381d0a2d200da7e42a1c001a8ba926f6ba7ddf8baf5529abfc3adbd7"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/post_repair_constants_all_v2.v",
+      "bytes": 63632398,
+      "sha256": "3adbba273cbb4679d18e1c789b461017d8c69ad66ddb0020ec6abee5ef60b81c",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/post_repair_constants_all_v2.v.gz",
+          "sha256": "546a24e9381d0a2d200da7e42a1c001a8ba926f6ba7ddf8baf5529abfc3adbd7"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/post_repair_constants_restored.v",
+      "bytes": 63645968,
+      "sha256": "8b9f68845cc05d51ce78ec2253e808279e505aa47f3d7276ff532ae03588f1e1",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/post_repair_constants_restored.v.gz",
+          "sha256": "5b4f618d89cf36a958f2e6665926adb822fdc62c18878bfb6a1109ab6cbee392"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/post_repair_openroad_original.v",
+      "bytes": 63645969,
+      "sha256": "b322f434b8e9920871c67d542018ebd2e060232cfc3e5d0b686099995a77eab1",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/post_repair_openroad_original.v.gz",
+          "sha256": "1be4363b371bf8b4645acb41757383cf7d9277b82f87f6399c508127b63d5de4"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/prediction/input_graph.json",
+      "bytes": 102371364,
+      "sha256": "2acef57a7bdb61acc0e557ea8128c8bdc7a7d39a1e15c2f5207802ed1c2e5a4a",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/prediction/input_graph.json.gz",
+          "sha256": "b7756820369fcdd5ec88cb5431c42c8ab6536d1f79e44e1b90374b6e1fe6953f"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/final.il",
+      "bytes": 307189717,
+      "sha256": "8512241bfb8a2e09fb764acf870b3daf9465d3f86eb2c3aa3e63f473cd97b5ac",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/final.il.gz",
+          "sha256": "8f4e651244619e9ab55123ce0cfc29469dd737c54a75408c3fb2060b5517cf39"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/gate.il",
+      "bytes": 82133103,
+      "sha256": "370e17f11b9db30ebe83509b3c9b2e37002f31f4644efa5305404fa0bb4a17e5",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/gate.il.gz",
+          "sha256": "e1349cd2dc2c6ef3f5685bd302c84c493538e97b144a306c2b75eafb43e18e6f"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/gold.il",
+      "bytes": 200828872,
+      "sha256": "b6d53464f776b99648d48cde9d491092e0f884e8525e5f387c21c776a91e1d0e",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/gold.il.gz",
+          "sha256": "e48aa7c9ab3e708103a66e27d8ca58cbe7b3ddcbed6a118dc8581efda85f5d51"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/short_sat_v3.il",
+      "bytes": 307189717,
+      "sha256": "8cf087fab8a59f1214cd4d1a1b4ea1a938eb2c822e73bd623e78049751cc45e2",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/short_sat_v3.il.gz",
+          "sha256": "0fc7655d5f5dce29ffa37bf20a176b55a54a67553ff68283c8cf8bf68bb18148"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/simplify_v3.il",
+      "bytes": 307189717,
+      "sha256": "f1f5cf621e3dd4d6f7330db12a4e7e12ec8dd78883d5836b7ab74f7f6272383e",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/simplify_v3.il.gz",
+          "sha256": "cedfe1db43ada5750d09d9545bc8206205e9f4f736f9354c18d40c07f8186bbe"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/simplify_v3.log",
+      "bytes": 37119742,
+      "sha256": "edba024a0b63139561ef5181af85fe6fa3568952bf6f3e75a5ec527539828ea1",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/simplify_v3.log.gz",
+          "sha256": "6033d975ed1521a3e55f847ba238bbca2466f2e8a427bceef63b8c7e4ebdc0cc"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/structure.il",
+      "bytes": 339752768,
+      "sha256": "0f6f85faa1ebd4a4cf6f3751f5cd5104705e5916c40343c32a5cba241f2a0b9b",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/structure.il.gz",
+          "sha256": "e034c04a0b17f3e1abc2faeefd3c0c1a25405e83667fcc018fa5800e3f618415"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/proof_constants_v2/structure.log",
+      "bytes": 178914361,
+      "sha256": "58b450ebb6e93530482b80e26deb4aa81ea699d3bc34ab9fceb89785e45f0a9b",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/proof_constants_v2/structure.log.gz",
+          "sha256": "2166238b103b2cb8efde66c0bcbac35ce1c8b67ab7125b7c97bdb930a619614c"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/fft64/reference_joint_v1/reference_checks.json",
+      "bytes": 191885521,
+      "sha256": "9497a542b86f25210fdfd02d434519b2a424f555433d9230c1c3734cbaea30d0",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/fft64/reference_joint_v1/reference_checks.json.gz",
+          "sha256": "4e7acb952489c42f373e5b2f18b77e116ca3cf5baca1ff71fdc16bea26c99cc8"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/router5/reference_joint_v1/reference_checks.json",
+      "bytes": 41701785,
+      "sha256": "a6ed52b51c8b736c797ccaae65704fd73614a2fb38607c085c86664409df7919",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/router5/reference_joint_v1/reference_checks.json.gz",
+          "sha256": "4a22835e5e89f1205e5c7a8312c010b87d467e8d77e959be1cec8d0633957a2a"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/proof_constants_v2/final.il",
+      "bytes": 33089325,
+      "sha256": "24b35f50859acb064a936adfd9363ac25053728f8768fabe852ffe94a3654c85",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/proof_constants_v2/final.il.gz",
+          "sha256": "5c8b8c171962c08437350c89c9cb323d25716615cda77b923e5b08d870ef6030"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/proof_constants_v2/short_sat_v3.il",
+      "bytes": 33089325,
+      "sha256": "8dc599c787bd58a2c4d6fa69dcb25770881a5ea4f79aa7604943816be43ab61b",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/proof_constants_v2/short_sat_v3.il.gz",
+          "sha256": "638443e665e6084ba3dcfa626d5d7f53d10ab37e0b16b81efc76cab223c72f87"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/proof_constants_v2/simplify_v3.il",
+      "bytes": 33089325,
+      "sha256": "24b35f50859acb064a936adfd9363ac25053728f8768fabe852ffe94a3654c85",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/proof_constants_v2/simplify_v3.il.gz",
+          "sha256": "5c8b8c171962c08437350c89c9cb323d25716615cda77b923e5b08d870ef6030"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/proof_constants_v2/structure.il",
+      "bytes": 41964706,
+      "sha256": "dc753c847db48b580667702dd3433f9066525c567d139645d1a5b42b4ac252c0",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/proof_constants_v2/structure.il.gz",
+          "sha256": "73cccfef2a75f7181d441daf8d774920d39bfa6a42bcfe89c9760dd99582506e"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/proof_constants_v2/structure.log",
+      "bytes": 30691540,
+      "sha256": "e87892db3164bb1c056942257cbb829809ef32f77d38f6f01a5d93f4095b6718",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/proof_constants_v2/structure.log.gz",
+          "sha256": "507c3f1496c98d125e5ac24d37d17ec13b08070da876a9b8fc0b9f5af64f16a1"
+        }
+      ]
+    },
+    {
+      "original": "results/external_validation_v1/rv32im/reference_joint_v1/reference_checks.json",
+      "bytes": 23024586,
+      "sha256": "6c3ee0680cfb1ca7f30debe6f813dc1bb75a669ce093cf671d9fa5e70ef470e5",
+      "parts": [
+        {
+          "path": "results/external_validation_v1/artifact_archives_v1/rv32im/reference_joint_v1/reference_checks.json.gz",
+          "sha256": "67bb1ef4072c6d72388a8a8466f1af763b3ce4dc34259730fa69eef07693e714"
+        }
+      ]
+    }
+  ]
+}

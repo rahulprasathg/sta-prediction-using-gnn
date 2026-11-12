@@ -1,0 +1,17 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/rv32im/flow_input.v
+prep -top rv32im -flatten
+rename rv32im gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/rv32im/post_repair.v
+prep -top rv32im -flatten
+rename rv32im gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple -short
+equiv_simple
+equiv_status -assert

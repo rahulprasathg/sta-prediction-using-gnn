@@ -1,0 +1,71 @@
+{
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "selected_epochs": {
+    "aes": 400,
+    "dynamic_node": 800,
+    "ethmac": 400,
+    "fifo": 100,
+    "gcd": 400,
+    "jpeg": 100,
+    "s298": 100,
+    "s344": 800,
+    "s386": 800,
+    "s400": 800,
+    "s510": 800,
+    "spi": 800,
+    "uart": 800
+  },
+  "aggregate_mean": {
+    "gnn_v1": {
+      "macro_mae_ns": 0.1938314818598864,
+      "pooled_mae_ns": 0.3754467938779508,
+      "pooled_rmse_ns": 0.443859562512202
+    },
+    "gnn_v2": {
+      "macro_mae_ns": 0.19132115821125625,
+      "pooled_mae_ns": 0.3663666519349409,
+      "pooled_rmse_ns": 0.4372297249711661
+    },
+    "xgboost": {
+      "macro_mae_ns": 0.1348054374556735,
+      "pooled_mae_ns": 0.15101019778073635,
+      "pooled_rmse_ns": 0.2551790154851886
+    }
+  },
+  "aggregate_sample_sd": {
+    "gnn_v1": {
+      "macro_mae_ns": 0.023491456169921508,
+      "pooled_mae_ns": 0.14325345774663326,
+      "pooled_rmse_ns": 0.1634843264055218
+    },
+    "gnn_v2": {
+      "macro_mae_ns": 0.02424056389569449,
+      "pooled_mae_ns": 0.13199186253083237,
+      "pooled_rmse_ns": 0.1514142716930187
+    },
+    "xgboost": {
+      "macro_mae_ns": 0.0,
+      "pooled_mae_ns": 0.0,
+      "pooled_rmse_ns": 0.0
+    }
+  },
+  "checks": "All 39 v2, 39 v1 and 13 distinct baseline prediction sets aligned",
+  "baseline_note": "XGBoost rows repeat the same fixed models across seeds",
+  "scope": "Exploratory nested validation, not a new untouched test set"
+}
+                  mean                           std                  
+model           gnn_v1    gnn_v2   xgboost    gnn_v1    gnn_v2 xgboost
+design                                                                
+aes           0.128582  0.134568  0.086211  0.004798  0.016892     0.0
+dynamic_node  0.287079  0.259724  0.164931  0.013351  0.028258     0.0
+ethmac        0.473048  0.457977  0.131290  0.267158  0.245519     0.0
+fifo          0.135419  0.094716  0.082470  0.064965  0.015358     0.0
+gcd           0.222160  0.239704  0.153570  0.036753  0.103851     0.0
+jpeg          0.304123  0.324009  0.220067  0.008328  0.014699     0.0
+s298          0.154069  0.195117  0.152720  0.016647  0.018471     0.0
+s344          0.106276  0.112776  0.131990  0.030307  0.036673     0.0
+s386          0.196735  0.141468  0.172816  0.036072  0.024676     0.0
+s400          0.146808  0.129221  0.096563  0.019538  0.014071     0.0
+s510          0.119284  0.100688  0.228999  0.026442  0.017626     0.0
+spi           0.081814  0.085423  0.051494  0.009324  0.007591     0.0
+uart          0.164413  0.211783  0.079349  0.028526  0.027433     0.0

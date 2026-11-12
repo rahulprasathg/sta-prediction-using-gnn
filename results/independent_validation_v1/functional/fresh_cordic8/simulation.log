@@ -1,0 +1,2 @@
+PASS cordic: 256 streaming vectors, wraparound, signed shifts and validity latency
+/home/rahul/fyp/results/independent_validation_v1/functional/fresh_cordic8/tb.v:21: $finish called at 2660 (1s)

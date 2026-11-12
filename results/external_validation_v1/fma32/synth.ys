@@ -1,0 +1,8 @@
+read_verilog -I/home/rahul/fyp/validation/external_v1/fma32 -I/home/rahul/fyp/validation/external_v1/fma32/RISCV /home/rahul/fyp/validation/external_v1/fma32/HardFloat_rawFN.v /home/rahul/fyp/validation/external_v1/fma32/compareRecFN.v /home/rahul/fyp/validation/external_v1/fma32/divSqrtRecFN_small.v /home/rahul/fyp/validation/external_v1/fma32/addRecFN.v /home/rahul/fyp/validation/external_v1/fma32/mulRecFN.v /home/rahul/fyp/validation/external_v1/fma32/recFNToFN.v /home/rahul/fyp/validation/external_v1/fma32/recFNToIN.v /home/rahul/fyp/validation/external_v1/fma32/HardFloat_primitives.v /home/rahul/fyp/validation/external_v1/fma32/mulAddRecFN.v /home/rahul/fyp/validation/external_v1/fma32/fNToRecFN.v /home/rahul/fyp/validation/external_v1/fma32/iNToRecFN.v /home/rahul/fyp/validation/external_v1/fma32/isSigNaNRecFN.v /home/rahul/fyp/validation/external_v1/fma32/recFNToRecFN.v /home/rahul/fyp/validation/external_v1/fma32/wrapper.v /home/rahul/fyp/validation/external_v1/fma32/RISCV/HardFloat_specialize.v
+hierarchy -check -top external_fma32
+synth -flatten -top external_fma32
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+clean
+write_verilog -noattr /home/rahul/fyp/results/external_validation_v1/fma32/mapped.v
+stat

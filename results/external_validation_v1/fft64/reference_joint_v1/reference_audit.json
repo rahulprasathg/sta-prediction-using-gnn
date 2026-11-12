@@ -1,0 +1,17 @@
+{
+  "completed_utc": "2026-11-12T15:17:58.799698+00:00",
+  "prediction_seal_sha256": "3fbe5429ade3d09aeb3a22b4477dfbb26067c0de5c58c4c68c93671cab81ee7d",
+  "reference_method_lock_sha256": "9d6cbfebd06ab26e83b9c478455b0983ec5fa8d3772ef9ec8198c0ec2ed32b6b",
+  "effective_netlist": "/home/rahul/fyp/results/external_validation_v1/fft64/post_repair.v",
+  "endpoints": 6462,
+  "negative_slack_endpoints": 2560,
+  "hashes": {
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/opensta.log": "bd0a0e0bbe40d8ea5b5293a242e1602d986069812b304c02d4667db4aa10a5a3",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/reference.tcl": "2c6bafa2a0f56807b5236e9e6c479e54cdb2afcd734c6ebcdcccd4eb9470e119",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/coverage.json": "7948c56a37ae66d4e16309e0be71c18782226dbf6c0a5e5c5a09dbe8b23b92b6",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/reference_checks.json": "9497a542b86f25210fdfd02d434519b2a424f555433d9230c1c3734cbaea30d0",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/electrical.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/reference.csv": "695fe14f85223f5fe22a7f6e06c95d0eb93f565c57ca1e133f0613f131f123f2",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/reference_joint_v1/process_status.json": "61948a876f64c65ea4ec85b08436fb9a4d0754d5fd33aab1b2194d5b12e585b3"
+  }
+}

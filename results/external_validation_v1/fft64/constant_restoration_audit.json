@@ -1,0 +1,11 @@
+{
+  "reason": "Restore two original constants lost in Verilog export",
+  "reference_sha256": "772f89aef3a0b23158443cd66fd410f45ab595701f91c95063431f8e7fd0e0a3",
+  "original_export_sha256": "b322f434b8e9920871c67d542018ebd2e060232cfc3e5d0b686099995a77eab1",
+  "candidate_sha256": "8b9f68845cc05d51ce78ec2253e808279e505aa47f3d7276ff532ae03588f1e1",
+  "changes": [
+    "_076375_.B1: one_ -> 1'h1",
+    "_069520_.A: zero_ -> 1'h0"
+  ],
+  "equivalence": "NOT YET CHECKED"
+}

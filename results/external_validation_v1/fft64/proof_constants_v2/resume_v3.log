@@ -1,0 +1,17 @@
+Reusing prepare_gold
+Reusing prepare_gate_all_v2
+Reusing structure
+Starting simplify_v3
+simplify_v3: {"returncode": 0, "seconds": 107.3, "log_sha256": "edba024a0b63139561ef5181af85fe6fa3568952bf6f3e75a5ec527539828ea1", "script_sha256": "660446237085cf4ac335fe5e78dfca53e4ab9893b50403a1c08d01815d8fb235"}
+  Of those cells 98421 are proven and 17 are unproven.
+Starting short_sat_v3
+short_sat_v3: {"returncode": 0, "seconds": 15.7, "log_sha256": "453a0e351866878e268360cf4e27a1e952ff3c29231ce069be1ddad301544e2a", "script_sha256": "617e448f0a9437520577d3d1f679bd380f6b301caa94de347e17496a5b9381cc"}
+Proved 17 previously unproven $equiv cells.
+  Of those cells 98438 are proven and 0 are unproven.
+  Equivalence successfully proven!
+Starting final_sat_v3
+final_sat_v3: {"returncode": 0, "seconds": 15.5, "log_sha256": "fd4ecf30a3d208f370a4e8e15dc417eb38bcf84a6ab0d2b45f1e9dfb0f19ff0b", "script_sha256": "722193651b46b98a7b16b0c12aa928e09e9f7c12a2d85449be706158324a71fe"}
+Proved 0 previously unproven $equiv cells.
+  Of those cells 98438 are proven and 0 are unproven.
+  Equivalence successfully proven!
+FFT CORRECTED NETLIST EQUIVALENCE PASSED

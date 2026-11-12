@@ -1,0 +1,18 @@
+{
+  "reference_sha256": "9d12538a7f831c10b952c7685746660f0753a7ba6e62748010a34b5223164bb0",
+  "original_export_sha256": "fbce91f875de08f572e82a132af971209b80de1cb268e27a1a919c79cecf5f36",
+  "candidate_sha256": "c36f63df3bec9728aa3ba3422ed9c003c4291bf14b6d545e14551a01179dbb3c",
+  "verified_connections": 1,
+  "changes": [
+    {
+      "cell": "_48893_",
+      "pin": "D",
+      "old": "zero_",
+      "new": "1'h0"
+    }
+  ],
+  "output_changes": [
+    "Restore 16 constant output bits verified against flow_input.v"
+  ],
+  "equivalence": "NOT YET CHECKED"
+}

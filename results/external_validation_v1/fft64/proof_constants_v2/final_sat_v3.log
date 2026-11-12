@@ -1,0 +1,25 @@
+
+-- Executing script file `/home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/final_sat_v3.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/short_sat_v3.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+2.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removed 0 unused modules.
+
+3. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+4. Executing RTLIL backend.
+Output filename: /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/final.il
+
+5. Executing EQUIV_STATUS pass.
+Found 98438 $equiv cells in equiv:
+  Of those cells 98438 are proven and 0 are unproven.
+  Equivalence successfully proven!

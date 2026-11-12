@@ -62,3 +62,41 @@ __pycache__/
 # Physics-assisted neural recovery states
 results/gnn_physics_gpu_v1/**/resume.pt
 results/gnn_physics_gpu_v1/**/resume.tmp
+
+# Additional validation artifacts
+# Local validation tools and private preservation audit
+/validation_tools/
+/results/independent_validation_v1/preserved_hashes.json
+/results/independent_validation_v1/functional/*/test.vvp
+/results/independent_validation_v1/*/mapped.json
+/results/independent_validation_v1/*/connectivity_yosys.json
+# Website generated files
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+frontend/.env.local
+*.before-*
+# Losslessly archived external validation artifacts; originals remain local.
+/results/external_validation_v1/fft64/post_repair.spef
+/results/external_validation_v1/fft64/post_repair.v
+/results/external_validation_v1/fft64/post_repair_constants_all_v2.v
+/results/external_validation_v1/fft64/post_repair_constants_restored.v
+/results/external_validation_v1/fft64/post_repair_openroad_original.v
+/results/external_validation_v1/fft64/prediction/input_graph.json
+/results/external_validation_v1/fft64/proof_constants_v2/final.il
+/results/external_validation_v1/fft64/proof_constants_v2/gate.il
+/results/external_validation_v1/fft64/proof_constants_v2/gold.il
+/results/external_validation_v1/fft64/proof_constants_v2/short_sat_v3.il
+/results/external_validation_v1/fft64/proof_constants_v2/simplify_v3.il
+/results/external_validation_v1/fft64/proof_constants_v2/simplify_v3.log
+/results/external_validation_v1/fft64/proof_constants_v2/structure.il
+/results/external_validation_v1/fft64/proof_constants_v2/structure.log
+/results/external_validation_v1/fft64/reference_joint_v1/reference_checks.json
+/results/external_validation_v1/router5/reference_joint_v1/reference_checks.json
+/results/external_validation_v1/rv32im/proof_constants_v2/final.il
+/results/external_validation_v1/rv32im/proof_constants_v2/short_sat_v3.il
+/results/external_validation_v1/rv32im/proof_constants_v2/simplify_v3.il
+/results/external_validation_v1/rv32im/proof_constants_v2/structure.il
+/results/external_validation_v1/rv32im/proof_constants_v2/structure.log
+/results/external_validation_v1/rv32im/reference_joint_v1/reference_checks.json
