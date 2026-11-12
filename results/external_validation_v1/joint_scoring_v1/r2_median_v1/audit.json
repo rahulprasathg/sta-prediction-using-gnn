@@ -1,0 +1,15 @@
+{
+  "source": "/home/rahul/fyp/results/external_validation_v1/joint_scoring_v1/endpoint_results.csv",
+  "source_sha256": "e089713003b356fd86c54d2d3521f0681fa3ffefb1ce22d231b05d2342140106",
+  "script_sha256": "2f5a825994890aee891341808991e985ee6fe264c58f8ea15354fb4d370946c9",
+  "scope": "Supplementary post-evaluation analysis; frozen predictions unchanged",
+  "p95_method": "numpy quantile, linear interpolation",
+  "positive_class": "slack_ns < 0",
+  "f1_undefined": "NaN when 2TP+FP+FN is zero",
+  "outputs": {
+    "median_absolute_error_ns.png": "193d569c545bd2c437ae4d321f6241e95808a77cd2f3b6e4b3561e3733b081d2",
+    "r2.png": "0b3cdf15a8d431b0c121ff8c00548efb856db89e10dd00176972c4f951aba3bf",
+    "metrics.csv": "4eca976256243babbb6709f3c46d1bd40fe21faff2a664cc98c0da5b93cddd88",
+    "r2_median_comparison.png": "7b042bb0b33ccd1e70b0ac87b9f26aafc000b5adf3c2f33fb666e10307a547dc"
+  }
+}
