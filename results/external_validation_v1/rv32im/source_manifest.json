@@ -1,0 +1,28 @@
+{
+  "name": "rv32im",
+  "top": "riscv_core",
+  "clock": "clk_i",
+  "source_hashes": {
+    "riscv_csr_regfile.v": "4690a578faf22269e5eb24d1f25c853e96689df86141dc5577e4c605bb0a9ca5",
+    "riscv_multiplier.v": "73f8410fe7385cf36c1ad3d0c501f4eb9bac7504a4c8f34cd10e4ab424d55781",
+    "riscv_pipe_ctrl.v": "fec6227d6f9a082e59430e4587c9efda99a2ea9afd4d97108116c29995ec7a0c",
+    "riscv_xilinx_2r1w.v": "9a070e9a13c2a5507837e9af661e33bcc5e46b6a54624c2a2fa0296db4a5d628",
+    "riscv_decoder.v": "bd63acc5c544073beca96f04f30b454cfc74aeef8af2d73ae6515f1c582ea62a",
+    "riscv_alu.v": "bb0653535a3e4b8261c2890d0407e65535d972d3623e05b5d4e59191d00fa864",
+    "riscv_decode.v": "f0a6505e977e94a2d2f9ed72b51bc67bbeadfd6ca1c696a8667758fbf73aa2dc",
+    "riscv_defs.v": "4ae1a703c1d5a1c31d8a7c153f6263b3613912fe55e2f3c1273620ba5787ec1e",
+    "riscv_mmu.v": "85af9e4b3c419605c1bd5766f90c54dd1707a318a7ef4cc5c5bdbb8655b485da",
+    "riscv_fetch.v": "c311b61ebab93257376b40e9c73710e634fc61d83aa19dbcb0ece98bf2c99ac9",
+    "riscv_csr.v": "ece6920c1ba8348e97b1cda7cd01b2a7fdbbd79a55800e8b505e7f42f85f6996",
+    "riscv_divider.v": "b668913f854ccb7ed1466fee84a8a128fe52cfb9d996578308db0b919190fbfc",
+    "riscv_lsu.v": "58d2e2ce8452c54d3e37f1057015bc1c5b6122cf35473399e19359ff1d6fc440",
+    "riscv_core.v": "1b12b2474db2b04491330ae5e5215408ca8bc0b32448915e57a6f79cba0d0d3f",
+    "riscv_exec.v": "6d000bde36b75af65d78c971dea53fd5c86826a1ef3dfc026b1719e3227466d8",
+    "riscv_issue.v": "733c5416cfe3d728a4579ef453fc8dee576d0c4fb8eb4f2fb424ca26b2654f02",
+    "constraint.sdc": "0f997aec8aee06fb57bf60463d0ed8146042978b9cfda882c40cefa095fc33e1",
+    "riscv_regfile.v": "1b8389750c2a2b492dead477989c7564d7eb2998dec3cb89075e4c4edb87f3db"
+  },
+  "model_sha256": "6984bed2e3381d6a6caa33e5943202d5815f84ef572ec6ebc6cd7998383fdf76",
+  "timing_policy": "2.0 ns period and 0.4 ns IO fixed before labels; no relaxation or model tuning",
+  "user_confirmed_no_prior_use": true
+}

@@ -1,0 +1,11 @@
+{
+  "reason": "Restore original constant connections absent from OpenROAD Verilog export",
+  "original_export_sha256": "fbce91f875de08f572e82a132af971209b80de1cb268e27a1a919c79cecf5f36",
+  "reference_sha256": "9d12538a7f831c10b952c7685746660f0753a7ba6e62748010a34b5223164bb0",
+  "candidate_sha256": "5b66885a47d88ccbe988f5cefe2fd4bd1f62f5a292213a12cbff70fe33a6e637",
+  "changes": [
+    "_48893_.D restored to zero",
+    "16 constant output bits restored"
+  ],
+  "equivalence": "NOT YET CHECKED"
+}

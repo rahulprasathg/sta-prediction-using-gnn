@@ -1,0 +1,15 @@
+
+-- Executing script file `/home/rahul/fyp/results/external_validation_v1/fft64/rename.ys' --
+
+1. Executing Verilog-2005 frontend: /home/rahul/fyp/results/external_validation_v1/fft64/mapped.v
+Parsing Verilog input from `/home/rahul/fyp/results/external_validation_v1/fft64/mapped.v' to AST representation.
+Generating RTLIL representation for module `\fft_64p_16b_top'.
+Successfully finished Verilog frontend.
+Renaming module \fft_64p_16b_top to \fft64.
+
+2. Executing Verilog backend.
+
+2.1. Executing BMUXMAP pass.
+
+2.2. Executing DEMUXMAP pass.
+Dumping module `\fft64'.

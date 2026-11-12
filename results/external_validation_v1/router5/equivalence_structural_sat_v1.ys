@@ -1,0 +1,5 @@
+read_rtlil /home/rahul/fyp/results/external_validation_v1/router5/equivalence_structural_v1.il
+hierarchy -top equiv
+equiv_simple -short
+write_rtlil /home/rahul/fyp/results/external_validation_v1/router5/equivalence_structural_sat_v1.il
+equiv_status -assert

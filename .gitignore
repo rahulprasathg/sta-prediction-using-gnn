@@ -49,3 +49,12 @@ __pycache__/
 /results/independent_validation_v1/functional/*/test.vvp
 /results/independent_validation_v1/*/mapped.json
 /results/independent_validation_v1/*/connectivity_yosys.json
+
+# Website generated files
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+frontend/.env.local
+*.before-*
+.venv/

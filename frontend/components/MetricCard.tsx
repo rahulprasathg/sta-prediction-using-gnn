@@ -1,0 +1,1 @@
+export default function MetricCard({label,value,detail}:{label:string;value:string;detail:string}){return <div className="card" style={{padding:22}}><div className="muted" style={{fontSize:13}}>{label}</div><div style={{fontSize:30,fontWeight:850,margin:"10px 0 5px"}}>{value}</div><div className="muted" style={{fontSize:12}}>{detail}</div></div>}

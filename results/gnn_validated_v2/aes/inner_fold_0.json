@@ -1,0 +1,127 @@
+{
+  "provenance": {
+    "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+    "protocol_sha256": "d2b2436a5b0276788e9c3fde1637fd7a38475e4714eb0a9e09fb9781953e0f4f",
+    "graph_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+    "source_hashes": {
+      "gnn_data.py": "8b4f909ed36a78da67eb720c8b819a9e1bfc39cca7306eaf0fe901a54a347a82",
+      "gnn_model.py": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+      "train_gnn_validated.py": "bace6334f70e21ed9c08e5bbdec5b1aa4484c8e72b17cc525315db9f2c004627"
+    },
+    "torch": "2.9.1+cu128",
+    "pyg": "2.8.1",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "seconds": 61.571698583,
+  "history": [
+    {
+      "inner_fold": 0,
+      "epoch": 100,
+      "train_mse_ns2": 0.017488107947586366,
+      "train_designs": [
+        "ethmac",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s400",
+        "s510",
+        "spi"
+      ],
+      "validation_designs": [
+        "dynamic_node",
+        "fifo",
+        "s386",
+        "uart"
+      ],
+      "validation_mae_ns": {
+        "dynamic_node": 0.45295199808648784,
+        "fifo": 0.22791860105263476,
+        "s386": 0.1417700225903438,
+        "uart": 0.16590194453685841
+      }
+    },
+    {
+      "inner_fold": 0,
+      "epoch": 200,
+      "train_mse_ns2": 0.005607469455946218,
+      "train_designs": [
+        "ethmac",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s400",
+        "s510",
+        "spi"
+      ],
+      "validation_designs": [
+        "dynamic_node",
+        "fifo",
+        "s386",
+        "uart"
+      ],
+      "validation_mae_ns": {
+        "dynamic_node": 0.3932683653376386,
+        "fifo": 0.23228664760245274,
+        "s386": 0.15837349289013786,
+        "uart": 0.11587709908079592
+      }
+    },
+    {
+      "inner_fold": 0,
+      "epoch": 400,
+      "train_mse_ns2": 0.002343558280186231,
+      "train_designs": [
+        "ethmac",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s400",
+        "s510",
+        "spi"
+      ],
+      "validation_designs": [
+        "dynamic_node",
+        "fifo",
+        "s386",
+        "uart"
+      ],
+      "validation_mae_ns": {
+        "dynamic_node": 0.2982838500140071,
+        "fifo": 0.13562229334327386,
+        "s386": 0.14511512538836552,
+        "uart": 0.16569660895936034
+      }
+    },
+    {
+      "inner_fold": 0,
+      "epoch": 800,
+      "train_mse_ns2": 0.0010752820273069732,
+      "train_designs": [
+        "ethmac",
+        "gcd",
+        "jpeg",
+        "s298",
+        "s344",
+        "s400",
+        "s510",
+        "spi"
+      ],
+      "validation_designs": [
+        "dynamic_node",
+        "fifo",
+        "s386",
+        "uart"
+      ],
+      "validation_mae_ns": {
+        "dynamic_node": 0.3004043097167148,
+        "fifo": 0.09276003882523218,
+        "s386": 0.14256369903271013,
+        "uart": 0.18984649522862532
+      }
+    }
+  ]
+}

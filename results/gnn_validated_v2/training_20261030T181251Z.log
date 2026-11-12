@@ -1,0 +1,183 @@
+PASS: all nested splits, preprocessing isolation and GPU optimizer smoke test
+aes seed=42: already complete
+aes seed=43: already complete
+aes seed=44: already complete
+dynamic_node seed=42: already complete
+dynamic_node seed=43: already complete
+dynamic_node seed=44: already complete
+ethmac seed=42: already complete
+ethmac seed=43: already complete
+ethmac seed=44: already complete
+fifo seed=42: already complete
+fifo seed=43: already complete
+fifo seed=44: already complete
+gcd seed=42: already complete
+gcd seed=43: already complete
+gcd seed=44: already complete
+jpeg seed=42: already complete
+jpeg seed=43: already complete
+jpeg seed=44: already complete
+s298 seed=42: already complete
+s298 seed=43: already complete
+s298 seed=44: already complete
+s344 refit seed=42 epoch=100/800
+s344 refit seed=42 epoch=200/800
+s344 refit seed=42 epoch=300/800
+s344 refit seed=42 epoch=400/800
+s344 refit seed=42 epoch=500/800
+s344 refit seed=42 epoch=600/800
+s344 refit seed=42 epoch=700/800
+s344 refit seed=42 epoch=800/800
+s344 seed=42: SAVED
+s344 refit seed=43 epoch=100/800
+s344 refit seed=43 epoch=200/800
+s344 refit seed=43 epoch=300/800
+s344 refit seed=43 epoch=400/800
+s344 refit seed=43 epoch=500/800
+s344 refit seed=43 epoch=600/800
+s344 refit seed=43 epoch=700/800
+s344 refit seed=43 epoch=800/800
+s344 seed=43: SAVED
+s344 refit seed=44 epoch=100/800
+s344 refit seed=44 epoch=200/800
+s344 refit seed=44 epoch=300/800
+s344 refit seed=44 epoch=400/800
+s344 refit seed=44 epoch=500/800
+s344 refit seed=44 epoch=600/800
+s344 refit seed=44 epoch=700/800
+s344 refit seed=44 epoch=800/800
+s344 seed=44: SAVED
+s386 inner=0 epoch=100 validation macro MAE=0.165440
+s386 inner=0 epoch=200 validation macro MAE=0.159776
+s386 inner=0 epoch=300 training RMSE=0.054017
+s386 inner=0 epoch=400 validation macro MAE=0.167274
+s386 inner=0 epoch=500 training RMSE=0.040780
+s386 inner=0 epoch=600 training RMSE=0.035851
+s386 inner=0 epoch=700 training RMSE=0.035037
+s386 inner=0 epoch=800 validation macro MAE=0.165203
+s386 inner=1 epoch=100 validation macro MAE=0.187535
+s386 inner=1 epoch=200 validation macro MAE=0.180356
+s386 inner=1 epoch=300 training RMSE=0.056677
+s386 inner=1 epoch=400 validation macro MAE=0.157324
+s386 inner=1 epoch=500 training RMSE=0.042800
+s386 inner=1 epoch=600 training RMSE=0.037452
+s386 inner=1 epoch=700 training RMSE=0.038286
+s386 inner=1 epoch=800 validation macro MAE=0.135516
+s386 inner=2 epoch=100 validation macro MAE=0.160189
+s386 inner=2 epoch=200 validation macro MAE=0.177899
+s386 inner=2 epoch=300 training RMSE=0.042681
+s386 inner=2 epoch=400 validation macro MAE=0.171577
+s386 inner=2 epoch=500 training RMSE=0.028787
+s386 inner=2 epoch=600 training RMSE=0.024871
+s386 inner=2 epoch=700 training RMSE=0.024280
+s386 inner=2 epoch=800 validation macro MAE=0.176751
+s386: SELECTED 800 epochs using inner validation only
+s386 refit seed=42 epoch=100/800
+s386 refit seed=42 epoch=200/800
+s386 refit seed=42 epoch=300/800
+s386 refit seed=42 epoch=400/800
+s386 refit seed=42 epoch=500/800
+s386 refit seed=42 epoch=600/800
+s386 refit seed=42 epoch=700/800
+s386 refit seed=42 epoch=800/800
+s386 seed=42: SAVED
+s386 refit seed=43 epoch=100/800
+s386 refit seed=43 epoch=200/800
+s386 refit seed=43 epoch=300/800
+s386 refit seed=43 epoch=400/800
+s386 refit seed=43 epoch=500/800
+s386 refit seed=43 epoch=600/800
+s386 refit seed=43 epoch=700/800
+s386 refit seed=43 epoch=800/800
+s386 seed=43: SAVED
+s386 refit seed=44 epoch=100/800
+s386 refit seed=44 epoch=200/800
+s386 refit seed=44 epoch=300/800
+s386 refit seed=44 epoch=400/800
+s386 refit seed=44 epoch=500/800
+s386 refit seed=44 epoch=600/800
+s386 refit seed=44 epoch=700/800
+s386 refit seed=44 epoch=800/800
+s386 seed=44: SAVED
+s400 inner=0 epoch=100 validation macro MAE=0.159864
+s400 inner=0 epoch=200 validation macro MAE=0.156585
+s400 inner=0 epoch=300 training RMSE=0.053523
+s400 inner=0 epoch=400 validation macro MAE=0.157727
+s400 inner=0 epoch=500 training RMSE=0.038745
+s400 inner=0 epoch=600 training RMSE=0.035607
+s400 inner=0 epoch=700 training RMSE=0.033491
+s400 inner=0 epoch=800 validation macro MAE=0.159572
+s400 inner=1 epoch=100 validation macro MAE=0.187639
+s400 inner=1 epoch=200 validation macro MAE=0.182128
+s400 inner=1 epoch=300 training RMSE=0.056244
+s400 inner=1 epoch=400 validation macro MAE=0.167253
+s400 inner=1 epoch=500 training RMSE=0.041117
+s400 inner=1 epoch=600 training RMSE=0.037149
+s400 inner=1 epoch=700 training RMSE=0.048446
+s400 inner=1 epoch=800 validation macro MAE=0.155336
+s400 inner=2 epoch=100 validation macro MAE=0.191274
+s400 inner=2 epoch=200 validation macro MAE=0.201744
+s400 inner=2 epoch=300 training RMSE=0.042018
+s400 inner=2 epoch=400 validation macro MAE=0.191027
+s400 inner=2 epoch=500 training RMSE=0.030563
+s400 inner=2 epoch=600 training RMSE=0.025207
+s400 inner=2 epoch=700 training RMSE=0.024703
+s400 inner=2 epoch=800 validation macro MAE=0.191368
+s400: SELECTED 800 epochs using inner validation only
+s400 refit seed=42 epoch=100/800
+s400 refit seed=42 epoch=200/800
+s400 refit seed=42 epoch=300/800
+s400 refit seed=42 epoch=400/800
+s400 refit seed=42 epoch=500/800
+s400 refit seed=42 epoch=600/800
+s400 refit seed=42 epoch=700/800
+s400 refit seed=42 epoch=800/800
+s400 seed=42: SAVED
+s400 refit seed=43 epoch=100/800
+s400 refit seed=43 epoch=200/800
+s400 refit seed=43 epoch=300/800
+s400 refit seed=43 epoch=400/800
+s400 refit seed=43 epoch=500/800
+s400 refit seed=43 epoch=600/800
+s400 refit seed=43 epoch=700/800
+s400 refit seed=43 epoch=800/800
+s400 seed=43: SAVED
+s400 refit seed=44 epoch=100/800
+s400 refit seed=44 epoch=200/800
+s400 refit seed=44 epoch=300/800
+s400 refit seed=44 epoch=400/800
+s400 refit seed=44 epoch=500/800
+s400 refit seed=44 epoch=600/800
+s400 refit seed=44 epoch=700/800
+s400 refit seed=44 epoch=800/800
+s400 seed=44: SAVED
+s510 inner=0 epoch=100 validation macro MAE=0.165020
+s510 inner=0 epoch=200 validation macro MAE=0.157190
+s510 inner=0 epoch=300 training RMSE=0.057147
+s510 inner=0 epoch=400 validation macro MAE=0.157391
+s510 inner=0 epoch=500 training RMSE=0.042334
+s510 inner=0 epoch=600 training RMSE=0.036418
+s510 inner=0 epoch=700 training RMSE=0.033467
+s510 inner=0 epoch=800 validation macro MAE=0.158436
+s510 inner=1 epoch=100 validation macro MAE=0.193832
+s510 inner=1 epoch=200 validation macro MAE=0.177851
+s510 inner=1 epoch=300 training RMSE=0.056459
+s510 inner=1 epoch=400 validation macro MAE=0.153842
+s510 inner=1 epoch=500 training RMSE=0.041625
+s510 inner=1 epoch=600 training RMSE=0.037568
+s510 inner=1 epoch=700 training RMSE=0.040899
+s510 inner=1 epoch=800 validation macro MAE=0.147481
+s510 inner=2 epoch=100 validation macro MAE=0.202733
+s510 inner=2 epoch=200 validation macro MAE=0.212201
+s510 inner=2 epoch=300 training RMSE=0.042091
+s510 inner=2 epoch=400 validation macro MAE=0.205495
+s510 inner=2 epoch=500 training RMSE=0.029386
+s510 inner=2 epoch=600 training RMSE=0.025355
+s510 inner=2 epoch=700 training RMSE=0.022986
+s510 inner=2 epoch=800 validation macro MAE=0.206109
+s510: SELECTED 800 epochs using inner validation only
+s510 refit seed=42 epoch=100/800
+s510 refit seed=42 epoch=200/800
+s510 refit seed=42 epoch=300/800
+s510 refit seed=42 epoch=400/800
+s510 refit seed=42 epoch=500/800

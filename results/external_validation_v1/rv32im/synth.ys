@@ -1,0 +1,8 @@
+read_verilog -I/home/rahul/fyp/validation/external_v1/rv32im /home/rahul/fyp/validation/external_v1/rv32im/riscv_csr_regfile.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_multiplier.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_pipe_ctrl.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_xilinx_2r1w.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_decoder.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_alu.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_decode.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_defs.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_mmu.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_fetch.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_csr.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_divider.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_lsu.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_core.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_exec.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_issue.v /home/rahul/fyp/validation/external_v1/rv32im/riscv_regfile.v
+hierarchy -check -top riscv_core
+synth -flatten -top riscv_core
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+clean
+write_verilog -noattr /home/rahul/fyp/results/external_validation_v1/rv32im/mapped.v
+stat

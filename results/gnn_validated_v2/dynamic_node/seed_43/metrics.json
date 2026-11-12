@@ -1,0 +1,51 @@
+{
+  "provenance": {
+    "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+    "protocol_sha256": "d2b2436a5b0276788e9c3fde1637fd7a38475e4714eb0a9e09fb9781953e0f4f",
+    "graph_manifest_sha256": "207ead73957b8450cb3baa4ffb7cae1091a78d9d785ba488ce3ec32a3b173712",
+    "source_hashes": {
+      "gnn_data.py": "8b4f909ed36a78da67eb720c8b819a9e1bfc39cca7306eaf0fe901a54a347a82",
+      "gnn_model.py": "2c69edcfe7a04c1e9f95dfc3a57f8e6b80d104022066473605a584a24fe7332d",
+      "train_gnn_validated.py": "bace6334f70e21ed9c08e5bbdec5b1aa4484c8e72b17cc525315db9f2c004627"
+    },
+    "torch": "2.9.1+cu128",
+    "pyg": "2.8.1",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "test_design": "dynamic_node",
+  "seed": 43,
+  "epochs": 800,
+  "train_designs": [
+    "aes",
+    "ethmac",
+    "fifo",
+    "gcd",
+    "jpeg",
+    "s298",
+    "s344",
+    "s386",
+    "s400",
+    "s510",
+    "spi",
+    "uart"
+  ],
+  "test_endpoints": 2588,
+  "architecture": {
+    "input_dim": 106,
+    "constraint_dim": 3,
+    "hidden_dim": 64,
+    "num_layers": 3
+  },
+  "fit_seconds": 73.18161205900003,
+  "peak_training_allocated_gpu_mib": 229.14453125,
+  "fit_timing_scope": "Cached GPU graph training, excludes preparation and evaluation",
+  "gnn": {
+    "mae_ns": 0.24884066704668253,
+    "rmse_ns": 0.2902788101506032,
+    "p95_absolute_error_ns": 0.5337423733901978,
+    "max_absolute_error_ns": 0.9147708541870118,
+    "mean_signed_error_ns": -0.22266284505414446
+  },
+  "saved_weight_prediction_check": "passed"
+}

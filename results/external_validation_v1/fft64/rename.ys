@@ -1,0 +1,3 @@
+read_verilog /home/rahul/fyp/results/external_validation_v1/fft64/mapped.v
+rename fft_64p_16b_top fft64
+write_verilog -noattr /home/rahul/fyp/results/external_validation_v1/fft64/flow_input.v

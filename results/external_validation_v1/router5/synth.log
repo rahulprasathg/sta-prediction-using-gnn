@@ -1,0 +1,10 @@
+
+-- Executing script file `/home/rahul/fyp/results/external_validation_v1/router5/synth.ys' --
+
+1. Executing Verilog-2005 frontend: /home/rahul/fyp/validation/external_v1/router5/converted.v
+Parsing Verilog input from `/home/rahul/fyp/validation/external_v1/router5/converted.v' to AST representation.
+Generating RTLIL representation for module `\round_robin_arbiter'.
+Generating RTLIL representation for module `\separable_input_first_allocator'.
+Generating RTLIL representation for module `\circular_buffer'.
+Warning: Replacing memory \memory with list of registers. See /home/rahul/fyp/validation/external_v1/router5/converted.v:249
+/home/rahul/fyp/validation/external_v1/router5/converted.v:270: ERROR: Invalid array access.

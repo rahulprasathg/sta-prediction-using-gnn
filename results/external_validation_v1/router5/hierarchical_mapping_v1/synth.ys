@@ -1,0 +1,10 @@
+read_verilog /home/rahul/fyp/validation/external_v1/router5/converted_compat.v
+hierarchy -check -top external_router
+synth -top external_router
+dfflibmap -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+abc -liberty /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+clean
+flatten
+opt_clean
+write_verilog -noattr /home/rahul/fyp/results/external_validation_v1/router5/hierarchical_mapping_v1/mapped.v
+stat
