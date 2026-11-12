@@ -1,0 +1,9 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/fft64/flow_input.v
+hierarchy -check -top fft64
+rename -hide fft64/c:*
+prep -top fft64 -flatten
+rename fft64 gold
+select -clear
+select gold
+write_rtlil -selected /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/gold.il

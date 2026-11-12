@@ -1,0 +1,11 @@
+{
+  "change": "Restore original exceptions[3] constant zero",
+  "reference_sha256": "5c4d8a4eb4553cdcd7e574cce1a9c6cd4500d012dd1ea39674a6e8735e456521",
+  "original_export_sha256": "5019bdbf7ceb48230f9baa03454cae15704007f0b1dcda605b89ec545c3c9c6a",
+  "candidate_sha256": "7f03bed8ada2e9293e73d0b0881d274b5ec4cefe9b0f9c1e61034487d113c490",
+  "proof_script_sha256": "c3773fafe0f14267a3ce48dca95fec476f6b48316a4a368b668ed33450af4a1c",
+  "proof_log_sha256": "4b9988cd19843e62c36d238256f6096b770b772333da5803635ea52055d8361f",
+  "returncode": 0,
+  "seconds": 17.4,
+  "equivalence_passed": true
+}

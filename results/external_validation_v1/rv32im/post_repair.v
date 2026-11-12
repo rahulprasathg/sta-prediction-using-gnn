@@ -107964,7 +107964,7 @@ module rv32im (clk_i,
     .CK(clk_i),
     .Q(\u_csr.branch_target_q [31]),
     .QN(_00304_));
- DFFS_X2 _48893_ (.D(zero_),
+ DFFS_X2 _48893_ (.D(1'h0),
     .SN(_00968_),
     .CK(clk_i),
     .Q(\u_csr.reset_q ),
@@ -117784,4 +117784,10 @@ module rv32im (clk_i,
  assign mem_d_flush_o = \u_lsu.mem_flush_q ;
  assign mem_d_invalidate_o = \u_lsu.mem_invalidate_q ;
  assign mem_d_writeback_o = \u_lsu.mem_writeback_q ;
+
+  assign mem_d_req_tag_o = 11'h000;
+  assign mem_i_invalidate_o = 1'b0;
+  assign mem_d_addr_o[1:0] = 2'b00;
+  assign mem_i_pc_o[1:0] = 2'b00;
+
 endmodule

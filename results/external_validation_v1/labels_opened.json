@@ -1,0 +1,6 @@
+{
+  "created_utc": "2026-11-12T15:11:25.587483+00:00",
+  "prediction_seal_sha256": "3fbe5429ade3d09aeb3a22b4477dfbb26067c0de5c58c4c68c93671cab81ee7d",
+  "reference_method_lock_sha256": "9d6cbfebd06ab26e83b9c478455b0983ec5fa8d3772ef9ec8198c0ec2ed32b6b",
+  "rule": "External labels opened after both models were sealed; no subsequent tuning or model selection"
+}

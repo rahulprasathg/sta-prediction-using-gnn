@@ -1,0 +1,15 @@
+Reusing prepare_gold
+Starting prepare_gate_all_v2
+prepare_gate_all_v2: {"returncode": 0, "seconds": 110.8, "log_sha256": "8585488f9b2eaec1b590a5fb6a28046e596b2bec828768ec04d62823688cbf19", "script_sha256": "48383e385c3d636352633c08c1f69dac885ca124f7d7e438dd1cf9cd537f74db"}
+Starting structure
+structure: {"returncode": 0, "seconds": 37.8, "log_sha256": "58b450ebb6e93530482b80e26deb4aa81ea699d3bc34ab9fceb89785e45f0a9b", "script_sha256": "bd03d73ebe6fa0ecba2a3d66220b515532dcb1ae430a739aaa99bf54995d8ca3"}
+  Of those cells 8413 are proven and 77579 are unproven.
+Starting short_sat
+short_sat: {"returncode": -15, "seconds": 157.1, "log_sha256": "532aae15d9edde841f8debb468168cf3e2fe6ec40506f5d1fda2749ed05dce3d", "script_sha256": "4a29c05bcecb8277f2b1be392ff31634ba9e344f47a3647f59a1a59106af7f32"}
+Traceback (most recent call last):
+  File "/mnt/c/Users/rahul/OneDrive/Documents/ChatGPT/Preds of STA/external_validation/finish_fft_proof.py", line 61, in <module>
+    stage('short_sat', f'read_rtlil {A / "structure.il"}\nhierarchy -top equiv\n'
+  File "/mnt/c/Users/rahul/OneDrive/Documents/ChatGPT/Preds of STA/external_validation/finish_fft_proof.py", line 48, in stage
+    assert code == 0, f'{name} failed; see {log}'
+           ^^^^^^^^^
+AssertionError: short_sat failed; see /home/rahul/fyp/results/external_validation_v1/fft64/proof_constants_v2/short_sat.log

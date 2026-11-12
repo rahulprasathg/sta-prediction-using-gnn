@@ -1,0 +1,9 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/rv32im/flow_input.v
+hierarchy -check -top rv32im
+rename -hide rv32im/c:*
+prep -top rv32im -flatten
+rename rv32im gold
+select -clear
+select gold
+write_rtlil -selected /home/rahul/fyp/results/external_validation_v1/rv32im/proof_constants_v2/gold.il

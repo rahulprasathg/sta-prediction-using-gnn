@@ -1,0 +1,13 @@
+{
+  "design": "fft64",
+  "labels_read": false,
+  "training_performed": false,
+  "members": 39,
+  "endpoints": 6462,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "input_lock_sha256": "92f6dfa778df69dea4874d2ebf91f5715ae4295517381e65501e69d75e936b51",
+  "input_graph_sha256": "2acef57a7bdb61acc0e557ea8128c8bdc7a7d39a1e15c2f5207802ed1c2e5a4a",
+  "predictions_sha256": "d43056364903ce02415feabca81e34b201a3fa961b0b706a83bd9238c123c3c8",
+  "member_predictions_sha256": "d8cad0b4a844cc92cec0199cfe6c3f850d0a02a19570617280201fdcab0f2347",
+  "evaluation_scope": "prospective"
+}

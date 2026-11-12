@@ -1,0 +1,16 @@
+{
+  "reason": "Restore original constant-zero exceptions[3] lost during OpenROAD export",
+  "effective_netlist": "/home/rahul/fyp/results/external_validation_v1/fma32/post_repair_constants_v1.v",
+  "reference_extraction_policy": "Use this same corrected netlist for later OpenSTA reference extraction",
+  "model_or_feature_algorithm_changes": false,
+  "hashes": {
+    "/home/rahul/fyp/results/external_validation_v1/fma32/flow_input.v": "5c4d8a4eb4553cdcd7e574cce1a9c6cd4500d012dd1ea39674a6e8735e456521",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/post_repair.v": "5019bdbf7ceb48230f9baa03454cae15704007f0b1dcda605b89ec545c3c9c6a",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/post_repair_constants_v1.v": "7f03bed8ada2e9293e73d0b0881d274b5ec4cefe9b0f9c1e61034487d113c490",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/equivalence_constants_v1.ys": "c3773fafe0f14267a3ce48dca95fec476f6b48316a4a368b668ed33450af4a1c",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/equivalence_constants_v1.log": "4b9988cd19843e62c36d238256f6096b770b772333da5803635ea52055d8361f",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/constant_restoration_v1_audit.json": "c876c623908cde7f5b191319d94277d13320b6f3de8087629e4d2442df37df66",
+    "/home/rahul/fyp/scripts/external_validation/predict_fma32_restored_v1.py": "795270ef4e9e10cc35a038f708cf28c93243ae253ae50e7d737a14160b77ab99",
+    "/home/rahul/fyp/results/external_validation_v1/constant_endpoint_policy_v1.json": "5fda78488ef38e0b6c22b42061dec066d00961d1106e5680ac219ef2a3664496"
+  }
+}

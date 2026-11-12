@@ -1,0 +1,28 @@
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/fma32/flow_input.v
+hierarchy -check -top fma32
+rename -hide fma32/c:*
+prep -top fma32 -flatten
+rename fma32 gold
+design -stash gold
+read_liberty -ignore_miss_func /home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib
+read_verilog /home/rahul/fyp/results/external_validation_v1/fma32/post_repair_constants_v1.v
+hierarchy -check -top fma32
+rename -hide fma32/c:*
+prep -top fma32 -flatten
+rename fma32 gate
+design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+opt_expr
+opt_merge
+opt_clean
+equiv_struct -fwd -icells -maxiter 20
+opt_clean
+write_rtlil /home/rahul/fyp/results/external_validation_v1/fma32/equivalence_constants_structural_v1.il
+equiv_simple -short
+write_rtlil /home/rahul/fyp/results/external_validation_v1/fma32/equivalence_constants_sat_v1.il
+equiv_simple
+equiv_status -assert

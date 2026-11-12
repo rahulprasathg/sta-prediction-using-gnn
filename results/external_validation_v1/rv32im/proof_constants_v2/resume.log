@@ -1,0 +1,22 @@
+Starting prepare_gold
+prepare_gold: {"returncode": 0, "seconds": 18.4, "log_sha256": "c21dc4d3364ea7fe15663510aa435f66987998a0ce98bc75bde3ac7c9e30ebcf", "script_sha256": "36e97a616c53e09a1945be41ff7c564ac179f17191f4e9b49e83aff00440f4bd"}
+Starting prepare_gate_all_v2
+prepare_gate_all_v2: {"returncode": 0, "seconds": 25.3, "log_sha256": "f690e800bc758c93c92201dc2111b68d921c7652a7342289fc5561bd058f5df7", "script_sha256": "5795c6df1f045f01ac3e90182d157c734cb959546e9ad050f5c6162533703876"}
+Starting structure
+structure: {"returncode": 0, "seconds": 7.5, "log_sha256": "e87892db3164bb1c056942257cbb829809ef32f77d38f6f01a5d93f4095b6718", "script_sha256": "6840ffb4c9d439f73f873973e632da2bb0fe83b9197c3fda28e89b1743f68814"}
+  Of those cells 4 are proven and 23814 are unproven.
+Starting simplify_v3
+simplify_v3: {"returncode": 0, "seconds": 20.3, "log_sha256": "17e1cf4a10d3176c92230d13ecd7fafa299f9720c2cdb2a1e1ced781b7757b8d", "script_sha256": "f49617a0133b834d1283c01fac1f6f7d2181d1748b678da22ce7babd1e4d3101"}
+  Of those cells 26579 are proven and 0 are unproven.
+  Equivalence successfully proven!
+Starting short_sat_v3
+short_sat_v3: {"returncode": 0, "seconds": 3.5, "log_sha256": "4f1e8bb478fe311cb2b8b1d4fca4c27cb311ce97b8f81ee661cb78180d8c5778", "script_sha256": "b5801d4c3c37003aaa33f6211ffcaf8f60b0b9d6f148eec306d1330217ba0478"}
+Proved 0 previously unproven $equiv cells.
+  Of those cells 26579 are proven and 0 are unproven.
+  Equivalence successfully proven!
+Starting final_sat_v3
+final_sat_v3: {"returncode": 0, "seconds": 2.9, "log_sha256": "f33d40508b1de48b0f47d7258f21a9f40f713a457ffc8c6650578e98f7e2f5ca", "script_sha256": "fdcc3beac2c7e882c785c0e175164ce0c5193ca7633f1a1b22f9e68517d26db8"}
+Proved 0 previously unproven $equiv cells.
+  Of those cells 26579 are proven and 0 are unproven.
+  Equivalence successfully proven!
+RV32IM CORRECTED NETLIST EQUIVALENCE PASSED

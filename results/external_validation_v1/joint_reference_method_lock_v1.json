@@ -1,0 +1,24 @@
+{
+  "prediction_seal_sha256": "3fbe5429ade3d09aeb3a22b4477dfbb26067c0de5c58c4c68c93671cab81ee7d",
+  "reference_rule": "Maximum-delay register-D setup and output-delay checks; no reset/set or minimum-delay checks",
+  "coverage_rule": "Exact endpoint equality with sealed predictions; report every excluded check",
+  "hashes": {
+    "/home/rahul/fyp/scripts/external_validation/extract_joint_references_v1.py": "27cc2caee703847fc447e411ac558642e56c7383b5f31acab244989f8b086b33",
+    "/home/rahul/fyp/results/external_validation_v1/joint_prediction_seal_v1.json": "3fbe5429ade3d09aeb3a22b4477dfbb26067c0de5c58c4c68c93671cab81ee7d",
+    "/home/rahul/OpenSTA/build/sta": "c0cce0fe28259dadae9657aae29111629db9277f7e3ec1b1845b650159e8510f",
+    "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+    "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a",
+    "/home/rahul/fyp/results/external_validation_v1/rv32im/post_repair.v": "c36f63df3bec9728aa3ba3422ed9c003c4291bf14b6d545e14551a01179dbb3c",
+    "/home/rahul/fyp/results/external_validation_v1/rv32im/constraint.sdc": "a7ce7ac174434c97235679bca44eb83bd7907377b3e0628515c6d2337bc6294d",
+    "/home/rahul/fyp/results/external_validation_v1/rv32im/post_repair.spef": "8a3463cc860f407630d43f1ad7fb678955e7a9b273a3a504ed096fe7f3f76180",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/post_repair.v": "3adbba273cbb4679d18e1c789b461017d8c69ad66ddb0020ec6abee5ef60b81c",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/constraint.sdc": "b0ebb95d619b7069bb48b7641a8fd6da6d9f50cea3c4a0b2d7b35cc6ed217368",
+    "/home/rahul/fyp/results/external_validation_v1/fft64/post_repair.spef": "5cb43649847800fedf828479695c53904b72817807d9292b94156d06a014658a",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/post_repair_constants_v1.v": "7f03bed8ada2e9293e73d0b0881d274b5ec4cefe9b0f9c1e61034487d113c490",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/constraint.sdc": "04964ce54704956c5b2ad6002bd47e8f0bfc716315187c83c24441802014a2e3",
+    "/home/rahul/fyp/results/external_validation_v1/fma32/post_repair.spef": "c71411a6453bd65df0753a58ed9f562ca29e26f285d7eebca4a843dad51c901c",
+    "/home/rahul/fyp/results/external_validation_v1/router5/post_repair.v": "2333bdc2201427f545e3ea4336c10ce1ab9c23e3edc5d9d33c791e5174cab136",
+    "/home/rahul/fyp/results/external_validation_v1/router5/constraint.sdc": "30308c895aac92a1004e23ee533ebc31aede1acc86411f0dbe7a4bc211aedc0b",
+    "/home/rahul/fyp/results/external_validation_v1/router5/post_repair.spef": "fa4158a0ec1f050aa3e1b37eb2c7b39a042910956eefd37c82bb68fd426f068e"
+  }
+}

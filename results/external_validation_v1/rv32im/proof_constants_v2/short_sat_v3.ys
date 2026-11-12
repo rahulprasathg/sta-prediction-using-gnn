@@ -1,0 +1,5 @@
+read_rtlil /home/rahul/fyp/results/external_validation_v1/rv32im/proof_constants_v2/simplify_v3.il
+hierarchy -top equiv
+equiv_simple -short
+write_rtlil /home/rahul/fyp/results/external_validation_v1/rv32im/proof_constants_v2/short_sat_v3.il
+equiv_status

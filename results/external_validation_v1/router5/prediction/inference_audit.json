@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-12T14:33:41.471678+00:00",
+  "coverage": {
+    "nodes": 11465,
+    "registers": 2190,
+    "eligible_endpoints": 2350,
+    "excluded_constant_outputs": [],
+    "netlist_sha256": "2333bdc2201427f545e3ea4336c10ce1ab9c23e3edc5d9d33c791e5174cab136",
+    "eligible_endpoints_before_constant_D_exclusion": 2350,
+    "excluded_constant_register_D": []
+  },
+  "physical": {
+    "mapped_sinks": 28298,
+    "cell_arcs": 134826,
+    "unreachable_endpoints": 0
+  },
+  "config": {
+    "top": "router5",
+    "clock": "clk",
+    "clocks": {
+      "clk": 2.0
+    },
+    "period": 2.0,
+    "input_delay": 0.4,
+    "output_delay": 0.4,
+    "supported_scope": "single ideal rising clock; uniform IO; benchmark_v1 electrical profile"
+  },
+  "inputs": {
+    "/home/rahul/fyp/results/external_validation_v1/router5/post_repair.v": "2333bdc2201427f545e3ea4336c10ce1ab9c23e3edc5d9d33c791e5174cab136",
+    "/home/rahul/fyp/results/external_validation_v1/router5/constraint.sdc": "30308c895aac92a1004e23ee533ebc31aede1acc86411f0dbe7a4bc211aedc0b",
+    "/home/rahul/fyp/constraints/benchmark_v1/profile.tcl": "84b804c97fb1363b6fcaef69b1d6fcb298a644aed1793890a41650368328710a",
+    "/home/rahul/fyp/results/external_validation_v1/router5/post_repair.spef": "fa4158a0ec1f050aa3e1b37eb2c7b39a042910956eefd37c82bb68fd426f068e",
+    "/home/rahul/OpenSTA/test/nangate45/Nangate45_typ.lib": "2efd0b32eb580e4e60e72fc0575bb3bc69aac907c91d908442e4ae6d7fe55895",
+    "/home/rahul/fyp/results/independent_validation_v1/deployment/model.ubj": "6984bed2e3381d6a6caa33e5943202d5815f84ef572ec6ebc6cd7998383fdf76",
+    "/home/rahul/fyp/results/independent_validation_v1/deployment/preprocessing.joblib": "3f63c4a8028b8276e9827bb6877767cc018c8af4d54f1b86c537706dc6522a09"
+  },
+  "predictions_sha256": "25b73095c9ea60405843a9744e14cdfb3ff132c5d4640d8c6286be166f48cdba",
+  "labels_read": false
+}

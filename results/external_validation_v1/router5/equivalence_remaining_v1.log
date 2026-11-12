@@ -1,0 +1,43 @@
+
+-- Executing script file `/home/rahul/fyp/results/external_validation_v1/router5/equivalence_remaining_v1.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: /home/rahul/fyp/results/external_validation_v1/router5/equivalence_structural_sat_v1.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+2.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removed 0 unused modules.
+
+3. Executing EQUIV_SIMPLE pass.
+Found 20 unproven $equiv cells (20 groups) in equiv:
+  Trying to prove $equiv for \_18507_.Z: success!
+  Trying to prove $equiv for \_18569_.A2: success!
+  Trying to prove $equiv for \_18748_.Z: success!
+  Trying to prove $equiv for \_18810_.A2: success!
+  Trying to prove $equiv for \_18989_.Z: success!
+  Trying to prove $equiv for \_19051_.A2: success!
+  Trying to prove $equiv for \_19230_.Z: success!
+  Trying to prove $equiv for \_19292_.A2: success!
+  Trying to prove $equiv for \_19474_.A2: success!
+  Trying to prove $equiv for \_19533_.A2: success!
+  Trying to prove $equiv for \_19890_.A2: success!
+  Trying to prove $equiv for \_19949_.A2: success!
+  Trying to prove $equiv for \_20128_.Z: success!
+  Trying to prove $equiv for \_20190_.A2: success!
+  Trying to prove $equiv for \_20369_.Z: success!
+  Trying to prove $equiv for \_20431_.A2: success!
+  Trying to prove $equiv for \_20610_.Z: success!
+  Trying to prove $equiv for \_20613_.A2: success!
+  Trying to prove $equiv for \_20851_.Z: success!
+  Trying to prove $equiv for \_20854_.A2: success!
+Proved 20 previously unproven $equiv cells.
+
+4. Executing EQUIV_STATUS pass.
+Found 16551 $equiv cells in equiv:
+  Of those cells 16551 are proven and 0 are unproven.
+  Equivalence successfully proven!
