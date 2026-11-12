@@ -1,0 +1,74 @@
+[
+  {
+    "model": "specialists",
+    "macro_mae_ns": 0.14469646070659153,
+    "endpoints": 19686,
+    "mae_ns": 0.16152348763919244,
+    "rmse_ns": 0.2623242713114714,
+    "within_100ps_percent": 57.61962816214569,
+    "signed_error_ns": 0.05343181850629422
+  },
+  {
+    "model": "endpoint_only",
+    "macro_mae_ns": 0.13501221275574274,
+    "endpoints": 19686,
+    "mae_ns": 0.15127919412533194,
+    "rmse_ns": 0.2554482152196032,
+    "within_100ps_percent": 60.54048562430153,
+    "signed_error_ns": 0.0552998047521704
+  },
+  {
+    "model": "prior_42",
+    "macro_mae_ns": 0.15276520373052144,
+    "endpoints": 19686,
+    "mae_ns": 0.21473855724462218,
+    "rmse_ns": 0.30217352638704015,
+    "within_100ps_percent": 30.427715127501777,
+    "signed_error_ns": 0.09680195554531403
+  },
+  {
+    "model": "blend_42",
+    "macro_mae_ns": 0.1377738452344151,
+    "endpoints": 19686,
+    "mae_ns": 0.15669718934684226,
+    "rmse_ns": 0.26058426996356215,
+    "within_100ps_percent": 60.89606827186833,
+    "signed_error_ns": 0.057768832210196866
+  },
+  {
+    "model": "prior_43",
+    "macro_mae_ns": 0.15773424552482698,
+    "endpoints": 19686,
+    "mae_ns": 0.21945765052625105,
+    "rmse_ns": 0.28195672455728277,
+    "within_100ps_percent": 25.236208473026515,
+    "signed_error_ns": -0.029597830766625647
+  },
+  {
+    "model": "blend_43",
+    "macro_mae_ns": 0.13862630661100964,
+    "endpoints": 19686,
+    "mae_ns": 0.16084616720285605,
+    "rmse_ns": 0.25880492420211965,
+    "within_100ps_percent": 57.20816824138982,
+    "signed_error_ns": 0.045128853579002766
+  },
+  {
+    "model": "prior_44",
+    "macro_mae_ns": 0.1420558192350998,
+    "endpoints": 19686,
+    "mae_ns": 0.1754070823005555,
+    "rmse_ns": 0.27190607303820347,
+    "within_100ps_percent": 53.19008432388499,
+    "signed_error_ns": 0.01978250999714674
+  },
+  {
+    "model": "blend_44",
+    "macro_mae_ns": 0.13812336747670437,
+    "endpoints": 19686,
+    "mae_ns": 0.15792952587814782,
+    "rmse_ns": 0.25923020091371984,
+    "within_100ps_percent": 58.78289139489993,
+    "signed_error_ns": 0.05006688765538013
+  }
+]

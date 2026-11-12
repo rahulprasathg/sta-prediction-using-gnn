@@ -43,13 +43,33 @@ __pycache__/
 /results/electrical_repair/benchmark_v1/dynamic_node/post_repair.spef
 /results/electrical_repair/benchmark_v1/dynamic_node/pre_repair.odb
 
+# Isolated local GPU runtime and recoverable working state
+.venv/
+.venv-gpu/
+/outputs/gpu_training.lock
+/results/gnn_l1_leaky_gpu_v1/**/resume.pt
+/results/gnn_l1_leaky_gpu_v1/**/resume.tmp
+
+/results/gnn_head_dropout_gpu_v1/**/resume.pt
+/results/gnn_head_dropout_gpu_v1/**/resume.tmp
+
+/results/gnn_head_norm_gpu_v1/**/resume.pt
+/results/gnn_head_norm_gpu_v1/**/resume.tmp
+
+/results/gnn_meanmax_gpu_v1/**/resume.pt
+/results/gnn_meanmax_gpu_v1/**/resume.tmp
+
+# Physics-assisted neural recovery states
+results/gnn_physics_gpu_v1/**/resume.pt
+results/gnn_physics_gpu_v1/**/resume.tmp
+
+# Additional validation artifacts
 # Local validation tools and private preservation audit
 /validation_tools/
 /results/independent_validation_v1/preserved_hashes.json
 /results/independent_validation_v1/functional/*/test.vvp
 /results/independent_validation_v1/*/mapped.json
 /results/independent_validation_v1/*/connectivity_yosys.json
-
 # Website generated files
 node_modules/
 frontend/.next/
@@ -57,8 +77,6 @@ frontend/out/
 frontend/*.tsbuildinfo
 frontend/.env.local
 *.before-*
-.venv/
-
 # Losslessly archived external validation artifacts; originals remain local.
 /results/external_validation_v1/fft64/post_repair.spef
 /results/external_validation_v1/fft64/post_repair.v

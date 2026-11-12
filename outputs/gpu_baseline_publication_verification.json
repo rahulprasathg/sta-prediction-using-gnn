@@ -1,0 +1,7 @@
+{
+  "commit": "ab00f7cf8d02426f4f583ab5d6ccc37de51948c9",
+  "verified_remote_files": 204,
+  "branch": "codex/gnn-standardized-cpu",
+  "head_verified": true,
+  "scope": "All newly published GPU evaluation/source/doc files match local Git blob hashes; 78 binary blob identities also verified at upload."
+}

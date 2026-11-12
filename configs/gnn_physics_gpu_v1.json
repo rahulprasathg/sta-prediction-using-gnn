@@ -1,0 +1,28 @@
+{
+  "experiment": "gnn_physics_gpu_v1",
+  "source_main": "4585f1ebcaca91f6e18ca5fa8523f03757e9be3f",
+  "baseline": "gnn_head_dropout_gpu_v1",
+  "change": "Eight label-free pin timing features plus analytic physical residual; GNN learns remaining correction",
+  "physical_feature_sha256": "29d2f7c830b493fea64131e13dc1e2dc5e8301f6297aef342bdd555bd4be10ff",
+  "graph_architecture": "3-layer 64-wide mean GraphSAGE with register boundary and endpoint skip; LeakyReLU; head dropout 0.10; constraint_dim 13",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "holdouts": 13,
+  "training_designs_per_fold": 12,
+  "checkpoint_selection": "fixed epoch 200",
+  "loss": "endpoint-weighted standardized L1",
+  "tolerance_ns": 0.1,
+  "precision": "float32",
+  "tf32": false,
+  "internal_validation": "No hyperparameter search or early stopping; smoke excludes dynamic_node entirely",
+  "no_tree_predictions": true,
+  "planned_controls": [
+    "Previous structural GNN",
+    "Physical estimate alone"
+  ],
+  "deferred_experiment": "Mean+max prepared but not launched; user redirected to latest physical XGBoost lessons"
+}

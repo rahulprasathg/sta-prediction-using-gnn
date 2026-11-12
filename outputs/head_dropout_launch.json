@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "source_commit": "486c547ca650356869fb120505e7626188374d35",
+  "launcher_pid": 4552,
+  "runtime_pid": 23916,
+  "one_job": true,
+  "verified_epoch_output": "TRAIN 42/aes epoch=100/200 loss=0.130920",
+  "gpu_utilization_percent": 44,
+  "gpu_total_used_mib": 594,
+  "focus": "dynamic_node",
+  "output": "results/gnn_head_dropout_gpu_v1",
+  "accuracy_status": "No complete candidate evaluation yet"
+}

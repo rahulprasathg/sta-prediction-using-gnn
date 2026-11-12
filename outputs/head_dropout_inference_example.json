@@ -1,0 +1,17 @@
+[
+  {
+    "design": "dynamic_node",
+    "node": "_29803_",
+    "predicted_slack_ns": 0.9749140739440918
+  },
+  {
+    "design": "dynamic_node",
+    "node": "_29804_",
+    "predicted_slack_ns": 0.6392685174942017
+  },
+  {
+    "design": "dynamic_node",
+    "node": "_29805_",
+    "predicted_slack_ns": 0.6392685174942017
+  }
+]

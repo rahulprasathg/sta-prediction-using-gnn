@@ -1,0 +1,18 @@
+{
+  "test_design": "ethmac",
+  "seed": 42,
+  "epochs": 200,
+  "learning_rate": 0.001,
+  "objectives": [
+    "mse",
+    "mae"
+  ],
+  "weighting": "equal endpoints",
+  "architecture": {
+    "input_dim": 102,
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "constraint_dim": 3
+  },
+  "selection": "Fixed pilot; no held-out early stopping or tuning. Exploratory, not a generalization claim."
+}

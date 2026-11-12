@@ -1,0 +1,9 @@
+{
+  "stage": "original long-path GPU environment installation",
+  "status": "failed, retrying at shorter user-scoped path",
+  "error": "Windows path length limit while installing setuptools pkg_resources test data",
+  "failed_environment": "C:/Users/nikhi/Documents/Codex/2026-10-30/github-plugin-github-openai-curated-remote/work/sta-prediction-using-gnn-complete/.venv-gpu",
+  "replacement_environment": "C:/Users/nikhi/Documents/Codex/gpu/sta",
+  "cpu_environment": "preserved",
+  "system_changes": []
+}

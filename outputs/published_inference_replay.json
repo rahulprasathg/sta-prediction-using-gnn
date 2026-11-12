@@ -1,0 +1,17 @@
+[
+  {
+    "design": "gcd",
+    "node": "_770_",
+    "predicted_slack_ns": 1.4008341431617737
+  },
+  {
+    "design": "gcd",
+    "node": "_771_",
+    "predicted_slack_ns": 1.3094559907913208
+  },
+  {
+    "design": "gcd",
+    "node": "_772_",
+    "predicted_slack_ns": 1.349118947982788
+  }
+]

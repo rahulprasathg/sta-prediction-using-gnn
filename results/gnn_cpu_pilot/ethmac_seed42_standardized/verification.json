@@ -1,0 +1,13 @@
+{
+  "checkpoint_reload": "passed",
+  "torch": "2.9.1+cpu",
+  "dataset_sha256": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+  "files": {
+    "preprocessing.joblib": "e823dd50848c91a9ffddfdef66f7625ee93c14fb47e82aef7683194fe7906c33",
+    "protocol.json": "cd5fbae89ee857b2a2a0637f496c0528215455d5be16649a9875c34f383c22b9",
+    "results.json": "15d7aa9404f2b04054b9f5c117c48b47323f35bff407753812cff795d5b2e0be",
+    "standardized_mse.pt": "00079f6fdb29dbfa24f561531eb8c1006bd0f7940da69c79c0368563dfc412af",
+    "standardized_mse_history.csv": "d97a144d26ec3ae44233ea5f22b68fc4ba07ba6e7700f1ec5f2062f2845cd927",
+    "standardized_mse_predictions.csv": "637db924849b46acbf3ad644d80c841aa065bd080fbfbc37c5d23e97a75a46e0"
+  }
+}

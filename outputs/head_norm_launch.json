@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "source_commit": "4000f9b79dcfe511813350f0266df340647f7544",
+  "launcher_pid": 12612,
+  "runtime_pid": 17716,
+  "one_job": true,
+  "verified_output": "TRAIN42/dynamic_node epoch100/200",
+  "gpu_utilization_percent": 48,
+  "total_used_vram_mib": 623,
+  "focus": "dynamic_node",
+  "output": "results/gnn_head_norm_gpu_v1",
+  "accuracy_status": "No complete result yet"
+}
