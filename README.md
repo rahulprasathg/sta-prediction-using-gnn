@@ -1,6 +1,30 @@
 # Timing slack prediction for VLSI circuits
 
-## Current result: 93.82% within +/-0.1 ns of OpenSTA
+## Published model results
+
+Accuracy is the percentage of endpoint slack predictions within +/-0.1 ns of OpenSTA.
+
+| Evaluation | Model | Pooled accuracy |
+|---|---|---:|
+| 13-design development holdouts, mean of seeds 42/43/44 | Structural head-dropout GNN | 59.28% +/- 2.41 percentage points |
+| 13-design development holdouts, mean of seeds 42/43/44 | Physics-assisted GNN | **95.51% +/- 1.13 percentage points** |
+| 13-design development holdouts | Physics-assisted XGBoost v8 | 93.82% |
+| Six-circuit external/deployment collection, 12,052 endpoints | Frozen XGBoost deployment model | 65.28% |
+| Same six-circuit collection | Separate 39-checkpoint GraphSAGE ensemble | 31.87% |
+
+Development GNN values are the mean and sample standard deviation across three seeds. The physics-assisted GNN scores **99.94% +/- 0.06 percentage points on dynamic_node**. Each development run excludes the evaluated design from training and preprocessing. Development circuits were repeatedly inspected, and the physical models use richer electrical inputs than the structural GNN.
+
+The six-circuit collection evaluates a separate GraphSAGE ensemble. Its 31.87% score must be attributed to that ensemble. The 95.51% physics-assisted GNN has completed saved-model validation on the development holdouts, and its fresh-circuit evaluation remains pending. The external comparison includes four circuits predicted before reference extraction and two earlier authored circuits with a retrospective GNN comparison.
+
+- [Physics-assisted GNN results, every circuit and reproduction commands](docs/GNN_PHYSICS_RESULTS.md)
+- [Structural GNN results](docs/GNN_HEAD_DROPOUT_RESULTS.md)
+- [GNN saved-model audit and Linux validation setup](validation/linux/README.md)
+- [Six-circuit external evaluation, metrics and limitations](results/external_validation_v1/VALIDATION_RESULTS.md)
+- [First two-circuit deployment evaluation](docs/INDEPENDENT_VALIDATION_V1.md)
+
+PRs #1, #3 and #4 are merged into main. These reports, model artifacts, validation/deployment code and historical XGBoost audit are available together.
+
+## XGBoost v8 development benchmark
 
 The saved **v8 physics-assisted XGBoost configuration** predicts **18,469 of 19,686 endpoints** within +/-0.1 ns across 13 accepted repaired circuits. The same fixed physics-assisted recipe evaluated across all 13 whole-design holdouts also achieves **93.817942%**. JPEG is 75.33%; a 100% entry means every endpoint is within the tolerance, not zero error.
 
@@ -81,6 +105,6 @@ Raw extraction requires the original accepted netlists/SPEF and the Nangate45 li
 - Previous fallback v7: **81.037285%**, preserved in `results/xgboost_protected_designs_v7/`.
 - Final retained v8: **93.817942%**; no retained design regressed from v7.
 - Explicit all-design training-set scores live separately in `results/xgboost_all_design_training_v1/`; they are **not** the reported holdout benchmark.
-- Original 13-design x 3-seed GNN comparison remains in `results/gnn_repaired_v1/`. Current collaborator GNN work is tracked separately in PR #1.
+- Original 13-design x 3-seed GNN comparison remains in `results/gnn_repaired_v1/`. The structural and physics-assisted GNN work from PR #1 is merged into main; reports are linked above.
 
 Before starting work, check [open issues](https://github.com/rahulprasathg/sta-prediction-using-gnn/issues) and [pull requests](https://github.com/rahulprasathg/sta-prediction-using-gnn/pulls) to avoid overlap. XGBoost history and milestones are tracked in [Issue #2](https://github.com/rahulprasathg/sta-prediction-using-gnn/issues/2). Preserve accepted artifacts; write new attempts into separate directories and record measured outcomes.
