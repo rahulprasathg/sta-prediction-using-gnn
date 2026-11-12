@@ -1,0 +1,57 @@
+{
+  "description": "Publication manifest for corrected results; original audit files preserve the run as executed.",
+  "files": {
+    "results/training_metrics_physics_v2/training_accuracy.csv": {
+      "sha256": "07510192c4f0b75f6f8e505398c744578971b164291aecd7bb5e521bf423cb6c",
+      "bytes": 246
+    },
+    "results/training_metrics_physics_v2/README.md": {
+      "sha256": "c67e7aacb77e29756bfbe9e24698bc0e0ec626ecec9b2ea048dba3025b1ca2f0",
+      "bytes": 1082
+    },
+    "results/training_metrics_physics_v2/completion_audit.json": {
+      "sha256": "e2af360704b17d55509c2dd05cd2527c66edd21d305984c7687fb3e843f9705e",
+      "bytes": 1256
+    },
+    "results/training_metrics_physics_v2/training_r2_median.png": {
+      "sha256": "bd77ef35715401c13c4e996012b8977e9e6c99285534384b27beb594678af998",
+      "bytes": 176713
+    },
+    "results/training_metrics_physics_v2/gnn_checkpoint_confusion_matrices_per_design.png": {
+      "sha256": "15612cf99f5ecbe920e72f60e80d33fcc613f8ba05c29283074c3e2ed2a53125",
+      "bytes": 243031
+    },
+    "results/training_metrics_physics_v2/metrics_per_gnn_checkpoint.csv": {
+      "sha256": "fb162dbee2556063ac1755dd24c9a7e1eb1a09f59f1c33c77ac01b81b1611c37",
+      "bytes": 2849
+    },
+    "results/training_metrics_physics_v2/metrics_pooled.csv": {
+      "sha256": "ecaf9e27e90c2edda533ae333dd920c1e39fe13ae8938e7188b1671057ae6e33",
+      "bytes": 204
+    },
+    "results/training_metrics_physics_v2/protocol.json": {
+      "sha256": "7a2fdf01b43273c174f97a297bc80e608bf563d1357abc881f6a8ac83eed9663",
+      "bytes": 15835
+    },
+    "results/training_metrics_physics_v2/training_confusion_matrices.png": {
+      "sha256": "aa240ad252925d295a7da906ee11230dcf9751149d9113564c4f8973d1736958",
+      "bytes": 83236
+    },
+    "results/training_metrics_physics_v2/xgboost_confusion_matrices_per_design.png": {
+      "sha256": "59c507c357db0cf161ec4b6c46537a35e8ca6876eaffbf135c90df405103c1a7",
+      "bytes": 229098
+    },
+    "results/training_metrics_physics_v2/xgboost_training_predictions.csv": {
+      "sha256": "58f1e1b19132039905e19f2e591bf298333e0092bd8c85b7a766a5607f24a567",
+      "bytes": 1226586
+    },
+    "results/training_metrics_physics_v2/gnn_checkpoint_training_predictions.csv.gz": {
+      "sha256": "1c709c2007bc80ebf6c2637f47a7d11ad694eeafc5a00893007ab60d81329168",
+      "bytes": 9565153
+    },
+    "results/training_metrics_physics_v2/metrics_per_design.csv": {
+      "sha256": "27cd8f11e70858ace9865d3611ea561e5480a7b4207d36543a1b535e233bf553",
+      "bytes": 1949
+    }
+  }
+}

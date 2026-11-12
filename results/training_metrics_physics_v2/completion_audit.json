@@ -1,0 +1,20 @@
+{
+  "seconds": 69.92431487399881,
+  "inputs_unchanged": true,
+  "training_performed": false,
+  "gnn_checkpoint_count": 39,
+  "xgboost_rows": 19686,
+  "gnn_prediction_rows": 708696,
+  "outputs": {
+    "gnn_checkpoint_training_predictions.csv": "02b85d2f9be79f26be988cfe3efc87f7607e372fcacbbdc520551c3a8ab846b1",
+    "training_r2_median.png": "bd77ef35715401c13c4e996012b8977e9e6c99285534384b27beb594678af998",
+    "gnn_checkpoint_confusion_matrices_per_design.png": "15612cf99f5ecbe920e72f60e80d33fcc613f8ba05c29283074c3e2ed2a53125",
+    "metrics_per_gnn_checkpoint.csv": "fb162dbee2556063ac1755dd24c9a7e1eb1a09f59f1c33c77ac01b81b1611c37",
+    "metrics_pooled.csv": "ecaf9e27e90c2edda533ae333dd920c1e39fe13ae8938e7188b1671057ae6e33",
+    "protocol.json": "7a2fdf01b43273c174f97a297bc80e608bf563d1357abc881f6a8ac83eed9663",
+    "training_confusion_matrices.png": "aa240ad252925d295a7da906ee11230dcf9751149d9113564c4f8973d1736958",
+    "xgboost_confusion_matrices_per_design.png": "59c507c357db0cf161ec4b6c46537a35e8ca6876eaffbf135c90df405103c1a7",
+    "xgboost_training_predictions.csv": "58f1e1b19132039905e19f2e591bf298333e0092bd8c85b7a766a5607f24a567",
+    "metrics_per_design.csv": "27cd8f11e70858ace9865d3611ea561e5480a7b4207d36543a1b535e233bf553"
+  }
+}

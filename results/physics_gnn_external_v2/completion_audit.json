@@ -1,0 +1,29 @@
+{
+  "seconds": 52.32087441399926,
+  "reference_source_sha256": "e089713003b356fd86c54d2d3521f0681fa3ffefb1ce22d231b05d2342140106",
+  "replay_passed": 39,
+  "training_performed": false,
+  "outputs": {
+    "endpoint_results.csv": "e8c9c25cf36d64f8ead6b9c4335f3cab7e302ece13e994db3abd16cb019d17ba",
+    "metrics_per_circuit.csv": "ed87143605630cc33b530f1ccdfbde06b9267cfdadf51d0868f3af3a92f7827d",
+    "method_lock.json": "2f95f642d00295fcaf502e35896b0aeb8ebaed1116a755c144fa15684398db86",
+    "snapshot_commit.txt": "97188025b5644d92165fb1356bdc1eca27c2d29f88a52478f1dc93f846cf49b2",
+    "metrics_pooled.csv": "b402b62a70cda8ce83d10640ad8614a3e95f2448d4fcd1b79b40ebfa6455ebcc",
+    "r2_median_comparison.png": "1f7673fea56d392cc3a8e530a3ce8bc969b4c72b1960956b1041b190b5cf85dd",
+    "xgboost_confusion_matrices.png": "3ed01f3e5354487e1cf03c131f743f530252e2092d4e00098b74562474521497",
+    "prediction_seal.json": "018a69ce750c9c816996c8b951d48369987cd58f970b19b21d404085d77aa83e",
+    "physics_gnn_ensemble_confusion_matrices.png": "2a8670a56412757080498685f2cac97e7aca68e7e817c1d413616542db343b77",
+    "fresh_cordic8/member_predictions.csv": "5356982b105efdb1307802f76f54b7aa2f750e271935d9c82ff78af1c49a71fc",
+    "fresh_cordic8/predictions.csv": "1df7bdbdc59f41a52e3e384793ca0131937ce98ccde0523dae5969d828a5759f",
+    "fma32/member_predictions.csv": "c2ff0d482bd544a2a5ba4ddc90646ef5c17b0d99b766caf3afd581e6211f3ff2",
+    "fma32/predictions.csv": "a09a49afefe0028bbac987f703067b6d147fdddc37e4ef745cd172b212e52d77",
+    "fresh_divider16/member_predictions.csv": "98b1b9a71124175abaaf555995698f0004bb4a2f50d29b1e25e7a065f3b872c0",
+    "fresh_divider16/predictions.csv": "78d1b0a409b1bd6b1155f86cb5c2c9b87e25ac6d2601cb746079f872fced10ab",
+    "rv32im/member_predictions.csv": "c6614aad4498d6151136865b0eca1378862c8a07b788a1f5f1f6489e99f031e1",
+    "rv32im/predictions.csv": "2f34ce85aa459c9d50a9971dff5e43a916e702d92f1e0d01222acccc96176154",
+    "router5/member_predictions.csv": "628f766911f1ab7e8a9f34813e3cc7fbc822b94bd5afc5cb6b75b40fcd7036e2",
+    "router5/predictions.csv": "91608e7dd01fc493b5b47cac75fefab9c1df88b9a7d238f2c6551ae9c00ebd2e",
+    "fft64/member_predictions.csv": "7d63ca23a832c634a3aa52412d47e331b57440ff3cedb8ea34b12f3a6cfef723",
+    "fft64/predictions.csv": "63a413217a963fdf86ecc91897cf73fa5f22512288c7ce19750ed3178a8bbbe1"
+  }
+}

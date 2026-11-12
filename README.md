@@ -1,6 +1,32 @@
 # Timing slack prediction for VLSI circuits
 
-## Current result: 93.82% within +/-0.1 ns of OpenSTA
+## Current six-circuit results
+
+Frozen GNN and XGBoost models were evaluated on the same six circuits using existing OpenSTA references. GNN here denotes the newer physics-assisted 39-checkpoint ensemble from `codex/gnn-standardized-cpu`.
+
+| Circuit | GNN accuracy (%) | XGBoost accuracy (%) |
+|---|---:|---:|
+| Divider | 100.00 | 100.00 |
+| CORDIC | 100.00 | 100.00 |
+| FMA32 | 79.77 | 100.00 |
+| RV32IM | 96.21 | 99.72 |
+| Router | 38.94 | 20.98 |
+| FFT64 | 95.62 | 64.10 |
+| **Overall** | **84.68** | **65.28** |
+
+Accuracy means absolute slack error ≤0.1 ns. Overall accuracy pools all 12,052 eligible predictions. At ±0.2 ns, GNN achieves 99.33% and XGBoost 88.70%. GNN misses 11 of 5,527 timing violations; XGBoost misses 59. Both produce zero false alarms.
+
+- [Full current results and provenance](results/physics_gnn_external_v2/README.md)
+- [Paper-ready accuracy table](results/physics_gnn_external_v2/ieee_accuracy_table.png)
+- [R² and median absolute error](results/physics_gnn_external_v2/r2_median_comparison.png)
+- [GNN confusion matrices](results/physics_gnn_external_v2/physics_gnn_ensemble_confusion_matrices.png)
+- [XGBoost confusion matrices](results/physics_gnn_external_v2/xgboost_confusion_matrices.png)
+- [Current training metrics](results/training_metrics_physics_v2/README.md)
+
+All 39 GNN checkpoints reproduced their published predictions before external inference. Models were frozen: no retraining or tuning. This is supplementary retrospective evaluation because circuit outcomes had previously been inspected. The Nangate45 preparation and timing references are reused. The separate 95.51% GNN development holdout benchmark is not the six-circuit result.
+
+## Previous XGBoost development benchmark
+
 
 The saved **v8 physics-assisted XGBoost configuration** predicts **18,469 of 19,686 endpoints** within +/-0.1 ns across 13 accepted repaired circuits. The same fixed physics-assisted recipe evaluated across all 13 whole-design holdouts also achieves **93.817942%**. JPEG is 75.33%; a 100% entry means every endpoint is within the tolerance, not zero error.
 
