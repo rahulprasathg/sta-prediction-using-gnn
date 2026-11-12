@@ -1,0 +1,10 @@
+{
+  "completed_runs": 39,
+  "planned_runs": 39,
+  "complete": true,
+  "independently_verified": true,
+  "rejected": true,
+  "reason": "dynamic_node and overall within100ps regress",
+  "verification_report": "results/gnn_head_norm_gpu_comparison.json",
+  "verification_report_sha256": "d3539aafc0491c8658a861d84b4a8e0b30195c82d71310152e673331c1ea0d55"
+}

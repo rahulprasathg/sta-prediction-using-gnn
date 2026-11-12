@@ -1,0 +1,115 @@
+{
+  "designs": {
+    "aes": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/aes/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/aes/preprocessing.joblib"
+    },
+    "dynamic_node": {
+      "uniform_model": "results/xgboost_pin_timing_v1/dynamic_node/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_v1/dynamic_node/preprocessing.joblib"
+    },
+    "ethmac": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/ethmac/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/ethmac/preprocessing.joblib"
+    },
+    "fifo": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/fifo/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/fifo/preprocessing.joblib"
+    },
+    "gcd": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/gcd/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/gcd/preprocessing.joblib"
+    },
+    "jpeg": {
+      "uniform_model": "results/xgboost_pin_timing_v1/jpeg/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_v1/jpeg/preprocessing.joblib"
+    },
+    "s298": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/s298/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/s298/preprocessing.joblib",
+      "fallback_inputs": "results/xgboost_protected_designs_v8/replay_inputs/s298.npz",
+      "retained_model": "results/xgboost_s_design_launch_v1/s298/model.ubj",
+      "retained_preprocessing": "results/xgboost_s_design_launch_v1/s298/preprocessing.joblib"
+    },
+    "s344": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/s344/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/s344/preprocessing.joblib",
+      "fallback_inputs": "results/xgboost_protected_designs_v8/replay_inputs/s344.npz",
+      "retained_model": "results/xgboost_physical_full_v1/s344/model.ubj",
+      "retained_preprocessing": "results/xgboost_physical_full_v1/s344/preprocessing.joblib"
+    },
+    "s386": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/s386/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/s386/preprocessing.joblib"
+    },
+    "s400": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/s400/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/s400/preprocessing.joblib",
+      "fallback_inputs": "results/xgboost_protected_designs_v8/replay_inputs/s400.npz",
+      "retained_model": "results/xgboost_s_design_launch_v1/s400/model.ubj",
+      "retained_preprocessing": "results/xgboost_s_design_launch_v1/s400/preprocessing.joblib"
+    },
+    "s510": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/s510/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/s510/preprocessing.joblib"
+    },
+    "spi": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/spi/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/spi/preprocessing.joblib"
+    },
+    "uart": {
+      "uniform_model": "results/xgboost_pin_timing_other_designs_v1/uart/model.ubj",
+      "uniform_preprocessing": "results/xgboost_pin_timing_other_designs_v1/uart/preprocessing.joblib"
+    }
+  },
+  "sha256": {
+    "results/xgboost_pin_timing_other_designs_v1/aes/model.ubj": "ea3a018ef8b133d5d06e1a18ed9632f2fe460beb66a691320fdc2aa06c13f28b",
+    "results/xgboost_pin_timing_other_designs_v1/aes/preprocessing.joblib": "a47d89a645e499ec726995ba744388ad429af39401c4833200031e4b3cf04f92",
+    "results/xgboost_pin_timing_v1/dynamic_node/model.ubj": "13f65ef02402c627a5a7c28b94eac938219ea2c2835f1ec32cdaa69737b985cf",
+    "results/xgboost_pin_timing_v1/dynamic_node/preprocessing.joblib": "ef00c991b4a66af57c8a4a2ec212f3196909d35d908af4f09f9ece071c06357c",
+    "results/xgboost_pin_timing_other_designs_v1/ethmac/model.ubj": "74b30521d963b6d05b64b657a9ac4245d0fe210cea266827a148a78aad46ec20",
+    "results/xgboost_pin_timing_other_designs_v1/ethmac/preprocessing.joblib": "e823dd50848c91a9ffddfdef66f7625ee93c14fb47e82aef7683194fe7906c33",
+    "results/xgboost_pin_timing_other_designs_v1/fifo/model.ubj": "a33875fd70d6010517097f2424b05a3ddade8a9b685cc4306197355e3f38e478",
+    "results/xgboost_pin_timing_other_designs_v1/fifo/preprocessing.joblib": "bae5a85f7ea31c6ca8bae6ff0efe5c382a70d0195c6f46906e298b73a0220e03",
+    "results/xgboost_pin_timing_other_designs_v1/gcd/model.ubj": "4f914b9fc52bd5e4c8fbcf281a97e0a828110f8fb89d3717237cc3a88ae76a3a",
+    "results/xgboost_pin_timing_other_designs_v1/gcd/preprocessing.joblib": "d6d66cef10e4b13b2c34b138cb9f5cbfc6fbf9212f1610d2038c988230b430bd",
+    "results/xgboost_pin_timing_v1/jpeg/model.ubj": "14f4093a477b88753aef45b8c65ebaa5a92af1f721ce4cf744e534f6dd1fb842",
+    "results/xgboost_pin_timing_v1/jpeg/preprocessing.joblib": "a0895076700abc67a50031f2c2f27b3b1d68be977246bc31d7baa8efa4f93ae6",
+    "results/xgboost_pin_timing_other_designs_v1/s298/model.ubj": "ee70f02bc20e8a482d7f7f50069521d0f7b40d419ac3cb6b741619877b938335",
+    "results/xgboost_pin_timing_other_designs_v1/s298/preprocessing.joblib": "2ca834d75989d172b7ae543e650208240694131bebd801e8ca0e928e979d7f78",
+    "results/xgboost_protected_designs_v8/replay_inputs/s298.npz": "defcab3736f153f5fc6a62850f85d544ed3f7957d393191c4ca2352099bb9a42",
+    "results/xgboost_s_design_launch_v1/s298/model.ubj": "2d789a84c70bb7fb05432870f786a887bf1982a4c3923bdbefff845d1648fa36",
+    "results/xgboost_s_design_launch_v1/s298/preprocessing.joblib": "2ca834d75989d172b7ae543e650208240694131bebd801e8ca0e928e979d7f78",
+    "results/xgboost_pin_timing_other_designs_v1/s344/model.ubj": "950eb96e3542d82b94234c363df16ec152c19782d1e7a263f1aa95467cf55ad8",
+    "results/xgboost_pin_timing_other_designs_v1/s344/preprocessing.joblib": "e45232ef5f97fa72e45ca450399f926f2436e9116d61ff4291c368cc0960a41f",
+    "results/xgboost_protected_designs_v8/replay_inputs/s344.npz": "b934070cef0d882e3d78af278a63885e9127ddfa3e78184c58b6c9019e5f9250",
+    "results/xgboost_physical_full_v1/s344/model.ubj": "2176f8396142f2930aafce9f9dae8c4a1407763399d4a42c9ef48ddfac5766f8",
+    "results/xgboost_physical_full_v1/s344/preprocessing.joblib": "e45232ef5f97fa72e45ca450399f926f2436e9116d61ff4291c368cc0960a41f",
+    "results/xgboost_pin_timing_other_designs_v1/s386/model.ubj": "b95a8a915588ebbd416251f1fa0655e33fb81f06a35cd560f8f50780af064ff5",
+    "results/xgboost_pin_timing_other_designs_v1/s386/preprocessing.joblib": "6188a821404c89c932ae515850f011c1cc17226e405300928913b4b4df770f34",
+    "results/xgboost_pin_timing_other_designs_v1/s400/model.ubj": "956a52de1e87426c49fff2c853cea664c65a0e33282e1492bb0ffd22b5cab72a",
+    "results/xgboost_pin_timing_other_designs_v1/s400/preprocessing.joblib": "c9e6e537ab6503072b0e211b265d0d62ee88e6246f510856729014587451469b",
+    "results/xgboost_protected_designs_v8/replay_inputs/s400.npz": "3c8b755e829ec5e913992a29937a80c30c73a1e4188e19e668e58d1bfaefa145",
+    "results/xgboost_s_design_launch_v1/s400/model.ubj": "59c0ec836a2f8820130966092fbac580fe88f99666f969fba2202e0023cc7996",
+    "results/xgboost_s_design_launch_v1/s400/preprocessing.joblib": "c9e6e537ab6503072b0e211b265d0d62ee88e6246f510856729014587451469b",
+    "results/xgboost_pin_timing_other_designs_v1/s510/model.ubj": "569895f78bebb3aeda298785036806896af67cafc84ffa6a4abb16de0b8857f5",
+    "results/xgboost_pin_timing_other_designs_v1/s510/preprocessing.joblib": "a9352e58d9c23af12e7adc595b543096f5dc2e6238be8f525479b0ae3dcc7f3d",
+    "results/xgboost_pin_timing_other_designs_v1/spi/model.ubj": "28eeb41004765fd344273ae4a9fcc19800e31a1c503c0ca4081e35222f4baa9e",
+    "results/xgboost_pin_timing_other_designs_v1/spi/preprocessing.joblib": "136cf5193b1e8054daafdab6556c1c327e197c6d1dbd5b33a09c9c47145c0daa",
+    "results/xgboost_pin_timing_other_designs_v1/uart/model.ubj": "0525fd3f8ed1e456f87d7db39ca81ccd127ce27b2b69943d391e0e231d3fb766",
+    "results/xgboost_pin_timing_other_designs_v1/uart/preprocessing.joblib": "796d9ddcd9335580fe22ca8a0017d077bbe3e74e619e272051200012868a830d",
+    "results/xgboost_pin_timing_v1/label_free_features.csv": "29d2f7c830b493fea64131e13dc1e2dc5e8301f6297aef342bdd555bd4be10ff",
+    "results/xgboost_pin_timing_other_designs_v1/uniform_recipe_predictions.csv": "f2e51fe530c50f6536a3fcddb09715f541f068e9503495fff1f3471b3ed89e64",
+    "results/xgboost_protected_designs_v8/predictions.csv": "ad3a724e2e9b8de3557711ccb243b1c9bbaf3bdfc96282edaaeb305fd415dd3d",
+    "data/repaired_v1/endpoints.csv": "7f0b9bfd232057b30d9335d3e0c6c2986a765c983fc875b459f49ae847a9c46c",
+    "scripts/gnn_data.py": "8b4f909ed36a78da67eb720c8b819a9e1bfc39cca7306eaf0fe901a54a347a82",
+    "scripts/pin_timing/pin_timing_features.py": "9133008f94166ff47d138028da8d449e0088f6c84a5f686a6d39e9fbfa6287ad",
+    "scripts/pin_timing/replay.py": "65f25c9431f25a88aa1e91ce1494c0677f9936a69cdcbcb82558e9a3c927015a",
+    "scripts/pin_timing/spef_elmore.py": "6922cc19748712eae7a8ac4deba4bb069abdbc724c4cd48ca1d0ddeb04d2d8e4",
+    "scripts/pin_timing/test_pin_timing_features.py": "0eb967b2c9b27de13e2c891181e0ce2102a62ba303b55a331629dfa33fc22e4c",
+    "scripts/pin_timing/train.py": "8e1230248f09c1cd8521bccef26573850e455c698efb7ecff25d5e18475348fa",
+    "scripts/pin_timing/xgboost_oof_correction.py": "6647702def3273bc98a51fd555d39bdd27b82a94a699790c3362dfeb970e85d8",
+    "scripts/pin_timing/xgboost_physical_features.py": "15ff53fda0d1c4b5e6d86fa1a6352c2a852be3b729d3c61fe6f550a923abe313",
+    "scripts/pin_timing/xgboost_pinload_experiment.py": "3dca5a52d9146fee33e1f2442a45db2e4ae6b8034245cb89b2d4b4de1ea899f6"
+  }
+}

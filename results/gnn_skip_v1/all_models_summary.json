@@ -1,0 +1,235 @@
+{
+  "verified_artifacts": 156,
+  "per_seed": [
+    {
+      "seed": 42,
+      "model": "skip_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.13986275065398235,
+      "endpoints": 19686,
+      "mae_ns": 0.16525997536249512,
+      "rmse_ns": 0.2615066876285235,
+      "within_100ps_percent": 56.57319922787768,
+      "signed_error_ns": 0.02865068964555588
+    },
+    {
+      "seed": 42,
+      "model": "original_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.20382234209974476,
+      "endpoints": 19686,
+      "mae_ns": 0.5201975714204506,
+      "rmse_ns": 0.620520371748152,
+      "within_100ps_percent": 17.413390226556942,
+      "signed_error_ns": -0.37178605939949705
+    },
+    {
+      "seed": 42,
+      "model": "xgboost",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.13480543745567347,
+      "endpoints": 19686,
+      "mae_ns": 0.15101019778073632,
+      "rmse_ns": 0.25517901548518873,
+      "within_100ps_percent": 60.69287818754445,
+      "signed_error_ns": 0.05490550677141217
+    },
+    {
+      "seed": 43,
+      "model": "skip_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.1618438117746761,
+      "endpoints": 19686,
+      "mae_ns": 0.252649748943415,
+      "rmse_ns": 0.30629602466390426,
+      "within_100ps_percent": 15.787869551965864,
+      "signed_error_ns": -0.06552235627970347
+    },
+    {
+      "seed": 43,
+      "model": "original_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.1669960529594157,
+      "endpoints": 19686,
+      "mae_ns": 0.23373914380651153,
+      "rmse_ns": 0.2979067330898016,
+      "within_100ps_percent": 20.979376206441124,
+      "signed_error_ns": -0.027187435502127263
+    },
+    {
+      "seed": 43,
+      "model": "xgboost",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.13480543745567347,
+      "endpoints": 19686,
+      "mae_ns": 0.15101019778073632,
+      "rmse_ns": 0.25517901548518873,
+      "within_100ps_percent": 60.69287818754445,
+      "signed_error_ns": 0.05490550677141217
+    },
+    {
+      "seed": 44,
+      "model": "skip_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.15277327117320863,
+      "endpoints": 19686,
+      "mae_ns": 0.24807528386175404,
+      "rmse_ns": 0.2945831433618761,
+      "within_100ps_percent": 14.660164583968301,
+      "signed_error_ns": -0.076607469942906
+    },
+    {
+      "seed": 44,
+      "model": "original_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.2106760505204988,
+      "endpoints": 19686,
+      "mae_ns": 0.37240366640689015,
+      "rmse_ns": 0.4131515826986525,
+      "within_100ps_percent": 9.250228588844864,
+      "signed_error_ns": -0.20047171070638237
+    },
+    {
+      "seed": 44,
+      "model": "xgboost",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.13480543745567347,
+      "endpoints": 19686,
+      "mae_ns": 0.15101019778073632,
+      "rmse_ns": 0.25517901548518873,
+      "within_100ps_percent": 60.69287818754445,
+      "signed_error_ns": 0.05490550677141217
+    },
+    {
+      "seed": 42,
+      "model": "standardized_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.14288795099962645,
+      "endpoints": 19686,
+      "mae_ns": 0.23401672552672537,
+      "rmse_ns": 0.2758635986281032,
+      "within_100ps_percent": 17.56070303769176,
+      "signed_error_ns": -0.08317233289713863
+    },
+    {
+      "seed": 43,
+      "model": "standardized_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.16426061134935563,
+      "endpoints": 19686,
+      "mae_ns": 0.18845032816759225,
+      "rmse_ns": 0.3002350163355716,
+      "within_100ps_percent": 52.69226861729147,
+      "signed_error_ns": 0.0192576587875572
+    },
+    {
+      "seed": 44,
+      "model": "standardized_gnn",
+      "completed_designs": 13,
+      "macro_mae_ns": 0.17171684245859917,
+      "endpoints": 19686,
+      "mae_ns": 0.259685576107424,
+      "rmse_ns": 0.30564083110600215,
+      "within_100ps_percent": 14.324900944833892,
+      "signed_error_ns": -0.09823459164676059
+    }
+  ],
+  "seed_summary": [
+    {
+      "model": "skip_gnn",
+      "metric": "macro_mae_ns",
+      "mean": 0.15149327786728903,
+      "sample_sd": 0.011046291194121125
+    },
+    {
+      "model": "skip_gnn",
+      "metric": "mae_ns",
+      "mean": 0.2219950027225547,
+      "sample_sd": 0.049187182576926156
+    },
+    {
+      "model": "skip_gnn",
+      "metric": "rmse_ns",
+      "mean": 0.287461951884768,
+      "sample_sd": 0.023228316858039028
+    },
+    {
+      "model": "skip_gnn",
+      "metric": "within_100ps_percent",
+      "mean": 29.00707778793728,
+      "sample_sd": 23.879619302971893
+    },
+    {
+      "model": "original_gnn",
+      "metric": "macro_mae_ns",
+      "mean": 0.1938314818598864,
+      "sample_sd": 0.0234914561699215
+    },
+    {
+      "model": "original_gnn",
+      "metric": "mae_ns",
+      "mean": 0.3754467938779508,
+      "sample_sd": 0.14325345774663326
+    },
+    {
+      "model": "original_gnn",
+      "metric": "rmse_ns",
+      "mean": 0.443859562512202,
+      "sample_sd": 0.1634843264055218
+    },
+    {
+      "model": "original_gnn",
+      "metric": "within_100ps_percent",
+      "mean": 15.88099834061431,
+      "sample_sd": 6.012852453529699
+    },
+    {
+      "model": "xgboost",
+      "metric": "macro_mae_ns",
+      "mean": 0.13480543745567347,
+      "sample_sd": 0
+    },
+    {
+      "model": "xgboost",
+      "metric": "mae_ns",
+      "mean": 0.15101019778073632,
+      "sample_sd": 0
+    },
+    {
+      "model": "xgboost",
+      "metric": "rmse_ns",
+      "mean": 0.25517901548518873,
+      "sample_sd": 0
+    },
+    {
+      "model": "xgboost",
+      "metric": "within_100ps_percent",
+      "mean": 60.692878187544444,
+      "sample_sd": 8.702335715267317e-15
+    },
+    {
+      "model": "standardized_gnn",
+      "metric": "macro_mae_ns",
+      "mean": 0.15962180160252706,
+      "sample_sd": 0.014963795059701973
+    },
+    {
+      "model": "standardized_gnn",
+      "metric": "mae_ns",
+      "mean": 0.22738420993391384,
+      "sample_sd": 0.03607780251870936
+    },
+    {
+      "model": "standardized_gnn",
+      "metric": "rmse_ns",
+      "mean": 0.2939131486898923,
+      "sample_sd": 0.015863335128774924
+    },
+    {
+      "model": "standardized_gnn",
+      "metric": "within_100ps_percent",
+      "mean": 28.192624199939036,
+      "sample_sd": 21.27891059778594
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "objective": "mse",
+    "epochs": 200,
+    "fit_seconds": 80.93139350000001,
+    "mae_ns": 0.7469775501689615,
+    "rmse_ns": 0.7849746986256533,
+    "within_100ps_percent": 5.428544547934895
+  },
+  {
+    "objective": "mae",
+    "epochs": 200,
+    "fit_seconds": 78.6713118000007,
+    "mae_ns": 0.8410524633455869,
+    "rmse_ns": 0.8861075890243708,
+    "within_100ps_percent": 7.667701571173205
+  }
+]

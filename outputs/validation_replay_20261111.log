@@ -1,0 +1,44 @@
+PROCESS_PREFLIGHT []
+RAM_PREFLIGHT {'total': 16387997696, 'available': 2265423872}
+VRAM_PREFLIGHT (3463865959, 4294443008)
+RESULT_PREFLIGHT [{"path": "results/gnn_balanced_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_decay_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_head_dropout_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_head_norm_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_deep_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_l2_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_leaky_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_leaky_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_mixed_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_small_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_l1_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_late_decay_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_max_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_output_offset_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_path_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_physics_gpu_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_robust_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_skip_pilot/status.json", "completed_runs": 1, "planned_runs": 1, "complete": true}, {"path": "results/gnn_skip_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}, {"path": "results/gnn_standardized_smoke/status.json", "completed_runs": 1, "planned_runs": 1, "complete": true}, {"path": "results/gnn_standardized_v1/status.json", "completed_runs": 39, "planned_runs": 39, "complete": true}]
+VERIFIED 42/aes
+VERIFIED 42/dynamic_node
+VERIFIED 42/ethmac
+VERIFIED 42/fifo
+VERIFIED 42/gcd
+VERIFIED 42/jpeg
+VERIFIED 42/s298
+VERIFIED 42/s344
+VERIFIED 42/s386
+VERIFIED 42/s400
+VERIFIED 42/s510
+VERIFIED 42/spi
+VERIFIED 42/uart
+VERIFIED 43/aes
+VERIFIED 43/dynamic_node
+VERIFIED 43/ethmac
+VERIFIED 43/fifo
+VERIFIED 43/gcd
+VERIFIED 43/jpeg
+VERIFIED 43/s298
+VERIFIED 43/s344
+VERIFIED 43/s386
+VERIFIED 43/s400
+VERIFIED 43/s510
+VERIFIED 43/spi
+VERIFIED 43/uart
+VERIFIED 44/aes
+VERIFIED 44/dynamic_node
+VERIFIED 44/ethmac
+VERIFIED 44/fifo
+VERIFIED 44/gcd
+VERIFIED 44/jpeg
+VERIFIED 44/s298
+VERIFIED 44/s344
+VERIFIED 44/s386
+VERIFIED 44/s400
+VERIFIED 44/s510
+VERIFIED 44/spi
+VERIFIED 44/uart
+ALL 39 INDEPENDENTLY VERIFIED

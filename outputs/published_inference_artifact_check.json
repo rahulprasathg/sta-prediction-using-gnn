@@ -1,0 +1,33 @@
+{
+  "source_commit": "d0b7cf33a0c7f8802c4fbe9c2da9376066e08803",
+  "artifacts": [
+    {
+      "path": "results/gnn_l1_leaky_v1/seed_42/gcd/model.pt",
+      "sha256": "c24fdccb29f2853d58e59d23fdb293004727cbd855ca4c2f9d6b39aaa3d3f105",
+      "bytes": 166796
+    },
+    {
+      "path": "results/gnn_l1_leaky_v1/seed_42/gcd/preprocessing.joblib",
+      "sha256": "6ba169207199104bbef64646805e0e4d4d3e5ba5474f86e8259282ac46ac425e",
+      "bytes": 5073
+    }
+  ],
+  "status": "passed: connector-downloaded published weights and preprocessing reproduce expected CPU inference in the new GPU environment",
+  "predictions": [
+    {
+      "design": "gcd",
+      "node": "_770_",
+      "predicted_slack_ns": 1.4008341431617737
+    },
+    {
+      "design": "gcd",
+      "node": "_771_",
+      "predicted_slack_ns": 1.3094559907913208
+    },
+    {
+      "design": "gcd",
+      "node": "_772_",
+      "predicted_slack_ns": 1.349118947982788
+    }
+  ]
+}
